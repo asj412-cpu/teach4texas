@@ -370,6 +370,16 @@ export const TPT_LISTINGS: TptListing[] = [
     category: 'classroom',
   },
   {
+    id: '18573905',
+    href: `${TPT}/T-TESS-Middle-of-Year-Evidence-Goal-Progress-Kit-Conference-Prep-Editable-18573905`,
+    image: '/images/covers/tpt-18573905-cover-46217410.jpg',
+    title: 'T-TESS Middle-of-Year Evidence + Goal-Progress Kit | Conference Prep | Editable',
+    description:
+      'Mid-year T-TESS evidence tracker, goal-progress check, and conference-prep sheets for all 16 dimensions. Editable and printable.',
+    price: '$5.99',
+    category: 'classroom',
+  },
+  {
     id: '15602401',
     href: `${TPT}/Student-Growth-Tracker-STAAR-Readiness-Data-Dashboard-Google-Sheets-15602401`,
     image: '/images/covers/tpt-15602401-cover-f99614eb.jpg',

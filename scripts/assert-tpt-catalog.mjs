@@ -51,7 +51,7 @@ const ids = [...catalog.matchAll(/id:\s*'(\d+)'/g)].map((m) => m[1]);
 const uniqueHrefs = new Set(hrefs);
 const uniqueIds = new Set(ids);
 
-if (hrefs.length !== 50) failures.push(`Expected exactly 50 live TPT hrefs, found ${hrefs.length}`);
+if (hrefs.length !== 51) failures.push(`Expected exactly 51 live TPT hrefs, found ${hrefs.length}`);
 if (uniqueHrefs.size !== hrefs.length) failures.push('Duplicate TPT hrefs in catalog');
 if (uniqueIds.size !== ids.length) failures.push('Duplicate TPT ids in catalog');
 if (hrefs.some((h) => !h.includes('/Product/'))) failures.push('Catalog href is not a product URL');
@@ -70,6 +70,7 @@ const requiredIds = [
   '18041613', // Holiday Escape Room Bundle Grade 4 STAAR Math (17812227 + 17850252 + 18020793)
   '18290327', // Long Vowel Teams Partner Games Grade 1 Edition (Lessons 84-88)
   '18290364', // Long Vowel Teams Partner Games Grade 2 Edition (Lessons 84-88)
+  '18573905', // T-TESS Middle-of-Year Evidence + Goal-Progress Kit
   '17547396', // Hispanic Heritage Month Scavenger Hunt Grade 3 STAAR Math
   '17538014', // Crack the Code Math Mystery Grade 3 STAAR Math
   '17517520', // Labor Day Escape Room Grade 3 STAAR Math

@@ -8,8 +8,16 @@ const freeListings = listingsByCategory('free');
 const scoreDeskPacks = listingsByCategory('score-desk');
 const vaults = listingsByCategory('vault');
 const PHONICS_IDS = new Set(['18290327', '18290364']);
+const TTESS_IDS = ['15593390', '18573905'];
 const phonics = TPT_LISTINGS.filter((item) => PHONICS_IDS.has(item.id));
-const classroom = listingsByCategory('classroom').filter((item) => !PHONICS_IDS.has(item.id));
+const ttess = TTESS_IDS.map((id) => {
+  const item = TPT_LISTINGS.find((entry) => entry.id === id);
+  if (!item) throw new Error(`Missing T-TESS listing ${id}`);
+  return item;
+});
+const classroom = listingsByCategory('classroom').filter(
+  (item) => !PHONICS_IDS.has(item.id) && !TTESS_IDS.includes(item.id)
+);
 
 const SITE = 'https://www.teach4texas.com';
 const PAGE_URL = `${SITE}/resources`;
@@ -22,6 +30,18 @@ const phonicsCards = phonics.map((l) => {
       url: `${PAGE_URL}#phonics-partner-games`,
       media: image,
       description: `${l.title} | Long-vowel-team partner games from Teach4 Texas`,
+    }).toString();
+  return { listing: l, imagePath: l.image, pinHref };
+});
+const ttessCards = ttess.map((l) => {
+  if (!l.image) throw new Error(`T-TESS card ${l.id} is missing a catalog cover`);
+  const image = `${SITE}${l.image}`;
+  const pinHref =
+    'https://www.pinterest.com/pin/create/button/?' +
+    new URLSearchParams({
+      url: `${PAGE_URL}#ttess-kits`,
+      media: image,
+      description: `${l.title} | T-TESS mid-year and observation prep from Teach4 Texas`,
     }).toString();
   return { listing: l, imagePath: l.image, pinHref };
 });
@@ -44,6 +64,8 @@ const phonicsCards = phonics.map((l) => {
       <a href="/teks/morning-work" class="text-[#B95321] font-semibold underline">TEKS Morning Work, Grades 3–4 &rarr;</a>
       <br />
       <a href="#phonics-partner-games" class="text-[#B95321] font-semibold underline">Phonics partner games, Grades 1–2 &rarr;</a>
+      <br />
+      <a href="#ttess-kits" class="text-[#B95321] font-semibold underline">T-TESS observation and mid-year kits &rarr;</a>
     </p>
     <p class="mb-12">
       <a
@@ -121,6 +143,28 @@ const phonicsCards = phonics.map((l) => {
       <p class="text-gray-600 mb-6">Print-and-play partner games for long-vowel teams. Grade 1 and Grade 2 editions; no prep beyond printing. There is no live play demo on these listings.</p>
       <div class="grid md:grid-cols-2 gap-6">
         {phonicsCards.map((c) => (
+          <article class="border border-gray-200 rounded-lg overflow-hidden flex flex-col">
+            <a href={c.listing.href} target="_blank" rel="noopener">
+              <img src={c.imagePath} alt={`TPT cover preview: ${c.listing.title}`} width="800" height="1000" loading="lazy" class="w-full h-auto" />
+            </a>
+            <div class="p-5 flex flex-col gap-3 flex-1">
+              <h3 class="text-lg font-bold text-[#14244B]">{c.listing.title}</h3>
+              <p class="text-gray-600 text-base">{c.listing.description}</p>
+              <div class="mt-auto flex flex-wrap gap-3 text-base font-semibold">
+                <a href={c.listing.href} target="_blank" rel="noopener" class="text-[#B95321]">{c.listing.price} on TPT &rarr;</a>
+                <a href={c.pinHref} target="_blank" rel="noopener" data-pin-do="buttonPin" class="text-[#B8001C]">Pin It</a>
+              </div>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+
+    <div id="ttess-kits" class="mb-16" style="scroll-margin-top: 6rem">
+      <h2 class="text-2xl font-bold text-[#14244B] mb-2">T-TESS observation and mid-year kits</h2>
+      <p class="text-gray-600 mb-6">Observation prep and mid-year conference kits for Texas teachers appraised with T-TESS. Editable templates and printable PDFs.</p>
+      <div class="grid md:grid-cols-2 gap-6">
+        {ttessCards.map((c) => (
           <article class="border border-gray-200 rounded-lg overflow-hidden flex flex-col">
             <a href={c.listing.href} target="_blank" rel="noopener">
               <img src={c.imagePath} alt={`TPT cover preview: ${c.listing.title}`} width="800" height="1000" loading="lazy" class="w-full h-auto" />

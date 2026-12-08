@@ -1,6 +1,6 @@
 ---
 title: "Hispanic Heritage Month Math Without the Color-by-Code Trap"
-description: "Texas Grade 3 teachers searching Hispanic Heritage Month math keep landing mazes and color-by-number stacks. Here’s the TEKS 3.4A / 3.4F / 3.5E classroom problem — and one Cadet Corps scavenger hunt that actually practices STAAR math."
+description: "Texas Grade 3 teachers searching Hispanic Heritage Month math keep landing mazes and color-by-number stacks. Here’s the TEKS 3.4A / 3.4F / 3.5E classroom problem — and a Hispanic Heritage-themed station scavenger hunt teachers can build to practice STAAR math."
 keywords: ["Hispanic Heritage Month math grade 3", "STAAR math scavenger hunt", "TEKS 3.4A", "TEKS 3.4F", "TEKS 3.5E", "Grade 3 Hispanic Heritage", "Texas STAAR math September"]
 date: 2026-09-15
 author: "Lone Star Educator"
@@ -48,18 +48,18 @@ Keep setup light enough for a 45–60 minute block or a two-day station split.
 
 Mercado walk → festival facts → family kitchen two-steps → neighborhood map tables → heritage rally is a clean September arc.
 
-## One Cadet Corps fix that matches the TEKS
+## A Hispanic Heritage-themed station scavenger hunt
 
-Here is the honest match — one live Teach4 Texas listing, not a catalog dump.
-
-**[Hispanic Heritage Scavenger Hunt | Grade 3 STAAR Math | TEKS 3.4A 3.4F 3.5E](https://www.teacherspayteachers.com/Product/Hispanic-Heritage-Scavenger-Hunt-Grade-3-STAAR-Math-TEKS-34A-34F-35E-17547396)** ($4.99) is a Cadet Corps Google Slides + printable scavenger with **four hunt stations and a Heritage Rally**: Mercado Walk (one-step add/subtract within 1,000), Festival Plaza (facts through 10×10), Family Kitchen (two-step add/subtract), Neighborhood Map (number-pair tables), then a mixed rally that builds the code **FEST**. Self-checking with hints, station tracker, answer key, and kid-safe celebration of Hispanic/Latino community — no stereotypes, no costume caricature, no licensed characters. About 45–60 minutes. No calculator, matching Grade 3 STAAR Math.
+A Hispanic Heritage-themed station scavenger hunt is an activity format teachers can build: stations where students practice one-step and two-step addition and subtraction within 1,000 (3.4A), multiplication facts through 10×10 (3.4F), and number-pair tables (3.5E), followed by a short mixed rally. Keep the celebration kid-safe: no stereotypes, no costume caricature, no licensed characters.
 
 What it is *not*: a color-by-number stack, an escape room with bare facts, Number Vault, or a quiz-show board with a heritage sticker. The hunt only opens when kids solve real 3.4A / 3.4F / 3.5E items — which is exactly what teachers need when they search “Hispanic Heritage Month math” and refuse another maze.
 
-If you need a September 15–October 15 math block that honors culture and still moves STAAR readiness, run Stations 1–4, collect the F-E-S-T trackers, and debrief the two most common misses the next morning (usually the table columns or the two-step story). That debrief is where the transfer sticks.
+For another Grade 3 STAAR math activity, try our **[Labor Day Math Escape Room | Grade 3 STAAR Review | TEKS 3.4K 3.4G 3.5A](https://www.teacherspayteachers.com/Product/Labor-Day-Math-Escape-Room-Grade-3-STAAR-Review-TEKS-34K-34G-35A-17517520)** ($3.99).
+
+If you need a September 15–October 15 math block that honors culture and still moves STAAR readiness, run the station scavenger hunt and debrief the two most common misses the next morning (usually the table columns or the two-step story). That debrief is where the transfer sticks.
 
 ## Closing
 
-Hispanic Heritage Month math dies when celebration never becomes STAAR practice. Name the TEKS in classroom language, skip the color-by-code trap as your main event, and run a scavenger where the code only opens if the math is real. One tight Cadet Corps hunt can carry that work without burning your whole week.
+Hispanic Heritage Month math dies when celebration never becomes STAAR practice. Name the TEKS in classroom language, skip the color-by-code trap as your main event, and run a scavenger where the code only opens if the math is real. One well-planned station scavenger hunt can carry that work without burning your whole week.
 
 *Teach4 Texas resources are independently created for classroom practice. This is not an official TEA or STAAR product, and nothing here implies endorsement by the Texas Education Agency.*

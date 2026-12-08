@@ -10,7 +10,7 @@ tags: ["Texas teachers", "Texas rules", "SB 12", "parent communication", "TEA"]
 
 > **General information, not legal advice.** This post summarizes a new TEA rule. Your district sets the local procedures and forms for following it. Read the official rule linked below and ask your campus administrators how it works on your campus.
 
-Y'all, here's one to read before the turkey leftovers run out. A new TEA rule on telling parents about their child's mental, emotional, and physical health takes effect **November 29, 2026**. It is 19 TAC §103.1105, and it was filed with the Secretary of State on November 9, 2026 ([Texas Register, Nov 20, 2026](https://www.sos.state.tx.us/texreg/archive/November202026/Adopted%20Rules/19.EDUCATION.html); [TEA adopted rules](https://tea.texas.gov/laws-and-rules/commissioner-rules-tac/adopted-commissioner-education-rules-not-yet-effective)).
+Y'all, here's one to read before the turkey leftovers run out. A new TEA rule on telling parents about their child's mental, emotional, and physical health takes effect **November 29, 2026**. It is 19 TAC §103.1105, and it was filed with the Secretary of State on November 9, 2026 ([Texas Register, Nov 20, 2026](https://www.sos.texas.gov/sites/default/files/register/issue-482795b1-2026-11-20/html/November202026/Adopted%20Rules/19.EDUCATION.html); [TEA adopted rules](https://tea.texas.gov/laws-and-rules/commissioner-rules-tac/adopted-commissioner-education-rules-not-yet-effective)).
 
 The rule carries out Senate Bill 12 from the 2025 legislative session ([TEA adopted rule](https://tea.texas.gov/laws-and-rules/commissioner-rules-tac/coe-adopted/26-11-103-1105.pdf); [SB 12 bill history](https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB12)). TEA adopted it without changes from the version proposed in June ([TEA adopted rule](https://tea.texas.gov/laws-and-rules/commissioner-rules-tac/coe-adopted/26-11-103-1105.pdf)). I first figured this was a counselor-and-nurse rule. It isn't. It applies to all regular staff, so it's worth ten minutes of your week ([TEA adopted rule](https://tea.texas.gov/laws-and-rules/commissioner-rules-tac/coe-adopted/26-11-103-1105.pdf)).
 
@@ -60,20 +60,20 @@ Nothing in this rule changes your duty to report child abuse or neglect ([TEA ad
 
 ## What to do this week
 
-1. Ask your principal or counselor for the district's notification procedure before the rule takes effect on November 29 ([Texas Register](https://www.sos.state.tx.us/texreg/archive/November202026/Adopted%20Rules/19.EDUCATION.html)).
+1. Ask your principal or counselor for the district's notification procedure before the rule takes effect on November 29 ([Texas Register](https://www.sos.texas.gov/sites/default/files/register/issue-482795b1-2026-11-20/html/November202026/Adopted%20Rules/19.EDUCATION.html)).
 2. Review any recurring check-in routines, surveys, or SEL forms with your campus team ([TEA adopted rule](https://tea.texas.gov/laws-and-rules/commissioner-rules-tac/coe-adopted/26-11-103-1105.pdf)).
 3. Don't encourage a student to keep well-being information from their parent. Nudge them toward that conversation instead ([TEA adopted rule](https://tea.texas.gov/laws-and-rules/commissioner-rules-tac/coe-adopted/26-11-103-1105.pdf)).
 
 ## Key dates
 
-- **November 20, 2026:** adoption published in the Texas Register ([Texas Register](https://www.sos.state.tx.us/texreg/archive/November202026/Adopted%20Rules/19.EDUCATION.html)).
-- **November 29, 2026:** rule takes effect ([Texas Register](https://www.sos.state.tx.us/texreg/archive/November202026/Adopted%20Rules/19.EDUCATION.html); [TEA adopted rules](https://tea.texas.gov/laws-and-rules/commissioner-rules-tac/adopted-commissioner-education-rules-not-yet-effective)).
+- **November 20, 2026:** adoption published in the Texas Register ([Texas Register](https://www.sos.texas.gov/sites/default/files/register/issue-482795b1-2026-11-20/html/November202026/Adopted%20Rules/19.EDUCATION.html)).
+- **November 29, 2026:** rule takes effect ([Texas Register](https://www.sos.texas.gov/sites/default/files/register/issue-482795b1-2026-11-20/html/November202026/Adopted%20Rules/19.EDUCATION.html); [TEA adopted rules](https://tea.texas.gov/laws-and-rules/commissioner-rules-tac/adopted-commissioner-education-rules-not-yet-effective)).
 
 ## Frequently Asked Questions
 
 ### When does the SB 12 parent notification rule take effect?
 
-19 TAC §103.1105 takes effect November 29, 2026 ([Texas Register](https://www.sos.state.tx.us/texreg/archive/November202026/Adopted%20Rules/19.EDUCATION.html)).
+19 TAC §103.1105 takes effect November 29, 2026 ([Texas Register](https://www.sos.texas.gov/sites/default/files/register/issue-482795b1-2026-11-20/html/November202026/Adopted%20Rules/19.EDUCATION.html)).
 
 ### Do I need parent permission to ask a student how they're doing?
 
@@ -108,6 +108,6 @@ No. The rule does not alter the duty to report abuse or neglect under the Texas 
 | Topic | Source |
 |---|---|
 | Full rule text, definitions, notification and consent requirements, public comments | [TEA, Adopted New 19 TAC §103.1105 (PDF)](https://tea.texas.gov/laws-and-rules/commissioner-rules-tac/coe-adopted/26-11-103-1105.pdf) |
-| Filing date, effective date, Texas Register publication | [Texas Register, Nov 20, 2026, Adopted Rules, Title 19 (Education)](https://www.sos.state.tx.us/texreg/archive/November202026/Adopted%20Rules/19.EDUCATION.html) |
+| Filing date, effective date, Texas Register publication | [Texas Register, Nov 20, 2026, Adopted Rules, Title 19 (Education)](https://www.sos.texas.gov/sites/default/files/register/issue-482795b1-2026-11-20/html/November202026/Adopted%20Rules/19.EDUCATION.html) |
 | Effective date and rule summary | [TEA, Adopted Commissioner of Education Rules — Not Yet Effective](https://tea.texas.gov/laws-and-rules/commissioner-rules-tac/adopted-commissioner-education-rules-not-yet-effective) |
 | Senate Bill 12 (2025) | [Texas Legislature Online, SB 12 bill history](https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB12) |

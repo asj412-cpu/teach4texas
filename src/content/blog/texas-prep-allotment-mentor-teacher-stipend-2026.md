@@ -18,7 +18,7 @@ PREP is a funding program, not a new classroom rule; the law creating it (TEC §
 
 PREP was created by House Bill 2, 89th Texas Legislature, signed in June 2025. HB 2 provided $8.5 billion in new public education funding ([Office of the Texas Governor](https://gov.texas.gov/news/post/governor-abbott-announces-40-million-to-strengthen-the-texas-teacher-workforce)). If you're looking for the HB 2 teacher pay raise, that's a different part of the bill. We cover it in [our HB 2 teacher pay raise guide](/blog/texas-hb2-teacher-pay-raise-2025).
 
-PREP funds three programs: teacher residencies, Grow Your Own, and beginning-teacher mentorship. As of September 11, 8,260 participants were reported, a snapshot that may change ([Dallas Express](https://dallasexpress.com/education/texas-announces-40-million-to-support-teacher-preparation-and-mentoring/), [TEA PREP newsletter, Oct 20, 2026](https://content.govdelivery.com/accounts/TXTEA/bulletins/42fae8b)). HB 2 also repealed the old Mentor Program Allotment (TEC §48.114) effective September 1, 2026 ([Texas Register](https://www.sos.state.tx.us/texreg/archive/October302026/Adopted%20Rules/19.EDUCATION.html)).
+PREP funds three programs: teacher residencies, Grow Your Own, and beginning-teacher mentorship. As of September 11, 8,260 participants were reported, a snapshot that may change ([Dallas Express](https://dallasexpress.com/education/texas-announces-40-million-to-support-teacher-preparation-and-mentoring/), [TEA PREP newsletter, Oct 20, 2026](https://content.govdelivery.com/accounts/TXTEA/bulletins/42fae8b)). HB 2 also repealed the old Mentor Program Allotment (TEC §48.114) effective September 1, 2026 ([Texas Register](https://www.sos.texas.gov/sites/default/files/register/issue-1f77598b-2026-10-30/html/October302026/Adopted%20Rules/19.EDUCATION.html)).
 
 Commissioner Mike Morath said: "Strong teachers are the foundation of student success, and the PREP Allotment gives Texas school systems the resources to build a stronger educator pipeline" ([Office of the Texas Governor](https://gov.texas.gov/news/post/governor-abbott-announces-40-million-to-strengthen-the-texas-teacher-workforce)).
 
@@ -65,7 +65,7 @@ Working toward a TIA designation as well? Start with our [TIA complete guide](/b
 ## Key dates
 
 - **June 2025:** HB 2 signed, creating PREP ([Office of the Texas Governor](https://gov.texas.gov/news/post/governor-abbott-announces-40-million-to-strengthen-the-texas-teacher-workforce)).
-- **September 1, 2026:** old Mentor Program Allotment repealed ([Texas Register](https://www.sos.state.tx.us/texreg/archive/October302026/Adopted%20Rules/19.EDUCATION.html)).
+- **September 1, 2026:** old Mentor Program Allotment repealed ([Texas Register](https://www.sos.texas.gov/sites/default/files/register/issue-1f77598b-2026-10-30/html/October302026/Adopted%20Rules/19.EDUCATION.html)).
 - **October 23, 2026:** Guidebook v2 posted; PREP funds begin flowing ([TEA PREP Guidebook v2](https://tea.texas.gov/educators/educator-initiatives-and-performance/prep-guidebook-v2.pdf), [TEA PREP newsletter, Oct 20, 2026](https://content.govdelivery.com/accounts/TXTEA/bulletins/42fae8b)).
 - **October 26, 2026:** $40 million for 411 school systems announced ([Office of the Texas Governor](https://gov.texas.gov/news/post/governor-abbott-announces-40-million-to-strengthen-the-texas-teacher-workforce)).
 - **December 1, 2026, 5pm CT:** next district application deadline ([TEA LASO Cycle 2026-2027](https://tea.texas.gov/educators/superintendents/laso-cycle-2026-2027-pdf-published-october-22-2026-1-0.pdf)).
@@ -113,5 +113,5 @@ District applications for LASO Cycle 5 close December 1, 2026 at 5pm CT ([TEA LA
 | Mentor stipends, caseload caps, Texas Mentorship Training | [TEA PREP Allotment Guidebook, Version 2](https://tea.texas.gov/educators/educator-initiatives-and-performance/prep-guidebook-v2.pdf) |
 | Host teacher and resident pay | [TEA PREP Guidebook](https://tea.texas.gov/educators/educator-initiatives-and-performance/educator-initiatives/prep-guidebook_0.pdf) and [Addendum](https://tea.texas.gov/educators/educator-initiatives-and-performance/educator-initiatives/prep-guidebook-addendum.pdf) |
 | Grow Your Own, Dec 1 deadline | [TEA LASO Cycle 2026-2027](https://tea.texas.gov/educators/superintendents/laso-cycle-2026-2027-pdf-published-october-22-2026-1-0.pdf) |
-| Mentor Program Allotment repeal | [Texas Register, Oct 30, 2026](https://www.sos.state.tx.us/texreg/archive/October302026/Adopted%20Rules/19.EDUCATION.html) |
+| Mentor Program Allotment repeal | [Texas Register, Oct 30, 2026](https://www.sos.texas.gov/sites/default/files/register/issue-1f77598b-2026-10-30/html/October302026/Adopted%20Rules/19.EDUCATION.html) |
 | Optional participation, participant count, Grow Your Own | [Dallas Express](https://dallasexpress.com/education/texas-announces-40-million-to-support-teacher-preparation-and-mentoring/) |

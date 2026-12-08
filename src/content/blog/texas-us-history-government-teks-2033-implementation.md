@@ -10,21 +10,21 @@ tags: ["Texas teachers", "TEKS", "social studies", "SBOE", "Texas rules"]
 
 > **General information, not legal advice.** This post summarizes newly adopted State Board of Education rules. Your district decides its own scope and sequence and how it prepares. Read the official rules linked below and check with your campus or district curriculum team.
 
-Y'all, if you teach high school social studies, you may see a headline this week that new TEKS for U.S. History and U.S. Government take effect this Thursday, **December 3, 2026** ([Texas Register, Nov 27, 2026](https://www.sos.state.tx.us/texreg/archive/November272026/Adopted%20Rules/19.EDUCATION.html); [TEA SBOE adopted rules](https://tea.texas.gov/laws-and-rules/sboe-rules-tac/adopted-state-board-education-rules-not-yet-effective)). Before you tear up your scope and sequence, take a breath. The same rules say districts implement them beginning with the **2033-2034 school year** ([TEA adopted rule, §113.24-113.25](https://tea.texas.gov/laws-and-rules/sboe-rules-tac/sboe-adopted/26-11-113-24-25.pdf)).
+Y'all, if you teach high school social studies, you may see a headline this week that new TEKS for U.S. History and U.S. Government take effect this Thursday, **December 3, 2026** ([Texas Register, Nov 27, 2026](https://www.sos.texas.gov/sites/default/files/register/issue-4801c81b-2026-11-27/html/November272026/Adopted%20Rules/19.EDUCATION.html); [TEA SBOE adopted rules](https://tea.texas.gov/laws-and-rules/sboe-rules-tac/adopted-state-board-education-rules-not-yet-effective)). Before you tear up your scope and sequence, take a breath. The same rules say districts implement them beginning with the **2033-2034 school year** ([TEA adopted rule, §113.24-113.25](https://tea.texas.gov/laws-and-rules/sboe-rules-tac/sboe-adopted/26-11-113-24-25.pdf)).
 
-The State Board of Education (SBOE) filed the new sections, 19 TAC §113.24 and §113.25, with the Secretary of State on November 13, 2026 ([Texas Register](https://www.sos.state.tx.us/texreg/archive/November272026/Adopted%20Rules/19.EDUCATION.html)). They were adopted with changes from the version proposed in May, and they implement House Bill 824 and Senate Bill 24 from the 2025 legislative session ([TEA adopted rule, §113.24-113.25](https://tea.texas.gov/laws-and-rules/sboe-rules-tac/sboe-adopted/26-11-113-24-25.pdf); [HB 824 bill history](https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB824); [SB 24 bill history](https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB24)).
+The State Board of Education (SBOE) filed the new sections, 19 TAC §113.24 and §113.25, with the Secretary of State on November 13, 2026 ([Texas Register](https://www.sos.texas.gov/sites/default/files/register/issue-4801c81b-2026-11-27/html/November272026/Adopted%20Rules/19.EDUCATION.html)). They were adopted with changes from the version proposed in May, and they implement House Bill 824 and Senate Bill 24 from the 2025 legislative session ([TEA adopted rule, §113.24-113.25](https://tea.texas.gov/laws-and-rules/sboe-rules-tac/sboe-adopted/26-11-113-24-25.pdf); [HB 824 bill history](https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB824); [SB 24 bill history](https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB24)).
 
 ## What changed
 
-The same Texas Register issue carried three high school social studies adoptions ([Texas Register](https://www.sos.state.tx.us/texreg/archive/November272026/Adopted%20Rules/19.EDUCATION.html)):
+The same Texas Register issue carried three high school social studies adoptions ([Texas Register](https://www.sos.texas.gov/sites/default/files/register/issue-4801c81b-2026-11-27/html/November272026/Adopted%20Rules/19.EDUCATION.html)):
 
-- **§113.24 U.S. History Studies and §113.25 U.S. Government:** effective December 3, 2026; implemented beginning in 2033-2034 ([Texas Register](https://www.sos.state.tx.us/texreg/archive/November272026/Adopted%20Rules/19.EDUCATION.html); [TEA adopted rule, §113.24-113.25](https://tea.texas.gov/laws-and-rules/sboe-rules-tac/sboe-adopted/26-11-113-24-25.pdf)).
-- **§113.26 Applied Personal Financial Literacy:** effective July 1, 2027; implemented beginning in 2028-2029 ([Texas Register](https://www.sos.state.tx.us/texreg/archive/November272026/Adopted%20Rules/19.EDUCATION.html); [TEA adopted rule, §113.26](https://tea.texas.gov/laws-and-rules/sboe-rules-tac/sboe-adopted/26-11-113-26.pdf)).
-- **§113.27 World History Studies and §113.28 World Geography Studies:** effective July 1, 2027; implemented beginning in 2033-2034 ([Texas Register](https://www.sos.state.tx.us/texreg/archive/November272026/Adopted%20Rules/19.EDUCATION.html); [TEA adopted rule, §113.27-113.28](https://tea.texas.gov/laws-and-rules/sboe-rules-tac/sboe-adopted/26-11-113-27-28.pdf)).
+- **§113.24 U.S. History Studies and §113.25 U.S. Government:** effective December 3, 2026; implemented beginning in 2033-2034 ([Texas Register](https://www.sos.texas.gov/sites/default/files/register/issue-4801c81b-2026-11-27/html/November272026/Adopted%20Rules/19.EDUCATION.html); [TEA adopted rule, §113.24-113.25](https://tea.texas.gov/laws-and-rules/sboe-rules-tac/sboe-adopted/26-11-113-24-25.pdf)).
+- **§113.26 Applied Personal Financial Literacy:** effective July 1, 2027; implemented beginning in 2028-2029 ([Texas Register](https://www.sos.texas.gov/sites/default/files/register/issue-4801c81b-2026-11-27/html/November272026/Adopted%20Rules/19.EDUCATION.html); [TEA adopted rule, §113.26](https://tea.texas.gov/laws-and-rules/sboe-rules-tac/sboe-adopted/26-11-113-26.pdf)).
+- **§113.27 World History Studies and §113.28 World Geography Studies:** effective July 1, 2027; implemented beginning in 2033-2034 ([Texas Register](https://www.sos.texas.gov/sites/default/files/register/issue-4801c81b-2026-11-27/html/November272026/Adopted%20Rules/19.EDUCATION.html); [TEA adopted rule, §113.27-113.28](https://tea.texas.gov/laws-and-rules/sboe-rules-tac/sboe-adopted/26-11-113-27-28.pdf)).
 
 ## Effective vs. implemented
 
-I'll admit my first reaction was, why would a rule take effect years before anyone teaches it? The SBOE approved the U.S. History and Government sections by a two-thirds vote so they could take effect early. The board said the earlier date "will enable school systems to begin preparing for implementation of the new TEKS" ([Texas Register](https://www.sos.state.tx.us/texreg/archive/November272026/Adopted%20Rules/19.EDUCATION.html)).
+I'll admit my first reaction was, why would a rule take effect years before anyone teaches it? The SBOE approved the U.S. History and Government sections by a two-thirds vote so they could take effect early. The board said the earlier date "will enable school systems to begin preparing for implementation of the new TEKS" ([Texas Register](https://www.sos.texas.gov/sites/default/files/register/issue-4801c81b-2026-11-27/html/November272026/Adopted%20Rules/19.EDUCATION.html)).
 
 The implementation year was set at adoption. The board's notice says the implementation subsection "was updated to the 2033-2034 school year" ([TEA adopted rule, §113.24-113.25](https://tea.texas.gov/laws-and-rules/sboe-rules-tac/sboe-adopted/26-11-113-24-25.pdf)). Here's how I think about it: "effective" means the rule is on the books. "Implemented" is when districts must teach it.
 
@@ -60,7 +60,7 @@ If anything here reaches your kids sooner, it's personal finance. House Bill 27 
 
 ## Key dates
 
-- **December 3, 2026:** U.S. History and Government TEKS take effect ([Texas Register](https://www.sos.state.tx.us/texreg/archive/November272026/Adopted%20Rules/19.EDUCATION.html); [TEA SBOE adopted rules](https://tea.texas.gov/laws-and-rules/sboe-rules-tac/adopted-state-board-education-rules-not-yet-effective)).
+- **December 3, 2026:** U.S. History and Government TEKS take effect ([Texas Register](https://www.sos.texas.gov/sites/default/files/register/issue-4801c81b-2026-11-27/html/November272026/Adopted%20Rules/19.EDUCATION.html); [TEA SBOE adopted rules](https://tea.texas.gov/laws-and-rules/sboe-rules-tac/adopted-state-board-education-rules-not-yet-effective)).
 - **July 1, 2027:** Personal Financial Literacy, World History, and World Geography TEKS take effect ([TEA SBOE adopted rules](https://tea.texas.gov/laws-and-rules/sboe-rules-tac/adopted-state-board-education-rules-not-yet-effective)).
 - **2028-2029:** Applied Personal Financial Literacy implemented ([TEA adopted rule, §113.26](https://tea.texas.gov/laws-and-rules/sboe-rules-tac/sboe-adopted/26-11-113-26.pdf)).
 - **2033-2034:** U.S. History, Government, World History, and World Geography implemented ([TEA adopted rule, §113.24-113.25](https://tea.texas.gov/laws-and-rules/sboe-rules-tac/sboe-adopted/26-11-113-24-25.pdf); [TEA adopted rule, §113.27-113.28](https://tea.texas.gov/laws-and-rules/sboe-rules-tac/sboe-adopted/26-11-113-27-28.pdf)).
@@ -69,7 +69,7 @@ If anything here reaches your kids sooner, it's personal finance. House Bill 27 
 
 ### When do the new U.S. History and Government TEKS take effect?
 
-19 TAC §113.24 and §113.25 take effect December 3, 2026, and districts implement them beginning with the 2033-2034 school year ([Texas Register](https://www.sos.state.tx.us/texreg/archive/November272026/Adopted%20Rules/19.EDUCATION.html); [TEA adopted rule, §113.24-113.25](https://tea.texas.gov/laws-and-rules/sboe-rules-tac/sboe-adopted/26-11-113-24-25.pdf)).
+19 TAC §113.24 and §113.25 take effect December 3, 2026, and districts implement them beginning with the 2033-2034 school year ([Texas Register](https://www.sos.texas.gov/sites/default/files/register/issue-4801c81b-2026-11-27/html/November272026/Adopted%20Rules/19.EDUCATION.html); [TEA adopted rule, §113.24-113.25](https://tea.texas.gov/laws-and-rules/sboe-rules-tac/sboe-adopted/26-11-113-24-25.pdf)).
 
 ### Do I have to teach the new U.S. History or Government TEKS this year?
 
@@ -77,7 +77,7 @@ No. The rules say school districts implement them beginning with the 2033-2034 s
 
 ### What about World History and World Geography?
 
-The new World History Studies and World Geography Studies TEKS take effect July 1, 2027, and are implemented beginning with the 2033-2034 school year ([Texas Register](https://www.sos.state.tx.us/texreg/archive/November272026/Adopted%20Rules/19.EDUCATION.html); [TEA adopted rule, §113.27-113.28](https://tea.texas.gov/laws-and-rules/sboe-rules-tac/sboe-adopted/26-11-113-27-28.pdf)).
+The new World History Studies and World Geography Studies TEKS take effect July 1, 2027, and are implemented beginning with the 2033-2034 school year ([Texas Register](https://www.sos.texas.gov/sites/default/files/register/issue-4801c81b-2026-11-27/html/November272026/Adopted%20Rules/19.EDUCATION.html); [TEA adopted rule, §113.27-113.28](https://tea.texas.gov/laws-and-rules/sboe-rules-tac/sboe-adopted/26-11-113-27-28.pdf)).
 
 ### When does the new personal financial literacy course start?
 
@@ -85,7 +85,7 @@ The Applied Personal Financial Literacy TEKS are implemented beginning with the 
 
 ### Why is the rule effective now if teaching starts years later?
 
-The SBOE said the earlier effective date will enable school systems to begin preparing for implementation of the new TEKS ([Texas Register](https://www.sos.state.tx.us/texreg/archive/November272026/Adopted%20Rules/19.EDUCATION.html)).
+The SBOE said the earlier effective date will enable school systems to begin preparing for implementation of the new TEKS ([Texas Register](https://www.sos.texas.gov/sites/default/files/register/issue-4801c81b-2026-11-27/html/November272026/Adopted%20Rules/19.EDUCATION.html)).
 
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
@@ -103,7 +103,7 @@ The SBOE said the earlier effective date will enable school systems to begin pre
 
 | Topic | Source |
 |---|---|
-| Filing dates, effective dates, adoption notices, public comments | [Texas Register, Nov 27, 2026, Adopted Rules, Title 19 (Education)](https://www.sos.state.tx.us/texreg/archive/November272026/Adopted%20Rules/19.EDUCATION.html) |
+| Filing dates, effective dates, adoption notices, public comments | [Texas Register, Nov 27, 2026, Adopted Rules, Title 19 (Education)](https://www.sos.texas.gov/sites/default/files/register/issue-4801c81b-2026-11-27/html/November272026/Adopted%20Rules/19.EDUCATION.html) |
 | U.S. History and U.S. Government standards, implementation year, HB 27 background | [TEA, Adopted New 19 TAC §113.24 and §113.25 (PDF)](https://tea.texas.gov/laws-and-rules/sboe-rules-tac/sboe-adopted/26-11-113-24-25.pdf) |
 | Applied Personal Financial Literacy standards and implementation year | [TEA, Adopted New 19 TAC §113.26 (PDF)](https://tea.texas.gov/laws-and-rules/sboe-rules-tac/sboe-adopted/26-11-113-26.pdf) |
 | World History and World Geography standards and implementation year | [TEA, Adopted New 19 TAC §113.27 and §113.28 (PDF)](https://tea.texas.gov/laws-and-rules/sboe-rules-tac/sboe-adopted/26-11-113-27-28.pdf) |

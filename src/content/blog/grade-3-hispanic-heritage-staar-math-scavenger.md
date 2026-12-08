@@ -50,15 +50,13 @@ Mercado walk → festival facts → family kitchen two-steps → neighborhood ma
 
 ## A Hispanic Heritage-themed station scavenger hunt
 
-Here is the matching Teach4 Texas resource, which is currently unavailable.
-
 A Hispanic Heritage-themed station scavenger hunt is an activity format teachers can build: stations where students practice one-step and two-step addition and subtraction within 1,000 (3.4A), multiplication facts through 10×10 (3.4F), and number-pair tables (3.5E), followed by a short mixed rally. Keep the celebration kid-safe: no stereotypes, no costume caricature, no licensed characters.
 
 What it is *not*: a color-by-number stack, an escape room with bare facts, Number Vault, or a quiz-show board with a heritage sticker. The hunt only opens when kids solve real 3.4A / 3.4F / 3.5E items — which is exactly what teachers need when they search “Hispanic Heritage Month math” and refuse another maze.
 
-For another Grade 3 STAAR math activity, try our **[Labor Day Math Escape Room | Grade 3 STAAR Review | TEKS 3.4K 3.4G 3.5A](https://www.teacherspayteachers.com/Product/Labor-Day-Math-Escape-Room-Grade-3-STAAR-Review-TEKS-3.4K-3.4G-3.5A-17517520)** ($3.99).
+For another Grade 3 STAAR math activity, try our **[Labor Day Math Escape Room | Grade 3 STAAR Review | TEKS 3.4K 3.4G 3.5A](https://www.teacherspayteachers.com/Product/Labor-Day-Math-Escape-Room-Grade-3-STAAR-Review-TEKS-34K-34G-35A-17517520)** ($3.99).
 
-If you need a September 15–October 15 math block that honors culture and still moves STAAR readiness, run the station scavenger hunt, and debrief the two most common misses the next morning (usually the table columns or the two-step story). That debrief is where the transfer sticks.
+If you need a September 15–October 15 math block that honors culture and still moves STAAR readiness, run the station scavenger hunt and debrief the two most common misses the next morning (usually the table columns or the two-step story). That debrief is where the transfer sticks.
 
 ## Closing
 

@@ -59,7 +59,7 @@ Now a student who picks 28 can see that 28 is the whole bar, not the piece the q
 
 ## The one we built for this: Number Vault Grade 3
 
-**[Number Vault Grade 3 STAAR Math Escape Room | TEKS 3.4K 3.5B 3.4A |Google Slides](https://www.teacherspayteachers.com/Product/Number-Vault-Grade-3-STAAR-Math-Escape-Room-TEKS-34K-35B-34A-Google-Slides-17460089)** ($4.99) is a self-checking Google Slides escape room. Your class joins the Number Corps (Commander Mia, Cadet Jake, Cadet Avery and the vault robot NUM-3) to open a sealed vault.
+**[3rd Grade Math Escape Room | Multiplication & Division Word Problems | TEKS 3.4K](https://www.teacherspayteachers.com/Product/3rd-Grade-Math-Escape-Room-Multiplication-Division-Word-Problems-TEKS-34K-17460089)** ($4.99) is a self-checking Google Slides escape room. Your class joins the Number Corps (Commander Mia, Cadet Jake, Cadet Avery and the vault robot NUM-3) to open a sealed vault.
 
 - **Gate 1, Sum Cipher (3.4A):** addition and subtraction within 1,000, most of them two-step.
 - **Gate 2, Multiplier Gate (3.4K):** one-step multiplication and division with equal groups and arrays.

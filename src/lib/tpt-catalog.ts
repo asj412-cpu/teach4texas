@@ -17,6 +17,12 @@ export type TptListing = {
   featured?: boolean;
   /** Live Pinterest pin URL for this listing; Pin It links here instead of the create-pin button. */
   pin?: string;
+  /**
+   * Paused/hidden on TPT (product URL redirects to the store). The entry stays in the
+   * catalog so it can be relisted by removing this flag; cards, featured slots and
+   * Pin It links for it are not rendered while it is set.
+   */
+  paused?: boolean;
 };
 
 const TPT = 'https://www.teacherspayteachers.com/Product';
@@ -31,7 +37,7 @@ export const TPT_LISTINGS: TptListing[] = [
   {
     id: '18020793',
     href: `${TPT}/Christmas-Math-Escape-Room-Grade-4-STAAR-Review-Comparing-Fractions-Area-18020793`,
-    image: '/images/covers/tpt-18020793-cover-297915ed.jpg',
+    image: '/images/covers/tpt-18020793-cover-b0c15c07.jpg',
     pin: 'https://www.pinterest.com/pin/1147503180094957291/',
     title: 'Christmas Math Escape Room | Grade 4 STAAR Review | Comparing Fractions & Area',
     description:
@@ -153,6 +159,8 @@ export const TPT_LISTINGS: TptListing[] = [
   {
     id: '17547396',
     href: `${TPT}/Hispanic-Heritage-Scavenger-Hunt-Grade-3-STAAR-Math-TEKS-34A-34F-35E-17547396`,
+    // Paused on TPT 2026-12-08 ~1:58pm CT (product URL 301s to the store). Kept here for relisting.
+    paused: true,
     image: '/images/covers/tpt-17547396-cover-c1a0f2bb.jpg',
     title: 'Hispanic Heritage Scavenger Hunt | Grade 3 STAAR Math | TEKS 3.4A 3.4F 3.5E',
     description:
@@ -435,7 +443,7 @@ export const TPT_LISTINGS: TptListing[] = [
     image: '/images/covers/tpt-15609323-cover-ab7c6039.jpg',
     title: 'STAAR Math Task Cards Grade 4 | 32 TEKS-Aligned Questions with Visuals',
     description:
-      '32 Grade 4 math task cards covering TEKS 4.2–4.9 with STAAR 2.0-style items. About half include visual aids.',
+      '32 Grade 4 math task cards covering TEKS 4.2–4.10 with STAAR 2.0-style items. About half include visual aids.',
     price: '$4.99',
     category: 'classroom',
   },
@@ -571,8 +579,8 @@ export const SCORE_DESK_APP = {
 };
 
 export const listingsByCategory = (category: TptCategory) =>
-  TPT_LISTINGS.filter((item) => item.category === category);
+  TPT_LISTINGS.filter((item) => item.category === category && !item.paused);
 
-export const featuredListings = () => TPT_LISTINGS.filter((item) => item.featured);
+export const featuredListings = () => TPT_LISTINGS.filter((item) => item.featured && !item.paused);
 
 export { TPT_STORE_URL };

@@ -25,6 +25,7 @@ const resolved = months.map((m) => ({
   cards: m.cards.map((c) => {
     const l = byId.get(c.id);
     if (!l) throw new Error(`Seasonal card ${c.id} is not in the verified catalog`);
+    if (l.paused) return null; // paused on TPT: hide the card (and its Pin It / TPT links)
     const imagePath = l.image ?? `/images/seasonal/tpt-${c.id}-cover.jpg`;
     const image = `${SITE}${imagePath}`;
     const pinDescription = `${l.title} | Seasonal STAAR math from Teach4 Texas`;
@@ -33,8 +34,8 @@ const resolved = months.map((m) => ({
       'https://www.pinterest.com/pin/create/button/?' +
       new URLSearchParams({ url: PAGE_URL, media: image, description: pinDescription }).toString();
     return { ...c, listing: l, image, imagePath, pinHref };
-  }),
-}));
+  }).filter((c): c is NonNullable<typeof c> => c !== null),
+})).filter((m) => m.cards.length > 0);
 const allCards = resolved.flatMap((m) => m.cards);
 
 const faqs = [

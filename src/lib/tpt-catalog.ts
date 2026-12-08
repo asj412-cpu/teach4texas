@@ -401,9 +401,9 @@ export const TPT_LISTINGS: TptListing[] = [
   },
   {
     id: '15602165',
-    href: `${TPT}/Fun-STAAR-Aligned-RLA-Lesson-Plans-Grades-3-5-Reading-Writing-Activities-15602165`,
+    href: `${TPT}/STAAR-Aligned-RLA-Lesson-Plans-Grades-3-5-Inference-Poetry-Debate-Passages-15602165`,
     image: '/images/covers/tpt-15602165-cover-a69b3ea2.jpg',
-    title: 'Fun STAAR-Aligned RLA Lesson Plans Grades 3-5 | Reading & Writing Activities',
+    title: 'STAAR-Aligned RLA Lesson Plans Grades 3-5 | Inference, Poetry, Debate, Passages',
     description:
       'Five reading and writing lessons that embed STAAR 2.0 question types for grades 3–5.',
     price: '$9.99',

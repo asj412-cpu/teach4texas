@@ -50,7 +50,7 @@ Mercado walk → festival facts → family kitchen two-steps → neighborhood ma
 
 ## One Cadet Corps fix that matches the TEKS
 
-Here is the honest match — one live Teach4 Texas listing, not a catalog dump.
+Here is the matching Teach4 Texas resource, which is currently unavailable.
 
 **Hispanic Heritage Scavenger Hunt | Grade 3 STAAR Math | TEKS 3.4A 3.4F 3.5E** ($4.99) is a Cadet Corps Google Slides + printable scavenger with **four hunt stations and a Heritage Rally**: Mercado Walk (one-step add/subtract within 1,000), Festival Plaza (facts through 10×10), Family Kitchen (two-step add/subtract), Neighborhood Map (number-pair tables), then a mixed rally that builds the code **FEST**. Self-checking with hints, station tracker, answer key, and kid-safe celebration of Hispanic/Latino community — no stereotypes, no costume caricature, no licensed characters. About 45–60 minutes. No calculator, matching Grade 3 STAAR Math.
 

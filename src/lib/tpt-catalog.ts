@@ -30,10 +30,10 @@ export const TPT_LISTINGS: TptListing[] = [
   // Seasonal feature (2026-11-01 switch): Christmas G4 + Holiday bundle lead the homepage featured CTA.
   {
     id: '18020793',
-    href: `${TPT}/Christmas-Escape-Room-Grade-4-STAAR-Math-Compare-Fractions-Area-Data-18020793`,
+    href: `${TPT}/Christmas-Math-Escape-Room-Grade-4-STAAR-Review-Comparing-Fractions-Area-18020793`,
     image: '/images/covers/tpt-18020793-cover-297915ed.jpg',
     pin: 'https://www.pinterest.com/pin/1147503180094957291/',
-    title: 'Christmas Escape Room Grade 4 STAAR Math | Compare Fractions, Area, Data',
+    title: 'Christmas Math Escape Room | Grade 4 STAAR Review | Comparing Fractions & Area',
     description:
       'Grade 4 STAAR math Christmas escape room. 20 STAAR 2.0-style items for TEKS 4.3D, 4.5D, 4.9A (compare fractions with different numerators and denominators, perimeter and area of rectangles, frequency tables, dot plots, and stem-and-leaf plots). 4 workshop scenes + Gift Gate boss. Self-checking Cadet Corps Google Slides + printable missions. Not a scavenger hunt.',
     price: '$4.99',
@@ -280,9 +280,9 @@ export const TPT_LISTINGS: TptListing[] = [
   },
   {
     id: '17460089',
-    href: `${TPT}/Number-Vault-Grade-3-STAAR-Math-Escape-Room-TEKS-34K-35B-34A-Google-Slides-17460089`,
+    href: `${TPT}/3rd-Grade-Math-Escape-Room-Multiplication-Division-Word-Problems-TEKS-34K-17460089`,
     image: '/images/covers/tpt-17460089-cover-4c86edbc.jpg',
-    title: 'Number Vault Grade 3 STAAR Math Escape Room | TEKS 3.4K 3.5B 3.4A |Google Slides',
+    title: '3rd Grade Math Escape Room | Multiplication & Division Word Problems | TEKS 3.4K',
     description:
       'Grade 3 STAAR math escape room. Word problems, multiple-choice, arrays, and strip diagrams. Self-checking Google Slides.',
     price: '$4.99',
@@ -300,9 +300,9 @@ export const TPT_LISTINGS: TptListing[] = [
   },
   {
     id: '17460004',
-    href: `${TPT}/Number-Vault-Grade-5-STAAR-Math-Escape-Room-TEKS-53E-54B-52A-Google-Slides-17460004`,
+    href: `${TPT}/5th-Grade-Math-Escape-Room-STAAR-Review-Decimal-Multiplication-Equations-17460004`,
     image: '/images/covers/tpt-17460004-cover-ba8ce502.jpg',
-    title: 'Number Vault Grade 5 STAAR Math Escape Room | TEKS 5.3E 5.4B 5.2A |Google Slides',
+    title: '5th Grade Math Escape Room | STAAR Review | Decimal Multiplication & Equations',
     description:
       'Grade 5 STAAR math escape room. Word problems, multiple-choice, equations with a letter, and decimal place value through thousandths.',
     price: '$4.99',
@@ -361,9 +361,9 @@ export const TPT_LISTINGS: TptListing[] = [
   },
   {
     id: '15593390',
-    href: `${TPT}/T-TESS-Observation-Prep-Kit-Plan-for-Distinguished-PrePost-Templates-15593390`,
+    href: `${TPT}/T-TESS-Observation-Prep-Kit-Pre-Post-Conference-Templates-Evidence-Log-15593390`,
     image: '/images/covers/tpt-15593390-cover-ecce139c.jpg',
-    title: 'T-TESS Observation Prep Kit | Plan for Distinguished | Pre/Post Templates',
+    title: 'T-TESS Observation Prep Kit | Pre & Post Conference Templates | Evidence Log',
     description:
       'Domain-by-domain planning guides, pre/post observation templates, evidence log, and self-scoring for all 16 dimensions.',
     price: '$6.99',
@@ -371,9 +371,9 @@ export const TPT_LISTINGS: TptListing[] = [
   },
   {
     id: '18573905',
-    href: `${TPT}/T-TESS-Middle-of-Year-Evidence-Goal-Progress-Kit-Conference-Prep-Editable-18573905`,
+    href: `${TPT}/T-TESS-Mid-Year-Conference-Prep-Evidence-Tracker-Goal-Progress-Kit-18573905`,
     image: '/images/covers/tpt-18573905-cover-46217410.jpg',
-    title: 'T-TESS Middle-of-Year Evidence + Goal-Progress Kit | Conference Prep | Editable',
+    title: 'T-TESS Mid-Year Conference Prep | Evidence Tracker & Goal Progress Kit',
     description:
       'Mid-year T-TESS evidence tracker, goal-progress check, and conference-prep sheets for all 16 dimensions. Editable and printable.',
     price: '$5.99',
@@ -401,9 +401,9 @@ export const TPT_LISTINGS: TptListing[] = [
   },
   {
     id: '15602165',
-    href: `${TPT}/Fun-STAAR-Aligned-RLA-Lesson-Plans-Grades-3-5-Reading-Writing-Activities-15602165`,
+    href: `${TPT}/STAAR-Aligned-RLA-Lesson-Plans-Grades-3-5-Inference-Poetry-Debate-Passages-15602165`,
     image: '/images/covers/tpt-15602165-cover-a69b3ea2.jpg',
-    title: 'Fun STAAR-Aligned RLA Lesson Plans Grades 3-5 | Reading & Writing Activities',
+    title: 'STAAR-Aligned RLA Lesson Plans Grades 3-5 | Inference, Poetry, Debate, Passages',
     description:
       'Five reading and writing lessons that embed STAAR 2.0 question types for grades 3–5.',
     price: '$9.99',

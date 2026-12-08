@@ -45,7 +45,7 @@ Mentors who support PREP-funded teachers must complete Texas Mentorship Training
 
 Got your mentee after school started? If you were assigned before February 1, you still get the full $1,000. You'll complete missed TMT modules asynchronously, with an artifact for each module, all checks, and at least 85% on module assessments ([TEA PREP Guidebook v2](https://tea.texas.gov/educators/educator-initiatives-and-performance/prep-guidebook-v2.pdf)).
 
-Helping a new teacher get ready for observations? Our [T-TESS observation tips](/blog/ttess-observation-tips-tia) can help, and the [T-TESS Observation Prep Kit](https://www.teacherspayteachers.com/Product/T-TESS-Observation-Prep-Kit-Plan-for-Distinguished-PrePost-Templates-15593390) gives you pre/post observation templates to work through together.
+Helping a new teacher get ready for observations? Our [T-TESS observation tips](/blog/ttess-observation-tips-tia) can help, and the [T-TESS Observation Prep Kit](https://www.teacherspayteachers.com/Product/T-TESS-Observation-Prep-Kit-Pre-Post-Conference-Templates-Evidence-Log-15593390) gives you pre/post observation templates to work through together.
 
 ## Residencies and Grow Your Own
 

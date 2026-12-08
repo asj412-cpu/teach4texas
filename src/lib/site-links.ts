@@ -81,8 +81,8 @@ export const TPT_PRODUCTS = {
     label: 'Thanksgiving Escape Room Grade 4 STAAR Math',
   },
   christmasEscapeG4: {
-    href: 'https://www.teacherspayteachers.com/Product/Christmas-Escape-Room-Grade-4-STAAR-Math-Compare-Fractions-Area-Data-18020793',
-    label: 'Christmas Escape Room Grade 4 STAAR Math',
+    href: 'https://www.teacherspayteachers.com/Product/Christmas-Math-Escape-Room-Grade-4-STAAR-Review-Comparing-Fractions-Area-18020793',
+    label: 'Christmas Math Escape Room | Grade 4 STAAR Review',
   },
   holidayEscapeBundleG4: {
     href: 'https://www.teacherspayteachers.com/Product/Holiday-Escape-Room-Bundle-Grade-4-STAAR-Math-Halloween-Thanksgiving-Christmas-18041613',

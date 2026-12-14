@@ -9,12 +9,15 @@ export function TurkeyMascot({
   line,
   reducedMotion = false,
   winter = false,
+  largeLine = false,
 }: {
   mood?: MascotMood;
   line?: string;
   reducedMotion?: boolean;
   /** Winter persona. Classic SVG below is unchanged when this is omitted. */
   winter?: boolean;
+  /** Student phone: the line is something to act on, so it renders at 20px. Host and finale keep 16px. */
+  largeLine?: boolean;
 }) {
   const bob =
     reducedMotion || mood === "idle"
@@ -69,7 +72,7 @@ export function TurkeyMascot({
           <ellipse cx="48" cy="95" rx="8" ry="4" fill="#5c3317" />
           <ellipse cx="72" cy="95" rx="8" ry="4" fill="#5c3317" />
           {mood === "cheer" && (
-            <text x="60" y="18" textAnchor="middle" fontSize="14">
+            <text x="60" y="18" textAnchor="middle" fontSize="16">
               ★
             </text>
           )}
@@ -85,8 +88,8 @@ export function TurkeyMascot({
         <div
           className={
             winter
-              ? "ev-bubble relative mb-4 max-w-[11rem] rounded-2xl bg-white px-3 py-2 text-base font-semibold text-t4t-navy shadow sm:max-w-[14rem]"
-              : "ev-bubble relative mb-4 max-w-xs rounded-2xl bg-white px-3 py-2 text-base font-semibold text-t4t-navy shadow"
+              ? `ev-bubble relative mb-4 max-w-[11rem] rounded-2xl bg-white px-3 py-2 ${largeLine ? "text-xl" : "text-base"} font-semibold text-t4t-navy shadow sm:max-w-[14rem]`
+              : `ev-bubble relative mb-4 max-w-xs rounded-2xl bg-white px-3 py-2 ${largeLine ? "text-xl" : "text-base"} font-semibold text-t4t-navy shadow`
           }
         >
           <span className="absolute -left-2 bottom-3 h-0 w-0 border-y-8 border-r-8 border-y-transparent border-r-white" />

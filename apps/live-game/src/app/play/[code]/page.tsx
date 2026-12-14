@@ -42,6 +42,7 @@ export default function PlayPage() {
   const showFloatingNotice = gameType !== "bingo" && (tap === "retrying" || tap === "failed" || tap === "rejected");
   return (
     <>
+      <ConnectionBanner state={conn === "ended" ? "ok" : conn} />
       <PlayPageBody onConnection={setConn} onTap={setTap} onGameType={setGameType} tapNotice={tap} />
       {showFloatingNotice ? (
         <div
@@ -58,7 +59,6 @@ export default function PlayPage() {
           </p>
         </div>
       ) : null}
-      <ConnectionBanner state={conn === "ended" ? "ok" : conn} />
     </>
   );
 }
@@ -86,11 +86,11 @@ function PlayPageBody({
   }, [view?.game_type, onGameType]);
 
   // A single 404/5xx/network error is never fatal: see lib/poll-backoff.ts.
-  const poll = useCallback(async (): Promise<PollOutcome> => {
+  const poll = useCallback(async (signal: AbortSignal): Promise<PollOutcome> => {
     if (!playerId) return "ok";
     const res = await fetch(
       `/api/rooms/${code}?player_id=${encodeURIComponent(playerId)}`,
-      { cache: "no-store" },
+      { cache: "no-store", signal },
     );
     const data = await res.json().catch(() => null);
     const outcome = outcomeForStatus(res.status, res.ok && Boolean(data?.ok));

@@ -45,11 +45,12 @@ export default function HostPage() {
   const [conn, setConn] = useState<ConnState>("ok");
   return (
     <>
-      <HostPageBody onConnection={setConn} />
       <ConnectionBanner
         state={conn}
+        projected
         endedText="Room ended or not found. Start a new room from your game."
       />
+      <HostPageBody onConnection={setConn} />
     </>
   );
 }
@@ -113,11 +114,12 @@ function HostPageBody({ onConnection }: { onConnection: (s: ConnState) => void }
     };
   }, []);
 
-  const poll = useCallback(async (): Promise<PollOutcome> => {
+  const poll = useCallback(async (signal: AbortSignal): Promise<PollOutcome> => {
     if (!hostToken || !roomCode) return "ok";
     const res = await fetch(`/api/rooms/${roomCode}`, {
       headers: { Authorization: `Bearer ${hostToken}` },
       cache: "no-store",
+      signal,
     });
     const data = await res.json().catch(() => null);
     const outcome = outcomeForStatus(res.status, res.ok && Boolean(data?.ok));

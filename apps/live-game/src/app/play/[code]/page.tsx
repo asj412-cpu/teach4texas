@@ -412,7 +412,7 @@ function PlayPageBody({
     return (
       <VaultScene skin={view.skin}>
         <div className="mx-auto max-w-lg px-4 py-6">
-          <p className="mb-3 text-center text-xs font-black uppercase tracking-wider text-amber-200">
+          <p className="mb-3 text-center text-base font-black uppercase tracking-wider text-amber-200">
             {kidPlainText(view.title, 60)} · {view.my_display_name} ·{" "}
             <span className="text-amber-300">{view.my_score} pts</span>
           </p>

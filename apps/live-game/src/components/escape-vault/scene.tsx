@@ -172,7 +172,7 @@ export function UnlockCelebration({ trigger, label }: { trigger: string | null; 
       <Confetti n={40} />
       <span className="ev-ring" />
       <div className="text-center">
-        <p className="dd-title text-6xl font-black uppercase sm:text-7xl">Unlocked!</p>
+        <p className="dd-title text-5xl font-black uppercase sm:text-7xl">Unlocked!</p>
         <p className="mt-3 text-xl font-bold text-amber-100 drop-shadow">{label}</p>
       </div>
     </div>

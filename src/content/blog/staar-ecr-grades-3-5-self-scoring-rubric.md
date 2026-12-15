@@ -26,7 +26,7 @@ TEA scores the essay with a 5-point rubric that has two separate traits ([TEA, S
 Three details from TEA's documents matter for how you teach:
 
 1. **A 0 for ideas means a 0 for conventions.** TEA's Grades 3–5 rubrics say so directly. Clean spelling can't rescue an essay with nothing to score ([Informational rubric, Grades 3–5](https://tea.texas.gov/data-reports/staar/tx-staar-informational-rubric-g3-5.pdf); [Argument/opinion rubric, Grades 3–5](https://tea.texas.gov/data-reports/staar/tx-staar-arg-opinion-rubric-g3-5.pdf)).
-2. **Two scorers, so the real scale is 0–10.** Each essay is scored by two scorers, and the two scores are added together (same Grade 4 scoring guide). In class, one score out of 5 is plenty.
+2. **An automated engine scores the essay, and humans check at least 25 percent.** TEA says each response is first scored by an automated scoring engine, and at least 25 percent of responses are then routed to trained human scorers, whose scores are used to monitor the engine. Responses the engine flags as unusual or low confidence also go to humans, and a human score is the score of record. Scores are not added together, so the scale is 0–5. In class, one score out of 5 is plenty.
 3. **With paired passages, one text is enough.** At Grades 3–5, the rubric accepts evidence drawn from at least one of the texts. Kids who think they have to quote both passages often run out of time.
 
 ## The TEKS behind the essay
@@ -85,7 +85,7 @@ So you know what you're getting:
 - **It's a rubric set, not a practice pack.** It has no passages and no prompt bank, and it includes only one sample prompt and response. You'll bring the passages, like "The Corner Lot" above or TEA's released tests.
 - **It has one exemplar, not an anchor set.** The sample response sits at a single score point (3 of 5). For examples at every score point, use TEA's released scoring guides.
 - **The posters paraphrase TEA's rubric for kids.** They're for teaching and conferring. For your own scoring, use TEA's rubric itself.
-- **Each poster scores one reading, 0–5.** STAAR's two-scorer total of 0–10 isn't shown.
+- **Each poster scores one reading, 0–5.** That is TEA's 5-point ECR scale; there is no second score to add.
 - **It's English only.** There's no Spanish edition.
 
 ## The short version

@@ -36,10 +36,10 @@ export const TPT_LISTINGS: TptListing[] = [
   // Seasonal feature (2026-11-01 switch): Christmas G4 + Holiday bundle lead the homepage featured CTA.
   {
     id: '18020793',
-    href: `${TPT}/Christmas-Math-Escape-Room-Grade-4-STAAR-Review-Comparing-Fractions-Area-18020793`,
+    href: `${TPT}/Christmas-Winter-Break-Math-Escape-Room-Grade-4-STAAR-Fractions-Area-18020793`,
     image: '/images/covers/tpt-18020793-cover-b0c15c07.jpg',
     pin: 'https://www.pinterest.com/pin/1147503180094957291/',
-    title: 'Christmas Math Escape Room | Grade 4 STAAR Review | Comparing Fractions & Area',
+    title: 'Christmas & Winter Break Math Escape Room | Grade 4 STAAR Fractions & Area',
     description:
       'Grade 4 STAAR math Christmas escape room. 20 STAAR 2.0-style items for TEKS 4.3D, 4.5D, 4.9A (compare fractions with different numerators and denominators, perimeter and area of rectangles, frequency tables, dot plots, and stem-and-leaf plots). 4 workshop scenes + Gift Gate boss. Self-checking Cadet Corps Google Slides + printable missions. Not a scavenger hunt.',
     price: '$4.99',
@@ -82,9 +82,9 @@ export const TPT_LISTINGS: TptListing[] = [
   },
   {
     id: '17493531',
-    href: `${TPT}/STAAR-ECR-Rubric-Posters-Recording-Sheets-RLA-3-EOC-17493531`,
+    href: `${TPT}/STAAR-ECR-Rubric-Posters-Template-Extended-Constructed-Response-RLA-3-EOC-17493531`,
     image: '/images/covers/tpt-17493531-cover-db62d5bd.jpg',
-    title: 'STAAR ECR Rubric Posters + Recording Sheets | RLA 3-EOC',
+    title: 'STAAR ECR Rubric Posters & Template | Extended Constructed Response | RLA 3-EOC',
     description:
       'Student rubric posters and empty recording sheets for Grades 3 through EOC RLA. Organization and Development 0–3, Conventions 0–2.',
     price: '$5.99',
@@ -93,9 +93,9 @@ export const TPT_LISTINGS: TptListing[] = [
   },
   {
     id: '17493627',
-    href: `${TPT}/STAAR-SCR-Reading-2-pt-Writing-1-pt-Checklists-3-EOC-17493627`,
+    href: `${TPT}/STAAR-SCR-Checklists-Short-Constructed-Response-2-pt-1-pt-RLA-3-EOC-17493627`,
     image: '/images/covers/tpt-17493627-cover-6a7b3a00.jpg',
-    title: 'STAAR SCR Reading 2-pt & Writing 1-pt Checklists | 3-EOC',
+    title: 'STAAR SCR Checklists | Short Constructed Response 2-pt & 1-pt | RLA 3-EOC',
     description:
       'Short constructed-response checklists for Grades 3 through EOC RLA. Reading SCR 0–2 (answer + evidence). Writing SCR 0–1. Google Slides deck + 4 PDFs.',
     price: '$4.99',
@@ -379,9 +379,9 @@ export const TPT_LISTINGS: TptListing[] = [
   },
   {
     id: '18573905',
-    href: `${TPT}/T-TESS-Mid-Year-Conference-Prep-Evidence-Tracker-Goal-Progress-Kit-18573905`,
+    href: `${TPT}/T-TESS-Evidence-Binder-Mid-Year-Conference-Prep-Goal-Progress-Kit-18573905`,
     image: '/images/covers/tpt-18573905-cover-46217410.jpg',
-    title: 'T-TESS Mid-Year Conference Prep | Evidence Tracker & Goal Progress Kit',
+    title: 'T-TESS Evidence Binder & Mid-Year Conference Prep | Goal Progress Kit',
     description:
       'Mid-year T-TESS evidence tracker, goal-progress check, and conference-prep sheets for all 16 dimensions. Editable and printable.',
     price: '$5.99',

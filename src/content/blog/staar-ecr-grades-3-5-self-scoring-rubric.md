@@ -72,7 +72,7 @@ The goal is for students, after a few rounds, to point to the wall and say which
 
 ## The one we built for this: STAAR ECR Rubric Posters
 
-**[STAAR ECR Rubric Posters + Recording Sheets | RLA 3-EOC](https://www.teacherspayteachers.com/Product/STAAR-ECR-Rubric-Posters-Recording-Sheets-RLA-3-EOC-17493531)** ($5.99) is the student-facing version of that two-trait rubric, built for the routine above.
+**[STAAR ECR Rubric Posters & Template | Extended Constructed Response | RLA 3-EOC](https://www.teacherspayteachers.com/Product/STAAR-ECR-Rubric-Posters-Template-Extended-Constructed-Response-RLA-3-EOC-17493531)** ($5.99) is the student-facing version of that two-trait rubric, built for the routine above.
 
 - **One poster per score.** Each trait has a title poster plus a poster for every score point: development and organization of ideas 3, 2, 1 and 0, and conventions 2, 1 and 0. Each poster has a big number and a first-person, kid-friendly description, like "I stayed on the prompt, but my idea is thin." There's also an "ECR at a glance" poster that adds the traits to a total out of 5, and a "hard rule" poster: no ideas to score means no conventions points.
 - **Four print versions of the same 11 posters.** The Grades 3–8 color set features the Mia, Jake and Avery kid cast. There's also an English I–II teen set, a black-and-gray ink-saver set, and an 11×17 color set for a writing wall.

@@ -109,7 +109,7 @@ export function EscapeVaultPlay({
       />
       <div key={puzzleKey ?? "x"} className="ev-glass gs-rise flex flex-col-reverse items-center gap-2 rounded-3xl p-4 text-center sm:flex-row sm:items-start sm:justify-between sm:text-left">
         <div>
-          <p className="text-sm font-black uppercase tracking-wider text-amber-200">
+          <p className="text-xl font-black uppercase tracking-wider text-amber-200">
             {vault.room_name ?? "Escape"} · Room {vault.room_index + 1}/
             {vault.room_total}
             {vault.room_chip ? ` · ${vault.room_chip}` : ""}
@@ -150,7 +150,7 @@ export function EscapeVaultPlay({
                 disabled={!vault.can_answer || busy}
                 onClick={() => submit({ choice_id: c.id })}
                 data-revealed-correct={isKey ? "true" : undefined}
-                className={`ev-glass ev-choice gs-rise rounded-2xl border-2 px-4 ${vault.answered ? "py-2 text-base" : "py-4 text-lg"} text-left font-bold text-white ${
+                className={`ev-glass ev-choice gs-rise rounded-2xl border-2 px-4 ${vault.answered ? "py-2 text-base" : "py-4 text-xl"} text-left font-bold text-white ${
                   isKey
                     ? "gs-correct"
                     : picked
@@ -189,11 +189,12 @@ export function EscapeVaultPlay({
         className={
           view.skin === "winter"
             ? "flex w-full flex-wrap items-end justify-between gap-3"
-            : "flex items-end justify-between"
+            : "flex flex-wrap items-end justify-between gap-3"
         }
       >
         <TurkeyMascot
           winter={view.skin === "winter"}
+          largeLine
           mood={mood}
           line={
             mood === "idle"
@@ -209,7 +210,7 @@ export function EscapeVaultPlay({
           className={
             view.skin === "winter"
               ? "ev-glass ml-auto rounded-xl px-3 py-2 font-mono text-2xl font-black tracking-[0.35em] text-amber-300"
-              : "ev-glass rounded-xl px-3 py-2 font-mono text-2xl font-black tracking-[0.35em] text-amber-300"
+              : "ev-glass ml-auto rounded-xl px-3 py-2 font-mono text-2xl font-black tracking-[0.35em] text-amber-300"
           }
         >
           {vault.chips.join(" ") || "····"}
@@ -238,7 +239,7 @@ export function EscapeVaultFinal({ view }: { view: PlayerRoomView }) {
     <VaultScene skin={view.skin}>
     {escaped ? <Confetti n={44} /> : null}
     <div className="mx-auto max-w-lg px-4 py-6">
-      <p className="ev-glass mx-auto mb-3 w-fit rounded-full px-4 py-1 text-center text-sm font-bold text-white">
+      <p className="ev-glass mx-auto mb-3 w-fit rounded-full px-4 py-1 text-center text-lg font-bold text-white">
         {kidPlainText(view.my_display_name ?? "", 24)} · Your score: {view.my_score}
       </p>
       <EscapeFinale
@@ -257,7 +258,7 @@ export function EscapeVaultFinal({ view }: { view: PlayerRoomView }) {
         reducedMotion={reduced}
         winter={view.skin === "winter"}
       />
-      <p className="mt-6 text-center text-sm text-white/80">
+      <p className="mt-6 text-center text-base text-white/80">
         Waiting for host to play again…
       </p>
     </div>

@@ -103,6 +103,17 @@ export const TPT_LISTINGS: TptListing[] = [
     featured: true,
   },
   {
+    id: '18925477',
+    href: `${TPT}/ECR-Practice-Grade-4-STAAR-ECR-Prompts-with-Original-Passages-Self-Scoring-18925477`,
+    image: '/images/covers/tpt-18925477-cover-95577df4.jpg',
+    title: 'ECR Practice Grade 4 | STAAR ECR Prompts with Original Passages + Self-Scoring',
+    description:
+      'Weekly Grade 4 STAAR ECR practice: 10 original passages in 8 sets. Students read a passage, plan, write, and self-score on Development and Organization of Ideas (0–3) and Conventions (0–2). TEKS 4.7(B), 4.7(C), 4.12(B), 4.12(C). 57-page student packet, 13-page teacher answer guide with 2 annotated models, and a 64-slide editable PPTX deck.',
+    price: '$4.99',
+    category: 'score-desk',
+    featured: true,
+  },
+  {
     id: '17493690',
     href: `${TPT}/RACE-Constructed-Response-Posters-Daily-Practice-Grades-3-5-17493690`,
     image: '/images/covers/tpt-17493690-cover-fa91c680.jpg',

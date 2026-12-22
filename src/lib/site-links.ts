@@ -9,11 +9,11 @@ export type TptPack = { href: string; label: string };
 
 export const TPT_PRODUCTS = {
   ecr: {
-    href: 'https://www.teacherspayteachers.com/Product/STAAR-ECR-Rubric-Posters-Recording-Sheets-RLA-3-EOC-17493531',
+    href: 'https://www.teacherspayteachers.com/Product/STAAR-ECR-Rubric-Posters-Template-Extended-Constructed-Response-RLA-3-EOC-17493531',
     label: 'STAAR ECR rubric posters',
   },
   scr: {
-    href: 'https://www.teacherspayteachers.com/Product/STAAR-SCR-Reading-2-pt-Writing-1-pt-Checklists-3-EOC-17493627',
+    href: 'https://www.teacherspayteachers.com/Product/STAAR-SCR-Checklists-Short-Constructed-Response-2-pt-1-pt-RLA-3-EOC-17493627',
     label: 'STAAR SCR checklists',
   },
   race: {
@@ -81,8 +81,8 @@ export const TPT_PRODUCTS = {
     label: 'Thanksgiving Escape Room Grade 4 STAAR Math',
   },
   christmasEscapeG4: {
-    href: 'https://www.teacherspayteachers.com/Product/Christmas-Math-Escape-Room-Grade-4-STAAR-Review-Comparing-Fractions-Area-18020793',
-    label: 'Christmas Math Escape Room | Grade 4 STAAR Review',
+    href: 'https://www.teacherspayteachers.com/Product/Christmas-Winter-Break-Math-Escape-Room-Grade-4-STAAR-Fractions-Area-18020793',
+    label: 'Christmas & Winter Break Math Escape Room | Grade 4 STAAR Fractions & Area',
   },
   holidayEscapeBundleG4: {
     href: 'https://www.teacherspayteachers.com/Product/Holiday-Escape-Room-Bundle-Grade-4-STAAR-Math-Halloween-Thanksgiving-Christmas-18041613',

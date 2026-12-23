@@ -59,6 +59,17 @@ export const TPT_LISTINGS: TptListing[] = [
     featured: true,
   },
   {
+    id: '18939657',
+    href: `${TPT}/Groundhog-Day-Math-Escape-Room-3rd-4th-Grade-TEKS-Print-Digital-18939657`,
+    image: '/images/covers/tpt-18939657-cover-369d4b38.jpg',
+    title: 'Groundhog Day Math Escape Room | 3rd & 4th Grade TEKS Print + Digital',
+    description:
+      'Grades 3–4 TEKS math escape room for Groundhog Day. 16 original math challenges across 4 stations: multi-digit operations, fractions, measurement and time, and data and graphs. Run it as print stations with the 2-page student recording sheet and 16 mission cards, or digitally with the 31-slide editable PPTX deck. 5-page teacher guide with answer key.',
+    price: '$4.99',
+    category: 'vault',
+    featured: true,
+  },
+  {
     id: '17493794',
     href: `${TPT}/FREE-Score-Desk-Companion-STAAR-Click-Score-One-Pager-17493794`,
     image: '/images/covers/tpt-17493794-cover-f3cd87d8.jpg',

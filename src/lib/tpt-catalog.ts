@@ -578,6 +578,17 @@ export const TPT_LISTINGS: TptListing[] = [
     price: '$4.99',
     category: 'classroom',
   },
+  {
+    id: '18939507',
+    href: `${TPT}/Texas-Bluebonnet-2026-27-Voting-Kit-Reading-Passport-Ballot-Tally-Gr-3-6-18939507`,
+    image: '/images/covers/tpt-18939507-cover-f4f7a466.jpg',
+    title: 'Texas Bluebonnet 2026-27 Voting Kit | Reading Passport, Ballot & Tally (Gr 3-6)',
+    description:
+      'Print-and-go kit for the 2026–27 Texas Bluebonnet reading season and January class vote, for Grades 3–6 teachers and school librarians. Includes all 20 official 2026–27 titles and authors: student reading passport, printable and fillable voting ballot, 20 title cards, class tally and graphing pages (Math Connection TEKS 3.8(A), 4.9(A), 5.9(A)), and English and Spanish parent letters. 6 print-ready PDFs, 30 pages, in color and low-ink versions.',
+    price: '$4.99',
+    category: 'classroom',
+    featured: true,
+  },
 ];
 
 export const SCORE_DESK_APP = {

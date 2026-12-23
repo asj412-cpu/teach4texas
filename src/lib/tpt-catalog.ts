@@ -114,6 +114,17 @@ export const TPT_LISTINGS: TptListing[] = [
     featured: true,
   },
   {
+    id: '18939302',
+    href: `${TPT}/ECR-Practice-Grade-5-STAAR-ECR-Prompts-Examples-Template-Self-Scoring-18939302`,
+    image: '/images/covers/tpt-18939302-cover-b9f0ca40.jpg',
+    title: 'ECR Practice Grade 5 | STAAR ECR Prompts, Examples & Template + Self-Scoring',
+    description:
+      'Weekly Grade 5 STAAR ECR practice: 10 original Texas passages in 8 sets, with a 1-page ECR planner template and 2 annotated Grade 5 model responses. Students read a passage, plan, write, and self-score on Development and Organization of Ideas (0–3) and Conventions (0–2), aligned to the TEA Spring 2026 0–10 two-scorer rubric. TEKS 5.7(B), 5.7(C), 5.12(B), 5.12(C). 57-page student packet, 13-page teacher answer guide, and a 70-slide editable PPTX deck.',
+    price: '$4.99',
+    category: 'score-desk',
+    featured: true,
+  },
+  {
     id: '17493690',
     href: `${TPT}/RACE-Constructed-Response-Posters-Daily-Practice-Grades-3-5-17493690`,
     image: '/images/covers/tpt-17493690-cover-fa91c680.jpg',

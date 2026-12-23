@@ -103,6 +103,17 @@ export const TPT_LISTINGS: TptListing[] = [
     featured: true,
   },
   {
+    id: '18939247',
+    href: `${TPT}/ECR-Practice-Grade-3-STAAR-ECR-Prompts-Examples-Template-Self-Scoring-18939247`,
+    image: '/images/covers/tpt-18939247-cover-de0ce251.jpg',
+    title: 'ECR Practice Grade 3 | STAAR ECR Prompts, Examples & Template + Self-Scoring',
+    description:
+      'Weekly Grade 3 STAAR ECR practice: 10 original Texas passages in 8 sets, with an ECR planning template and annotated Grade 3 model responses. Students read a passage, plan, write, and self-score on Development and Organization of Ideas (0–3) and Conventions (0–2), aligned to TEA\'s Spring 2026 0–10 rubric. TEKS 3.7(B), 3.7(C), 3.12(B), 3.12(C). 51-page student packet, 12-page teacher answer guide, and a 49-slide editable PPTX deck.',
+    price: '$4.99',
+    category: 'score-desk',
+    featured: true,
+  },
+  {
     id: '18925477',
     href: `${TPT}/ECR-Practice-Grade-4-STAAR-ECR-Prompts-with-Original-Passages-Self-Scoring-18925477`,
     image: '/images/covers/tpt-18925477-cover-95577df4.jpg',

@@ -59,6 +59,17 @@ export const TPT_LISTINGS: TptListing[] = [
     featured: true,
   },
   {
+    id: '18939913',
+    href: `${TPT}/Valentines-Day-Reading-Comprehension-Escape-Room-3rd-4th-Grade-TEKS-18939913`,
+    image: '/images/covers/tpt-18939913-cover-77ac3b12.jpg',
+    title: "Valentine's Day Reading Comprehension Escape Room | 3rd & 4th Grade TEKS",
+    description:
+      "Grades 3–4 TEKS RLA reading comprehension escape room for Valentine's Day: The Missing Friendship Festival Mailbox, a kid-safe classroom kindness mystery. Students visit 4 reading stations, read 4 original passages, and answer 16 text-evidence questions on vocabulary in context, inferencing, central idea, character interactions, and author's purpose. Print the 10-page student recording sheet and passages PDF, or use the 38-slide digital deck (.pptx). 7-page teacher guide with answer key.",
+    price: '$4.99',
+    category: 'vault',
+    featured: true,
+  },
+  {
     id: '17493794',
     href: `${TPT}/FREE-Score-Desk-Companion-STAAR-Click-Score-One-Pager-17493794`,
     image: '/images/covers/tpt-17493794-cover-f3cd87d8.jpg',

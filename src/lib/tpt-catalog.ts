@@ -114,6 +114,17 @@ export const TPT_LISTINGS: TptListing[] = [
     featured: true,
   },
   {
+    id: '18940721',
+    href: `${TPT}/STAAR-ECR-SCR-Graphic-Organizers-Sentence-Stems-Templates-Grades-35-18940721`,
+    image: '/images/covers/tpt-18940721-cover-0eefeabe.jpg',
+    title: 'STAAR ECR & SCR Graphic Organizers, Sentence Stems & Templates | Grades 3–5',
+    description:
+      'Grades 3–5 STAAR RLA printable planners, sentence stems, and student self-checklists for the extended constructed response (ECR) and the short constructed response (SCR), for use with any reading passage or prompt. Informational, Argumentative/Opinion, and Paired-Passage ECR Planners, an SCR Quick Organizer (0–2), and lined drafting pages in color and low-ink black & white. 5 sentence stem reference pages in 3 tiers (Starter, Core, Stretch) plus cut-apart desk strips. ECR Self-Score Checklist and SCR Quick Check. 6-page teacher guide and an 18-slide editable deck. TEKS 3/4/5.7(B), 3/4/5.7(C), 3/4/5.12(B), 3/4/5.12(C).',
+    price: '$4.99',
+    category: 'score-desk',
+    featured: true,
+  },
+  {
     id: '17493690',
     href: `${TPT}/RACE-Constructed-Response-Posters-Daily-Practice-Grades-3-5-17493690`,
     image: '/images/covers/tpt-17493690-cover-fa91c680.jpg',

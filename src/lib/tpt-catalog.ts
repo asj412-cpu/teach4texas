@@ -59,6 +59,17 @@ export const TPT_LISTINGS: TptListing[] = [
     featured: true,
   },
   {
+    id: '18940564',
+    href: `${TPT}/Presidents-Day-Reading-Comprehension-Escape-Room-Grades-34-TEKS-RLA-18940564`,
+    image: '/images/covers/tpt-18940564-cover-837f5cf4.jpg',
+    title: 'Presidents Day Reading Comprehension Escape Room | Grades 3–4 TEKS RLA',
+    description:
+      "Grades 3–4 TEKS RLA reading comprehension escape room for Presidents Day: The Locked Presidential History Vault, a non-partisan civic mystery. Students visit 4 historical stations, read 4 original informational passages, and answer 16 text-evidence questions on inferencing, vocabulary in context, central idea, author's purpose, and text structure. Print the 10-page student recording sheet and passages PDF, or use the 38-slide digital deck (.pptx). 8-page teacher guide with answer key.",
+    price: '$4.99',
+    category: 'vault',
+    featured: true,
+  },
+  {
     id: '17493794',
     href: `${TPT}/FREE-Score-Desk-Companion-STAAR-Click-Score-One-Pager-17493794`,
     image: '/images/covers/tpt-17493794-cover-f3cd87d8.jpg',

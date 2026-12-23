@@ -51,7 +51,7 @@ const ids = [...catalog.matchAll(/id:\s*'(\d+)'/g)].map((m) => m[1]);
 const uniqueHrefs = new Set(hrefs);
 const uniqueIds = new Set(ids);
 
-if (hrefs.length !== 52) failures.push(`Expected exactly 52 live TPT hrefs, found ${hrefs.length}`);
+if (hrefs.length !== 53) failures.push(`Expected exactly 53 live TPT hrefs, found ${hrefs.length}`);
 if (uniqueHrefs.size !== hrefs.length) failures.push('Duplicate TPT hrefs in catalog');
 if (uniqueIds.size !== ids.length) failures.push('Duplicate TPT ids in catalog');
 if (hrefs.some((h) => !h.includes('/Product/'))) failures.push('Catalog href is not a product URL');
@@ -69,6 +69,7 @@ const requiredIds = [
   '17850252', // Thanksgiving Escape Room Grade 4 STAAR Math TEKS 4.3E 4.4H 4.8C
   '18020793', // Christmas Math Escape Room | Grade 4 STAAR Review | Comparing Fractions & Area
   '18041613', // Holiday Escape Room Bundle Grade 4 STAAR Math (17812227 + 17850252 + 18020793)
+  '18940657', // Ruby Bridges Biography & Reading Comprehension Escape Room Grades 3-5 TEKS
   '18290327', // Long Vowel Teams Partner Games Grade 1 Edition (Lessons 84-88)
   '18290364', // Long Vowel Teams Partner Games Grade 2 Edition (Lessons 84-88)
   '18573905', // T-TESS Mid-Year Conference Prep | Evidence Tracker & Goal Progress Kit

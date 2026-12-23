@@ -59,6 +59,17 @@ export const TPT_LISTINGS: TptListing[] = [
     featured: true,
   },
   {
+    id: '18940657',
+    href: `${TPT}/Ruby-Bridges-Biography-Reading-Comprehension-Escape-Room-Grades-35-TEKS-18940657`,
+    image: '/images/covers/tpt-18940657-cover-e5afc454.jpg',
+    title: 'Ruby Bridges Biography & Reading Comprehension Escape Room | Grades 3–5 TEKS',
+    description:
+      'Grades 3–5 Texas TEKS RLA Ruby Bridges biography reading comprehension escape room. 4 historical stations, 4 original biography passages, and 16 text-evidence questions unlock four 4-digit Lock Codes and the Final Master Archive Code. Vocabulary in context (TEKS 3.3B, 4.3B, 5.3B), inferencing and text evidence (3.6F, 4.6F, 5.6F, 3.7C, 4.7C, 5.7C), central idea and chronological structure (3.9D, 4.9D, 5.9D), and author\'s purpose (3.10A, 4.10A, 5.10A). 18 printable pages plus a 36-slide PowerPoint/Google Slides deck, with answer key.',
+    price: '$4.99',
+    category: 'vault',
+    featured: true,
+  },
+  {
     id: '17493794',
     href: `${TPT}/FREE-Score-Desk-Companion-STAAR-Click-Score-One-Pager-17493794`,
     image: '/images/covers/tpt-17493794-cover-f3cd87d8.jpg',

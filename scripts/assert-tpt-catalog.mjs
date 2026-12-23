@@ -51,7 +51,7 @@ const ids = [...catalog.matchAll(/id:\s*'(\d+)'/g)].map((m) => m[1]);
 const uniqueHrefs = new Set(hrefs);
 const uniqueIds = new Set(ids);
 
-if (hrefs.length !== 52) failures.push(`Expected exactly 52 live TPT hrefs, found ${hrefs.length}`);
+if (hrefs.length !== 67) failures.push(`Expected exactly 67 live TPT hrefs, found ${hrefs.length}`);
 if (uniqueHrefs.size !== hrefs.length) failures.push('Duplicate TPT hrefs in catalog');
 if (uniqueIds.size !== ids.length) failures.push('Duplicate TPT ids in catalog');
 if (hrefs.some((h) => !h.includes('/Product/'))) failures.push('Catalog href is not a product URL');
@@ -62,6 +62,21 @@ const requiredIds = [
   '17493531', // ECR posters
   '17493627', // SCR checklists
   '18925477', // ECR Practice Grade 4 | STAAR ECR Prompts with Original Passages + Self-Scoring
+  '18939247', // ECR Practice Grade 3 | STAAR ECR Prompts, Examples & Template + Self-Scoring
+  '18939302', // ECR Practice Grade 5 | STAAR ECR Prompts, Examples & Template + Self-Scoring
+  '18939507', // Texas Bluebonnet 2026-27 Voting Kit | Reading Passport, Ballot & Tally (Gr 3-6)
+  '18939657', // Groundhog Day Math Escape Room | 3rd & 4th Grade TEKS Print + Digital
+  '18939913', // Valentine's Day Reading Comprehension Escape Room | 3rd & 4th Grade TEKS
+  '18940440', // Grades 3–5 STAAR ECR Practice Prompts Bundle | Examples, Templates & Rubrics
+  '18940564', // Presidents Day Reading Comprehension Escape Room | Grades 3–4 TEKS RLA
+  '18940616', // Texas Independence Day & Texas Revolution Escape Room | 4th Grade TEKS 4.3
+  '18940657', // Ruby Bridges Biography & Reading Comprehension Escape Room Grades 3-5 TEKS
+  '18940721', // STAAR ECR & SCR Graphic Organizers, Sentence Stems & Templates | Grades 3–5
+  '18941196', // February Escape Rooms Bundle | Groundhog, Valentine's, Ruby Bridges & Presidents
+  '18941354', // TExES STR 293 Constructed-Response Practice + 4-Domain Review Kit | Study Aid
+  '18941302', // FREE STAAR 2027 Countdown & Test Prep Pacing Calendar | Grades 3–5 RLA Math
+  '18941152', // Editable Escape Room Template | Teacher-Builder Kit for Any Subject (PPTX)
+  '18941247', // Texas Symbols, Landmarks & Flag Escape Room | Grades 3–4 TEKS Social Studies
   '17493690', // RACE posters
   '15602263', // TIA Portfolio Guide & Evidence Kit (LIVE; replaces unpublished 17493754)
   '17696158', // Texas Grade 3 Morning Work 4 Weeks TEKS Warmups Print + Easel

@@ -59,6 +59,95 @@ export const TPT_LISTINGS: TptListing[] = [
     featured: true,
   },
   {
+    id: '18941196',
+    href: `${TPT}/February-Escape-Rooms-Bundle-Groundhog-Valentines-Ruby-Bridges-Presidents-18941196`,
+    image: '/images/covers/tpt-18941196-cover-8080c32b.jpg',
+    title: "February Escape Rooms Bundle | Groundhog, Valentine's, Ruby Bridges & Presidents",
+    description:
+      "Four February escape rooms in one bundle: Groundhog Day Math, Valentine's Day Reading, Ruby Bridges Biography, and Presidents Day Reading. Each escape room has 4 stations and 16 challenges. Bundle total: 68 printable PDF pages and 143 editable slides. Run any escape room on paper with the printable student pages, or project the editable PowerPoint deck. Bought one at a time the four rooms are $19.96.",
+    price: '$14.99',
+    originalPrice: '$19.96',
+    category: 'vault',
+    featured: true,
+  },
+  {
+    id: '18939657',
+    href: `${TPT}/Groundhog-Day-Math-Escape-Room-3rd-4th-Grade-TEKS-Print-Digital-18939657`,
+    image: '/images/covers/tpt-18939657-cover-369d4b38.jpg',
+    title: 'Groundhog Day Math Escape Room | 3rd & 4th Grade TEKS Print + Digital',
+    description:
+      'Grades 3–4 TEKS math escape room for Groundhog Day. 16 original math challenges across 4 stations: multi-digit operations, fractions, measurement and time, and data and graphs. Run it as print stations with the 2-page student recording sheet and 16 mission cards, or digitally with the 31-slide editable PPTX deck. 5-page teacher guide with answer key.',
+    price: '$4.99',
+    category: 'vault',
+    featured: true,
+  },
+  {
+    id: '18939913',
+    href: `${TPT}/Valentines-Day-Reading-Comprehension-Escape-Room-3rd-4th-Grade-TEKS-18939913`,
+    image: '/images/covers/tpt-18939913-cover-77ac3b12.jpg',
+    title: "Valentine's Day Reading Comprehension Escape Room | 3rd & 4th Grade TEKS",
+    description:
+      "Grades 3–4 TEKS RLA reading comprehension escape room for Valentine's Day: The Missing Friendship Festival Mailbox, a kid-safe classroom kindness mystery. Students visit 4 reading stations, read 4 original passages, and answer 16 text-evidence questions on vocabulary in context, inferencing, central idea, character interactions, and author's purpose. Print the 10-page student recording sheet and passages PDF, or use the 38-slide digital deck (.pptx). 7-page teacher guide with answer key.",
+    price: '$4.99',
+    category: 'vault',
+    featured: true,
+  },
+  {
+    id: '18940564',
+    href: `${TPT}/Presidents-Day-Reading-Comprehension-Escape-Room-Grades-34-TEKS-RLA-18940564`,
+    image: '/images/covers/tpt-18940564-cover-837f5cf4.jpg',
+    title: 'Presidents Day Reading Comprehension Escape Room | Grades 3–4 TEKS RLA',
+    description:
+      "Grades 3–4 TEKS RLA reading comprehension escape room for Presidents Day: The Locked Presidential History Vault, a non-partisan civic mystery. Students visit 4 historical stations, read 4 original informational passages, and answer 16 text-evidence questions on inferencing, vocabulary in context, central idea, author's purpose, and text structure. Print the 10-page student recording sheet and passages PDF, or use the 38-slide digital deck (.pptx). 8-page teacher guide with answer key.",
+    price: '$4.99',
+    category: 'vault',
+    featured: true,
+  },
+  {
+    id: '18940657',
+    href: `${TPT}/Ruby-Bridges-Biography-Reading-Comprehension-Escape-Room-Grades-35-TEKS-18940657`,
+    image: '/images/covers/tpt-18940657-cover-e5afc454.jpg',
+    title: 'Ruby Bridges Biography & Reading Comprehension Escape Room | Grades 3–5 TEKS',
+    description:
+      'Grades 3–5 Texas TEKS RLA Ruby Bridges biography reading comprehension escape room. 4 historical stations, 4 original biography passages, and 16 text-evidence questions unlock four 4-digit Lock Codes and the Final Master Archive Code. Vocabulary in context (TEKS 3.3B, 4.3B, 5.3B), inferencing and text evidence (3.6F, 4.6F, 5.6F, 3.7C, 4.7C, 5.7C), central idea and chronological structure (3.9D, 4.9D, 5.9D), and author\'s purpose (3.10A, 4.10A, 5.10A). 18 printable pages plus a 36-slide PowerPoint/Google Slides deck, with answer key.',
+    price: '$4.99',
+    category: 'vault',
+    featured: true,
+  },
+  {
+    id: '18940616',
+    href: `${TPT}/Texas-Independence-Day-Texas-Revolution-Escape-Room-4th-Grade-TEKS-43-18940616`,
+    image: '/images/covers/tpt-18940616-cover-d4e42d02.jpg',
+    title: 'Texas Independence Day & Texas Revolution Escape Room | 4th Grade TEKS 4.3',
+    description:
+      '4th Grade Texas History escape room for Texas Independence Day (March 2) and the Texas Revolution: The Sealed Lone Star Archive. Students travel through 4 historical stations (Gonzales & The Alamo, Washington-on-the-Brazos, San Jacinto Victory, and Republic of Texas & Statehood), read 4 original passages, and answer 16 text-evidence questions to crack 4 station locks and the Master Archive Code. TEKS 4.3(A)–(E) and 4.14(D). Print the 10-page student recording sheet, passages and certificate PDF, or use the 38-slide deck (.pptx). 6-page teacher guide with answer key.',
+    price: '$4.99',
+    category: 'vault',
+    featured: true,
+  },
+  {
+    id: '18941247',
+    href: `${TPT}/Texas-Symbols-Landmarks-Flag-Escape-Room-Grades-34-TEKS-Social-Studies-18941247`,
+    image: '/images/covers/tpt-18941247-cover-4f0c62d5.jpg',
+    title: 'Texas Symbols, Landmarks & Flag Escape Room | Grades 3–4 TEKS Social Studies',
+    description:
+      'Grades 3–4 Texas Social Studies escape room: The Locked Lone Star Museum Vault. Students travel through 4 stations (The Lone Star Flag & Pledge, Official Texas State Symbols, Iconic Texas Landmarks, and Texas Song, Six Flags & Celebrations), read 4 original passages, and answer 16 text-evidence questions. TEKS 3.14(C), 3.14(F), and 4.14(A)–(D). Print the 10-page student recording sheet, passages and certificate PDF, or use the 38-slide deck (.pptx). 6-page teacher guide with answer key.',
+    price: '$4.99',
+    category: 'vault',
+    featured: true,
+  },
+  {
+    id: '18941152',
+    href: `${TPT}/Editable-Escape-Room-Template-Teacher-Builder-Kit-for-Any-Subject-PPTX-18941152`,
+    image: '/images/covers/tpt-18941152-cover-5cac3f34.jpg',
+    title: 'Editable Escape Room Template | Teacher-Builder Kit for Any Subject (PPTX)',
+    description:
+      'Editable escape room template for any subject, designed for Grades 2–8. Build a custom 4- or 5-lock escape room in about 15 minutes. Includes a 4-page quick-start guide, a 24-slide editable 16:9 PowerPoint deck that imports into Google Slides, and a 10-page printable PDF with lock cards, a student recording sheet, and 4 cipher builders.',
+    price: '$4.99',
+    category: 'vault',
+    featured: true,
+  },
+  {
     id: '17493794',
     href: `${TPT}/FREE-Score-Desk-Companion-STAAR-Click-Score-One-Pager-17493794`,
     image: '/images/covers/tpt-17493794-cover-f3cd87d8.jpg',
@@ -79,6 +168,17 @@ export const TPT_LISTINGS: TptListing[] = [
       'Free 6-slide Google Slides guide: TIA designation levels, 2026-27 allotments, TEA standards, and a teacher-side year plan.',
     price: 'FREE',
     category: 'free',
+  },
+  {
+    id: '18941302',
+    href: `${TPT}/FREE-STAAR-2027-Countdown-Test-Prep-Pacing-Calendar-Grades-35-RLA-Math-18941302`,
+    image: '/images/covers/tpt-18941302-cover-80c901c2.jpg',
+    title: 'FREE STAAR 2027 Countdown & Test Prep Pacing Calendar | Grades 3–5 RLA Math',
+    description:
+      'Free STAAR 2027 countdown and test prep pacing calendar for Grades 3–5 Reading Language Arts and Math. Plan spring review week by week from January 4 to April 30, 2027, with the TEA Spring 2027 STAAR testing windows marked. Includes a 3-page teacher guide, 2-page countdown calendar, 2-page RLA and Math weekly pacing grid, 1-page student countdown chart, and a 12-slide editable deck.',
+    price: 'FREE',
+    category: 'free',
+    featured: true,
   },
   {
     id: '17493531',
@@ -103,12 +203,57 @@ export const TPT_LISTINGS: TptListing[] = [
     featured: true,
   },
   {
+    id: '18940440',
+    href: `${TPT}/Grades-35-STAAR-ECR-Practice-Prompts-Bundle-Examples-Templates-Rubrics-18940440`,
+    image: '/images/covers/tpt-18940440-cover-77f4c1c3.jpg',
+    title: 'Grades 3–5 STAAR ECR Practice Prompts Bundle | Examples, Templates & Rubrics',
+    description:
+      'All three STAAR ECR Practice packs for Grades 3, 4, and 5 in one bundle: 24 original practice sets and 30 original Texas passages, with ECR examples, planning templates, self-scoring checklists, teacher answer guides, and editable PowerPoint decks for every grade. Grade 3: 66 printable pages + 49-slide deck. Grade 4: 73 printable pages + 64-slide deck. Grade 5: 73 printable pages + 70-slide deck. TEKS 3/4/5.7(B), 3/4/5.7(C), 3/4/5.12(B), 3/4/5.12(C). Bought one at a time the three packs are $14.97.',
+    price: '$11.99',
+    originalPrice: '$14.97',
+    category: 'score-desk',
+    featured: true,
+  },
+  {
+    id: '18939247',
+    href: `${TPT}/ECR-Practice-Grade-3-STAAR-ECR-Prompts-Examples-Template-Self-Scoring-18939247`,
+    image: '/images/covers/tpt-18939247-cover-de0ce251.jpg',
+    title: 'ECR Practice Grade 3 | STAAR ECR Prompts, Examples & Template + Self-Scoring',
+    description:
+      'Weekly Grade 3 STAAR ECR practice: 10 original Texas passages in 8 sets, with an ECR planning template and annotated Grade 3 model responses. Students read a passage, plan, write, and self-score on Development and Organization of Ideas (0–3) and Conventions (0–2), aligned to TEA\'s Spring 2026 0–10 rubric. TEKS 3.7(B), 3.7(C), 3.12(B), 3.12(C). 51-page student packet, 12-page teacher answer guide, and a 49-slide editable PPTX deck.',
+    price: '$4.99',
+    category: 'score-desk',
+    featured: true,
+  },
+  {
     id: '18925477',
     href: `${TPT}/ECR-Practice-Grade-4-STAAR-ECR-Prompts-with-Original-Passages-Self-Scoring-18925477`,
     image: '/images/covers/tpt-18925477-cover-95577df4.jpg',
     title: 'ECR Practice Grade 4 | STAAR ECR Prompts with Original Passages + Self-Scoring',
     description:
       'Weekly Grade 4 STAAR ECR practice: 10 original passages in 8 sets. Students read a passage, plan, write, and self-score on Development and Organization of Ideas (0–3) and Conventions (0–2). TEKS 4.7(B), 4.7(C), 4.12(B), 4.12(C). 57-page student packet, 13-page teacher answer guide with 2 annotated models, and a 64-slide editable PPTX deck.',
+    price: '$4.99',
+    category: 'score-desk',
+    featured: true,
+  },
+  {
+    id: '18939302',
+    href: `${TPT}/ECR-Practice-Grade-5-STAAR-ECR-Prompts-Examples-Template-Self-Scoring-18939302`,
+    image: '/images/covers/tpt-18939302-cover-b9f0ca40.jpg',
+    title: 'ECR Practice Grade 5 | STAAR ECR Prompts, Examples & Template + Self-Scoring',
+    description:
+      'Weekly Grade 5 STAAR ECR practice: 10 original Texas passages in 8 sets, with a 1-page ECR planner template and 2 annotated Grade 5 model responses. Students read a passage, plan, write, and self-score on Development and Organization of Ideas (0–3) and Conventions (0–2), aligned to the TEA Spring 2026 0–10 two-scorer rubric. TEKS 5.7(B), 5.7(C), 5.12(B), 5.12(C). 57-page student packet, 13-page teacher answer guide, and a 70-slide editable PPTX deck.',
+    price: '$4.99',
+    category: 'score-desk',
+    featured: true,
+  },
+  {
+    id: '18940721',
+    href: `${TPT}/STAAR-ECR-SCR-Graphic-Organizers-Sentence-Stems-Templates-Grades-35-18940721`,
+    image: '/images/covers/tpt-18940721-cover-0eefeabe.jpg',
+    title: 'STAAR ECR & SCR Graphic Organizers, Sentence Stems & Templates | Grades 3–5',
+    description:
+      'Grades 3–5 STAAR RLA printable planners, sentence stems, and student self-checklists for the extended constructed response (ECR) and the short constructed response (SCR), for use with any reading passage or prompt. Informational, Argumentative/Opinion, and Paired-Passage ECR Planners, an SCR Quick Organizer (0–2), and lined drafting pages in color and low-ink black & white. 5 sentence stem reference pages in 3 tiers (Starter, Core, Stretch) plus cut-apart desk strips. ECR Self-Score Checklist and SCR Quick Check. 6-page teacher guide and an 18-slide editable deck. TEKS 3/4/5.7(B), 3/4/5.7(C), 3/4/5.12(B), 3/4/5.12(C).',
     price: '$4.99',
     category: 'score-desk',
     featured: true,
@@ -379,6 +524,17 @@ export const TPT_LISTINGS: TptListing[] = [
     featured: true,
   },
   {
+    id: '18941354',
+    href: `${TPT}/TExES-STR-293-Constructed-Response-Practice-4-Domain-Review-Kit-Study-Aid-18941354`,
+    image: '/images/covers/tpt-18941354-cover-418b67a9.jpg',
+    title: 'TExES STR 293 Constructed-Response Practice + 4-Domain Review Kit | Study Aid',
+    description:
+      'TExES Science of Teaching Reading (293) study aid for Texas EC–6 teacher candidates and K–5 reading teachers. 44 printable PDF pages: Start Here + 2-, 4-, and 6-week study calendars (7 pages); Constructed-Response Practice Pack with 8 original K–5 student-case scenarios, a 4-quadrant planning organizer, a self-scoring rubric, and 8 annotated model responses (20 pages); and 4 one-page domain review sheets plus 48 Science of Reading vocabulary flashcards (17 pages).',
+    price: '$9.99',
+    category: 'classroom',
+    featured: true,
+  },
+  {
     id: '15593390',
     href: `${TPT}/T-TESS-Observation-Prep-Kit-Pre-Post-Conference-Templates-Evidence-Log-15593390`,
     image: '/images/covers/tpt-15593390-cover-ecce139c.jpg',
@@ -577,6 +733,17 @@ export const TPT_LISTINGS: TptListing[] = [
       'Print-and-play set of five original partner games for Grade 2 long-vowel teams (ai/ay, ee/ea/ey, oa/ow/oe, ie/igh, and a mixed review), with multisyllable vowel-team words and suffixes such as -ing, -ed, -er, and -est. Texas TEKS 2.2.B.iii, 2.2.C.i, and 2.2.B.vi (multisyllabic vowel teams and inflectional endings). No prep beyond printing.',
     price: '$4.99',
     category: 'classroom',
+  },
+  {
+    id: '18939507',
+    href: `${TPT}/Texas-Bluebonnet-2026-27-Voting-Kit-Reading-Passport-Ballot-Tally-Gr-3-6-18939507`,
+    image: '/images/covers/tpt-18939507-cover-f4f7a466.jpg',
+    title: 'Texas Bluebonnet 2026-27 Voting Kit | Reading Passport, Ballot & Tally (Gr 3-6)',
+    description:
+      'Print-and-go kit for the 2026–27 Texas Bluebonnet reading season and January class vote, for Grades 3–6 teachers and school librarians. Includes all 20 official 2026–27 titles and authors: student reading passport, printable and fillable voting ballot, 20 title cards, class tally and graphing pages (Math Connection TEKS 3.8(A), 4.9(A), 5.9(A)), and English and Spanish parent letters. 6 print-ready PDFs, 30 pages, in color and low-ink versions.',
+    price: '$4.99',
+    category: 'classroom',
+    featured: true,
   },
 ];
 

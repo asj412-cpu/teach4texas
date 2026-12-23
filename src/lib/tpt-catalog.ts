@@ -103,6 +103,18 @@ export const TPT_LISTINGS: TptListing[] = [
     featured: true,
   },
   {
+    id: '18940440',
+    href: `${TPT}/Grades-35-STAAR-ECR-Practice-Prompts-Bundle-Examples-Templates-Rubrics-18940440`,
+    image: '/images/covers/tpt-18940440-cover-77f4c1c3.jpg',
+    title: 'Grades 3–5 STAAR ECR Practice Prompts Bundle | Examples, Templates & Rubrics',
+    description:
+      'All three STAAR ECR Practice packs for Grades 3, 4, and 5 in one bundle: 24 original practice sets and 30 original Texas passages, with ECR examples, planning templates, self-scoring checklists, teacher answer guides, and editable PowerPoint decks for every grade. Grade 3: 66 printable pages + 49-slide deck. Grade 4: 73 printable pages + 64-slide deck. Grade 5: 73 printable pages + 70-slide deck. TEKS 3/4/5.7(B), 3/4/5.7(C), 3/4/5.12(B), 3/4/5.12(C). Bought one at a time the three packs are $14.97.',
+    price: '$11.99',
+    originalPrice: '$14.97',
+    category: 'score-desk',
+    featured: true,
+  },
+  {
     id: '18925477',
     href: `${TPT}/ECR-Practice-Grade-4-STAAR-ECR-Prompts-with-Original-Passages-Self-Scoring-18925477`,
     image: '/images/covers/tpt-18925477-cover-95577df4.jpg',

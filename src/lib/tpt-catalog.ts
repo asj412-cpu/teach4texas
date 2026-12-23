@@ -59,6 +59,17 @@ export const TPT_LISTINGS: TptListing[] = [
     featured: true,
   },
   {
+    id: '18940616',
+    href: `${TPT}/Texas-Independence-Day-Texas-Revolution-Escape-Room-4th-Grade-TEKS-43-18940616`,
+    image: '/images/covers/tpt-18940616-cover-d4e42d02.jpg',
+    title: 'Texas Independence Day & Texas Revolution Escape Room | 4th Grade TEKS 4.3',
+    description:
+      '4th Grade Texas History escape room for Texas Independence Day (March 2) and the Texas Revolution: The Sealed Lone Star Archive. Students travel through 4 historical stations (Gonzales & The Alamo, Washington-on-the-Brazos, San Jacinto Victory, and Republic of Texas & Statehood), read 4 original passages, and answer 16 text-evidence questions to crack 4 station locks and the Master Archive Code. TEKS 4.3(A)–(E) and 4.14(D). Print the 10-page student recording sheet, passages and certificate PDF, or use the 38-slide deck (.pptx). 6-page teacher guide with answer key.',
+    price: '$4.99',
+    category: 'vault',
+    featured: true,
+  },
+  {
     id: '17493794',
     href: `${TPT}/FREE-Score-Desk-Companion-STAAR-Click-Score-One-Pager-17493794`,
     image: '/images/covers/tpt-17493794-cover-f3cd87d8.jpg',

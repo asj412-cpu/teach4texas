@@ -59,6 +59,51 @@ export const TPT_LISTINGS: TptListing[] = [
     featured: true,
   },
   {
+    id: '18951927',
+    href: `${TPT}/Spring-End-of-Year-Escape-Room-Mega-Bundle-Grades-35-Math-RLA-Science-18951927`,
+    image: '/images/covers/tpt-18951927-cover-4580d459.jpg',
+    title: 'Spring & End of Year Escape Room Mega-Bundle | Grades 3–5 Math, RLA & Science',
+    description:
+      "Five no-prep seasonal escape rooms for Grades 3–5 in one mega-bundle: the St. Patrick's Day Reading & Figurative Language Escape Room, the Spring Reading & Poetry Escape Room, the Spring Garden STAAR Math Escape Room, the Earth Day Texas Ecosystems Reading & Science Escape Room, and the End of Year Summer Campout Math & Reading Escape Room. 299 pages & slides, 20 escape stations, and 80 original TEKS questions. Each escape room includes printable PDFs in color and ink-saver black and white, plus a 16:9 PowerPoint deck. Bought separately the five escape rooms are $24.95.",
+    price: '$16.99',
+    originalPrice: '$24.95',
+    category: 'vault',
+    featured: true,
+  },
+  {
+    id: '18952042',
+    href: `${TPT}/Grades-3-4-STAAR-Math-Multi-Step-Word-Problems-Escape-Room-TEKS-18952042`,
+    image: '/images/covers/tpt-18952042-cover-5dd13af5.jpg',
+    title: 'Grades 3-4 STAAR Math Multi-Step Word Problems Escape Room (TEKS)',
+    description:
+      'No-prep Grades 3–4 STAAR Math escape room: in Lone Star State Fair Mystery, students team up to solve 16 original multi-step word problems across all four operations and 4 themed Texas State Fair stations to unlock the Grand Ribbon-Cutting Trophy from the Fairgrounds Master Vault. Problems are written for Texas TEKS 3.4A–4.8C with accurately scaled strip diagrams, bar models, receipts, clocks, and area and perimeter models. Includes a 6-page teacher guide and answer key, full-color and ink-saver student station pages, a recording sheet, and a 30-slide PowerPoint deck. 58 pages & slides.',
+    price: '$4.99',
+    category: 'vault',
+    featured: true,
+  },
+  {
+    id: '18951782',
+    href: `${TPT}/Grades-45-STAAR-Decimals-Personal-Financial-Literacy-Escape-Room-18951782`,
+    image: '/images/covers/tpt-18951782-cover-da54d455.jpg',
+    title: 'Grades 4–5 STAAR Decimals & Personal Financial Literacy Escape Room',
+    description:
+      "No-prep Grades 4–5 STAAR Math escape room: in Lone Star Market & Mint Escape, students become Junior Texas Market Auditors racing to balance four town-square festival ledgers and unlock the Master Mint Vault. 16 original TEKS word problems across 4 stations cover decimal place value, adding and subtracting decimals, multiplying and dividing decimals, and personal financial literacy topics such as fixed and variable expenses, profit, gross and net income, and monthly budgets. Includes a 6-page teacher guide and answer key, full-color and ink-saver student station pages, a recording sheet, and a 30-slide PowerPoint deck. 58 pages & slides.",
+    price: '$4.99',
+    category: 'vault',
+    featured: true,
+  },
+  {
+    id: '18952318',
+    href: `${TPT}/STAAR-Informational-Text-Main-Idea-Escape-Room-Grades-35-TEKS-Print-PPTX-18952318`,
+    image: '/images/covers/tpt-18952318-cover-1f771cf7.jpg',
+    title: 'STAAR Informational Text & Main Idea Escape Room | Grades 3–5 TEKS Print + PPTX',
+    description:
+      'No-prep Grades 3–5 STAAR informational text escape room: in the Texas Wonders Archive Escape Room, students become Junior Museum Archivist Detectives and restore four vanished exhibit files by reading 4 original, fact-checked Texas nonfiction passages on Natural Bridge Caverns, the Galveston Seawall, McDonald Observatory, and Texas wind energy. 16 STAAR-style questions cover main idea, text structure, text features, author\'s purpose, context clues, summarizing, and text evidence, leading to 4 Station Lock Codes and the Master Archive Word. Includes a 7-page teacher guide and answer key, color and ink-saver student printables, and a 40-slide PowerPoint deck. 69 pages & slides.',
+    price: '$4.99',
+    category: 'vault',
+    featured: true,
+  },
+  {
     id: '17493794',
     href: `${TPT}/FREE-Score-Desk-Companion-STAAR-Click-Score-One-Pager-17493794`,
     image: '/images/covers/tpt-17493794-cover-f3cd87d8.jpg',
@@ -376,6 +421,18 @@ export const TPT_LISTINGS: TptListing[] = [
       'Editable guide to building a TIA portfolio for Recognized, Exemplary, or Master designation.',
     price: '$2.99',
     category: 'score-desk',
+    featured: true,
+  },
+  {
+    id: '18951652',
+    href: `${TPT}/TExES-Certification-Mega-Bundle-STR-293-Core-EC-6-391-PPR-160-Study-Kits-18951652`,
+    image: '/images/covers/tpt-18951652-cover-6ab9c17c.jpg',
+    title: 'TExES Certification Mega-Bundle: STR 293 + Core EC-6 391 + PPR 160 Study Kits',
+    description:
+      'All three Teach4 Texas TExES study kits in one bundle for Texas teacher certification candidates: the Science of Teaching Reading (STR) 293 Constructed-Response Practice & 4-Domain Review Kit, the Core Subjects EC-6 (391) Study & Practice Kit, and the PPR EC-12 (160) Quick-Reference Study & Practice Kit. Together they give 208 pages & slides of original study materials, including exam blueprints, quick-reference cheat sheets, study calendars, original practice questions or constructed-response scenarios, and complete answer keys with rationales. Bought separately the three kits are $29.97. Independent study resource; not affiliated with TEA or Pearson / NES.',
+    price: '$21.99',
+    originalPrice: '$29.97',
+    category: 'classroom',
     featured: true,
   },
   {

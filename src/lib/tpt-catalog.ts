@@ -59,6 +59,51 @@ export const TPT_LISTINGS: TptListing[] = [
     featured: true,
   },
   {
+    id: '18956144',
+    href: `${TPT}/5th-Grade-STAAR-All-Subjects-Review-Mega-Bundle-Math-RLA-Science-TEKS-18956144`,
+    image: '/images/covers/tpt-18956144-cover-00de1d05.jpg',
+    title: '5th Grade STAAR All-Subjects Review Mega-Bundle | Math, RLA & Science (TEKS)',
+    description:
+      'One complete 5th grade STAAR review across Math, RLA, and Science: a mega-bundle of 6 Texas TEKS resources with 3 STAAR Math escape rooms, Grade 5 ECR writing practice, and 2 STAAR Science escape rooms, 433 pages & slides in all. The Math escape rooms cover coordinate planes, input-output and patterns; decimals and personal financial literacy; and measurement conversions. The RLA resource is ECR Practice Grade 5, with 8 complete sets, 10 original Texas passages, a planning template, and student self-scoring. The Science escape rooms cover the four STAAR science strands and matter, mixtures and solutions. Every resource includes printable PDFs plus a 16:9 PowerPoint deck for whole-class or device play. Bought separately the six resources are $29.94.',
+    price: '$19.99',
+    originalPrice: '$29.94',
+    category: 'vault',
+    featured: true,
+  },
+  {
+    id: '18956055',
+    href: `${TPT}/Grades-35-STAAR-Drama-Plays-Stage-Directions-Escape-Room-TEKS-18956055`,
+    image: '/images/covers/tpt-18956055-cover-b1c2eaa9.jpg',
+    title: 'Grades 3–5 STAAR Drama, Plays & Stage Directions Escape Room (TEKS)',
+    description:
+      'No-prep Grades 3–5 STAAR RLA drama escape room: in the Hill Country Playhouse Escape Room, students explore four painted backstage rooms and read four original Texas short play scripts to unlock four Station Lock Codes and raise the curtain. Stations cover the structure of drama (cast of characters, acts, scenes, and setting), bracketed stage directions, inferring traits and conflict from dialogue, and how stage directions and dialogue drive plot and theme (TEKS 3.9C, 4.9C, 5.9C) across 16 STAAR-style questions. Includes a 10-page teacher guide and answer key, full-color and ink-saver student packets, recording sheets and certificates, and a 30-slide PowerPoint deck. 66 pages & slides.',
+    price: '$4.99',
+    category: 'vault',
+    featured: true,
+  },
+  {
+    id: '18956105',
+    href: `${TPT}/Grades-34-STAAR-Place-Value-Rounding-Comparing-Numbers-Escape-Room-TEKS-18956105`,
+    image: '/images/covers/tpt-18956105-cover-0e1f941b.jpg',
+    title: 'Grades 3–4 STAAR Place Value, Rounding & Comparing Numbers Escape Room (TEKS)',
+    description:
+      'No-prep Grades 3–4 STAAR Math escape room: in Lone Star Mint & Gold Vault Escape, Texas Vault Cadets decode four place-value security stations to unlock the Lone Star Gold Vault. 16 original TEKS problems cover expanded notation, 10 times and one-tenth place-value relationships, rounding with open number lines, and comparing and ordering whole numbers (TEKS 3.2A–D, 4.2A–D), with a student-ready place-value chart reference, place-value charts, and open number lines with midpoint markers. Includes an 8-page teacher guide and step-by-step answer key, full-color and ink-saver student packets, a recording sheet, and a 30-slide PowerPoint deck. 61 pages & slides.',
+    price: '$4.99',
+    category: 'vault',
+    featured: true,
+  },
+  {
+    id: '18955766',
+    href: `${TPT}/7th-Grade-Texas-History-Texas-Revolution-Republic-Statehood-Escape-TEKS-18955766`,
+    image: '/images/covers/tpt-18955766-cover-3751f58a.jpg',
+    title: '7th Grade Texas History: Texas Revolution, Republic & Statehood Escape (TEKS)',
+    description:
+      'No-prep 7th grade Texas History escape room: in Texas State Archives & Lone Star Dispatch Vault Escape, Junior Archivists unlock four sealed historical archive drawers to crack the Master Vault Code Word. 16 original TEKS questions cover the road to revolution, major 1836 battles and leaders, the Republic of Texas presidents, and annexation and statehood (TEKS 7.3A–C, 7.4A–C), with original excerpts, timelines, and comparison tables. Includes a 6-page teacher guide and answer key, full-color and ink-saver student packets, a recording sheet and certificates, and a 30-slide PowerPoint deck. 60 pages & slides.',
+    price: '$4.99',
+    category: 'vault',
+    featured: true,
+  },
+  {
     id: '17493794',
     href: `${TPT}/FREE-Score-Desk-Companion-STAAR-Click-Score-One-Pager-17493794`,
     image: '/images/covers/tpt-17493794-cover-f3cd87d8.jpg',
@@ -376,6 +421,17 @@ export const TPT_LISTINGS: TptListing[] = [
       'Editable guide to building a TIA portfolio for Recognized, Exemplary, or Master designation.',
     price: '$2.99',
     category: 'score-desk',
+    featured: true,
+  },
+  {
+    id: '18956021',
+    href: `${TPT}/TExES-Special-Education-EC12-161-Complete-Study-Guide-Practice-Exam-Kit-18956021`,
+    image: '/images/covers/tpt-18956021-cover-e1fb5fcf.jpg',
+    title: 'TExES Special Education EC–12 (161) Complete Study Guide, Practice Exam & Kit',
+    description:
+      'Study kit for Texas teachers and educator candidates preparing for the TExES Special Education EC–12 (Exam 161) certification test. Covers all four official exam domains and all 12 Competencies (001–012), including the IDEA disability categories, evaluation and IEP goals, the LRE continuum, accommodations and modifications, FBA/BIP and manifestation determination reviews, transition planning, structured literacy, CRA math, Texas ARD timelines, landmark special education court cases, and co-teaching models. Includes a study planner and exam blueprint with 2-week and 4-week study calendars, a domain study guide, cram sheets and 32 cut-and-fold flashcards, a full 40-question scenario-based practice exam with answer rationales, and a 36-slide PowerPoint review deck. 100 pages & slides. Independent study resource; not affiliated with TEA or Pearson.',
+    price: '$9.99',
+    category: 'classroom',
     featured: true,
   },
   {

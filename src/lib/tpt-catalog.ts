@@ -59,6 +59,51 @@ export const TPT_LISTINGS: TptListing[] = [
     featured: true,
   },
   {
+    id: '18956620',
+    href: `${TPT}/4th-Grade-STAAR-All-Subjects-Mega-Bundle-Math-RLA-Texas-History-TEKS-18956620`,
+    image: '/images/covers/tpt-18956620-cover-4d249c98.jpg',
+    title: '4th Grade STAAR All-Subjects Mega-Bundle | Math, RLA & Texas History (TEKS)',
+    description:
+      'One complete 4th grade STAAR review across Math, RLA, and Texas History: a mega-bundle of 6 Texas TEKS resources with 3 STAAR Math escape rooms, Grade 4 ECR writing practice, and 2 Texas History escape rooms, 424 pages & slides in all. The Math escape rooms cover multi-step word problems; geometry, area, perimeter and angles; and place value, rounding and comparing numbers. The RLA resource is ECR Practice Grade 4, with original Texas passages and student self-scoring. The Texas History escape rooms cover Texas Independence Day and the Texas Revolution, and the Alamo and Sam Houston. Every resource includes printable PDFs plus a 16:9 PowerPoint deck for whole-class or device play. Bought separately the six resources are $29.94.',
+    price: '$19.99',
+    originalPrice: '$29.94',
+    category: 'vault',
+    featured: true,
+  },
+  {
+    id: '18956739',
+    href: `${TPT}/8th-Grade-STAAR-US-History-American-Revolution-Constitution-Escape-TEKS-18956739`,
+    image: '/images/covers/tpt-18956739-cover-f568d163.jpg',
+    title: '8th Grade STAAR U.S. History: American Revolution & Constitution Escape (TEKS)',
+    description:
+      'No-prep 8th grade U.S. History STAAR escape room: in Liberty Archives & Constitution Vault Escape, Junior Archivists unlock four sealed archive drawers to crack the Master Vault Code Word. 16 original TEKS questions cover the causes and battles of the American Revolution, the Articles of Confederation and Constitutional Convention, principles of the Constitution and the Bill of Rights, and the Early Republic (TEKS 8.4, 8.5, 8.15–8.17, 8.19B), with original excerpts, timelines, and comparison tables. Includes a 6-page teacher guide and answer key, full-color and ink-saver student packets, a recording sheet and certificates, and a 30-slide PowerPoint deck. 60 pages & slides.',
+    price: '$4.99',
+    category: 'vault',
+    featured: true,
+  },
+  {
+    id: '18956794',
+    href: `${TPT}/8th-Grade-STAAR-Science-Escape-Room-Newtons-Laws-Tectonics-Chem-Space-18956794`,
+    image: '/images/covers/tpt-18956794-cover-5bf9c00b.jpg',
+    title: '8th Grade STAAR Science Escape Room: Newton\'s Laws, Tectonics, Chem & Space',
+    description:
+      'No-prep 8th grade STAAR Science escape room: in the Lone Star Observatory & Physics Lab Escape Room, students reopen four sealed research benches by analyzing science charts and solving 16 original STAAR-style questions aligned to current 2024–2027 Texas TEKS. Stations cover chemistry and conservation of mass, force and motion and Newton\'s laws, tectonic plate boundaries and weather, and stars, seasons, and tides. Includes an 8-page teacher guide and answer key, full-color and ink-saver student packets, recording sheets and certificates, and a 30-slide PowerPoint deck. 62 pages & slides.',
+    price: '$4.99',
+    category: 'vault',
+    featured: true,
+  },
+  {
+    id: '18956827',
+    href: `${TPT}/7th-Grade-Texas-History-Native-Texans-Missions-Explorers-Escape-Room-TEKS-18956827`,
+    image: '/images/covers/tpt-18956827-cover-ab0988c0.jpg',
+    title: '7th Grade Texas History: Native Texans, Missions & Explorers Escape Room (TEKS)',
+    description:
+      'No-prep 7th grade Texas History escape room: in Texas Heritage Archives & Mission Bell Vault Escape, Junior Archivists unlock four sealed historical archive drawers to crack the Master Vault Code Word. 16 original TEKS questions cover natural Texas and Native Texan cultures, Age of Contact explorers, the Spanish colonial mission-presidio system, and the Mexican National Era and Spanish legacy (TEKS 7.2A–E, 7.8A–B, 7.18C), with original field notes, comparison charts, and an explorer timeline. Includes a 6-page teacher guide and answer key, full-color and ink-saver student packets, a recording sheet and certificates, and a 30-slide PowerPoint deck. 60 pages & slides.',
+    price: '$4.99',
+    category: 'vault',
+    featured: true,
+  },
+  {
     id: '17493794',
     href: `${TPT}/FREE-Score-Desk-Companion-STAAR-Click-Score-One-Pager-17493794`,
     image: '/images/covers/tpt-17493794-cover-f3cd87d8.jpg',
@@ -376,6 +421,18 @@ export const TPT_LISTINGS: TptListing[] = [
       'Editable guide to building a TIA portfolio for Recognized, Exemplary, or Master designation.',
     price: '$2.99',
     category: 'score-desk',
+    featured: true,
+  },
+  {
+    id: '18956562',
+    href: `${TPT}/TExES-Ultimate-5-Exam-Certification-Mega-Bundle-STR-EC-6-PPR-ESL-SPED-18956562`,
+    image: '/images/covers/tpt-18956562-cover-a1d0de89.jpg',
+    title: 'TExES Ultimate 5-Exam Certification Mega-Bundle | STR, EC-6, PPR, ESL & SPED',
+    description:
+      'All five Teach4 Texas TExES study kits in one 5-exam mega-bundle for Texas teacher certification candidates: the Science of Teaching Reading (STR) 293 Constructed-Response Practice & 4-Domain Review Kit, the Core Subjects EC-6 (391) Study & Practice Kit, the PPR EC-12 (160) Quick-Reference Study & Practice Kit, the ESL Supplemental (154) Complete Study Guide, Practice Exam & Review Kit, and the Special Education EC–12 (161) Complete Study Guide, Practice Exam & Kit. Together they give 408 pages & slides of original study materials (264 printable PDF pages + 144 PowerPoint slides). Bought separately the five kits are $49.95. Independent study resource; not affiliated with TEA or Pearson / NES.',
+    price: '$32.99',
+    originalPrice: '$49.95',
+    category: 'classroom',
     featured: true,
   },
   {

@@ -51,7 +51,7 @@ const ids = [...catalog.matchAll(/id:\s*'(\d+)'/g)].map((m) => m[1]);
 const uniqueHrefs = new Set(hrefs);
 const uniqueIds = new Set(ids);
 
-if (hrefs.length !== 52) failures.push(`Expected exactly 52 live TPT hrefs, found ${hrefs.length}`);
+if (hrefs.length !== 97) failures.push(`Expected exactly 97 live TPT hrefs, found ${hrefs.length}`);
 if (uniqueHrefs.size !== hrefs.length) failures.push('Duplicate TPT hrefs in catalog');
 if (uniqueIds.size !== ids.length) failures.push('Duplicate TPT ids in catalog');
 if (hrefs.some((h) => !h.includes('/Product/'))) failures.push('Catalog href is not a product URL');
@@ -62,6 +62,51 @@ const requiredIds = [
   '17493531', // ECR posters
   '17493627', // SCR checklists
   '18925477', // ECR Practice Grade 4 | STAAR ECR Prompts with Original Passages + Self-Scoring
+  '18939247', // ECR Practice Grade 3 | STAAR ECR Prompts, Examples & Template + Self-Scoring
+  '18939302', // ECR Practice Grade 5 | STAAR ECR Prompts, Examples & Template + Self-Scoring
+  '18939507', // Texas Bluebonnet 2026-27 Voting Kit | Reading Passport, Ballot & Tally (Gr 3-6)
+  '18939657', // Groundhog Day Math Escape Room | 3rd & 4th Grade TEKS Print + Digital
+  '18939913', // Valentine's Day Reading Comprehension Escape Room | 3rd & 4th Grade TEKS
+  '18940440', // Grades 3–5 STAAR ECR Practice Prompts Bundle | Examples, Templates & Rubrics
+  '18940564', // Presidents Day Reading Comprehension Escape Room | Grades 3–4 TEKS RLA
+  '18940616', // Texas Independence Day & Texas Revolution Escape Room | 4th Grade TEKS 4.3
+  '18940657', // Ruby Bridges Biography & Reading Comprehension Escape Room Grades 3-5 TEKS
+  '18940721', // STAAR ECR & SCR Graphic Organizers, Sentence Stems & Templates | Grades 3–5
+  '18941196', // February Escape Rooms Bundle | Groundhog, Valentine's, Ruby Bridges & Presidents
+  '18941354', // TExES STR 293 Constructed-Response Practice + 4-Domain Review Kit | Study Aid
+  '18941302', // FREE STAAR 2027 Countdown & Test Prep Pacing Calendar | Grades 3–5 RLA Math
+  '18941152', // Editable Escape Room Template | Teacher-Builder Kit for Any Subject (PPTX)
+  '18941247', // Texas Symbols, Landmarks & Flag Escape Room | Grades 3–4 TEKS Social Studies
+  '18941903', // STAAR ECR Prompts Mega-Bundle | Grades 3-5 ECR & SCR Writing, Organizers, Stems
+  '18941811', // Texas History Escape Room Bundle | Texas Independence Day & Texas Symbols G3–4
+  '18941975', // STAAR Encouragement & Test Motivation Kit | Notes, Desk Tags, Certificates G3–5
+  '18941933', // Valentine's Day Reading, Word Search & Bingo Party Pack | Grades 3–5 No Prep
+  '18942016', // Presidents Day Math Escape Room & "If I Were President" Writing Pack G3–4 TEKS
+  '18942402', // February Classroom Activities Mega-Bundle (6 Resources) | Grades 3–5
+  '18942530', // Black History Month Bulletin Board, Word Search & Biography Project Kit | G3-5
+  '18942486', // The Alamo & Sam Houston Texas Revolution Escape Room & Biography Pack | G4 TEKS
+  '18942567', // George Washington & Abraham Lincoln Presidents Day Biography Escape Room G3–4
+  '18942600', // STAAR Revising & Editing Checklists, Task Cards & Sentence Editing Escape G3-5
+  '18944021', // MLK Day "I Have a Dream" Reading Comprehension Escape Room & Speech Analysis Kit
+  '18943620', // T-TESS Evidence Binder, Domain 1-4 Artifact Trackers & Observation Lesson Plans
+  '18943831', // FREE Editable Escape Room Printables Sampler & Lock-Box Clues G3-5 TEKS
+  '18943944', // STAAR Revising, Editing & Grammar Escape Rooms + Checklists Bundle | Grades 3–5
+  '18943278', // Texas History Ultimate Escape Room & Biography Bundle | Grades 3–4
+  '18944701', // T-TESS Complete Evaluation & Appraisal Prep Bundle
+  '18944935', // Grades 3–5 STAAR Math Number Vault Escape Rooms Bundle
+  '18945127', // STAAR RLA Paired Passages & SCR Escape Room | Grades 3–5 TEKS
+  '18945303', // St. Patrick's Day Reading Comprehension & Figurative Language Escape Room G3-4
+  '18945454', // Spring Reading Comprehension & Poetry Escape Room | Grades 3–5 TEKS
+  '18947913', // 5th Grade STAAR Science Escape Room | Current 2024–27 TEKS Print + Digital
+  '18947442', // STAAR Math Fractions Escape Room | Grades 3–4 TEKS Equivalent & Compare
+  '18946809', // Grades 3–5 STAAR Grammar & Editing Escape Rooms Complete 4-Pack Bundle
+  '18945760', // Grades 3–5 Spring & STAAR RLA Reading Escape Rooms 3-Pack Bundle
+  '18947725', // Spring Garden STAAR Math Escape Room | Grades 3–4 Area, Perimeter & Time
+  '18948580', // 5th Grade STAAR Science Vocabulary & Review Task Cards | 2024–27 TEKS Digital
+  '18948355', // Grades 3–4 Spring & STAAR Math Escape Rooms 3-Pack Bundle
+  '18949276', // STAAR Revising & Editing Practice Passages & Task Cards | Grades 3-5
+  '18948777', // Women's History Month Reading Escape Room | Grades 3–5 STAAR RLA Print + Digital
+  '18948422', // TExES Core Subjects EC-6 (391) Study & Practice Kit | 5 Subtests Print + PPTX
   '17493690', // RACE posters
   '15602263', // TIA Portfolio Guide & Evidence Kit (LIVE; replaces unpublished 17493754)
   '17696158', // Texas Grade 3 Morning Work 4 Weeks TEKS Warmups Print + Easel

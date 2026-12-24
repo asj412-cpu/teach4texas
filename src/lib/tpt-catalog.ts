@@ -59,6 +59,28 @@ export const TPT_LISTINGS: TptListing[] = [
     featured: true,
   },
   {
+    id: '18945303',
+    href: `${TPT}/St-Patricks-Day-Reading-Comprehension-Figurative-Language-Escape-Room-G3-4-18945303`,
+    image: '/images/covers/tpt-18945303-cover-24388fbe.jpg',
+    title: "St. Patrick's Day Reading Comprehension & Figurative Language Escape Room G3-4",
+    description:
+      "No-prep Grades 3–4 St. Patrick's Day reading escape room: students step inside the Emerald Story Vault and solve 4 illustrated reading stations on Irish history and geography, an original clever cobbler folklore story, figurative language, and context-clues vocabulary to crack 4 Station Lock Codes and open the Final Master Emerald Vault Lock. All passages are original. Includes a 10-page teacher guide and answer key, 13 pages of student printables, and a 36-slide PowerPoint deck. 59 pages & slides.",
+    price: '$4.99',
+    category: 'vault',
+    featured: true,
+  },
+  {
+    id: '18945454',
+    href: `${TPT}/Spring-Reading-Comprehension-Poetry-Escape-Room-Grades-35-TEKS-18945454`,
+    image: '/images/covers/tpt-18945454-cover-1b3fee6f.jpg',
+    title: 'Spring Reading Comprehension & Poetry Escape Room | Grades 3–5 TEKS',
+    description:
+      'No-prep Grades 3–5 spring reading and poetry escape room: students step inside the Botanical Poetry Conservatory and work through 4 illustrated poetry stations on poem structure and rhyme scheme, figurative language and sound devices, speaker, mood and inference, and paired poetry comparison to crack 4 Station Lock Codes and open the Final Master Conservatory Lock. All 5 spring poems are original. Includes a 10-page teacher guide and answer key, 13 pages of student printables, and a 37-slide PowerPoint deck. 60 pages & slides.',
+    price: '$4.99',
+    category: 'vault',
+    featured: true,
+  },
+  {
     id: '17493794',
     href: `${TPT}/FREE-Score-Desk-Companion-STAAR-Click-Score-One-Pager-17493794`,
     image: '/images/covers/tpt-17493794-cover-f3cd87d8.jpg',
@@ -109,6 +131,17 @@ export const TPT_LISTINGS: TptListing[] = [
     title: 'ECR Practice Grade 4 | STAAR ECR Prompts with Original Passages + Self-Scoring',
     description:
       'Weekly Grade 4 STAAR ECR practice: 10 original passages in 8 sets. Students read a passage, plan, write, and self-score on Development and Organization of Ideas (0–3) and Conventions (0–2). TEKS 4.7(B), 4.7(C), 4.12(B), 4.12(C). 57-page student packet, 13-page teacher answer guide with 2 annotated models, and a 64-slide editable PPTX deck.',
+    price: '$4.99',
+    category: 'score-desk',
+    featured: true,
+  },
+  {
+    id: '18945127',
+    href: `${TPT}/STAAR-RLA-Paired-Passages-SCR-Escape-Room-Grades-35-TEKS-18945127`,
+    image: '/images/covers/tpt-18945127-cover-78e2d7ee.jpg',
+    title: 'STAAR RLA Paired Passages & SCR Escape Room | Grades 3–5 TEKS',
+    description:
+      'No-prep Grades 3–5 STAAR RLA paired passages and short constructed response (SCR) escape room: students step into The Crystal Springs Vault and work through two original Texas paired passages, a realistic fiction story and an informational science article, across 4 illustrated stations to crack 4 Station Lock Codes and unlock the Final Master Vault, practicing TEA 0–2 SCR writing. Includes an 11-page teacher guide with answer key and scored SCR exemplars, 15 pages of student printables, and a 36-slide PowerPoint deck. 62 pages & slides.',
     price: '$4.99',
     category: 'score-desk',
     featured: true,
@@ -298,6 +331,18 @@ export const TPT_LISTINGS: TptListing[] = [
     category: 'vault',
   },
   {
+    id: '18944935',
+    href: `${TPT}/Grades-35-STAAR-Math-Number-Vault-Escape-Rooms-Bundle-18944935`,
+    image: '/images/covers/tpt-18944935-cover-10d47f6b.jpg',
+    title: 'Grades 3–5 STAAR Math Number Vault Escape Rooms Bundle',
+    description:
+      'Three Teach4 Texas Number Vault escape rooms in one bundle: the Grade 3 Number Vault (multiplication and division word problems), the Grade 4 Number Vault (place value, remainders, and equations), and the Grade 5 Number Vault (decimal multiplication and equations). In each vault, cadets clear 4 gates to earn chips that spell O-P-E-N, then open the Vault Lock. All items are STAAR-style multiple choice, and the Google Slides games check answers themselves. Bought separately the three escape rooms are $14.97.',
+    price: '$11.99',
+    originalPrice: '$14.97',
+    category: 'vault',
+    featured: true,
+  },
+  {
     id: '17460089',
     href: `${TPT}/3rd-Grade-Math-Escape-Room-Multiplication-Division-Word-Problems-TEKS-34K-17460089`,
     image: '/images/covers/tpt-17460089-cover-4c86edbc.jpg',
@@ -397,6 +442,18 @@ export const TPT_LISTINGS: TptListing[] = [
       'Mid-year T-TESS evidence tracker, goal-progress check, and conference-prep sheets for all 16 dimensions. Editable and printable.',
     price: '$5.99',
     category: 'classroom',
+  },
+  {
+    id: '18944701',
+    href: `${TPT}/T-TESS-Complete-Evaluation-Appraisal-Prep-Bundle-18944701`,
+    image: '/images/covers/tpt-18944701-cover-bb923b20.jpg',
+    title: 'T-TESS Complete Evaluation & Appraisal Prep Bundle',
+    description:
+      'Three Teach4 Texas T-TESS resources in one bundle: the T-TESS Observation Prep Kit, the T-TESS Mid-Year Evidence + Goal-Progress Kit, and the T-TESS Evidence Binder with Domain 1–4 Artifact Trackers & Observation Lesson Plans. Covers all 4 T-TESS domains and 16 dimensions, from beginning-of-year binder setup and each observation to the mid-year check-in and end-of-year conference. Bought separately the three resources are $18.97. Independent resource, not affiliated with TEA.',
+    price: '$13.99',
+    originalPrice: '$18.97',
+    category: 'classroom',
+    featured: true,
   },
   {
     id: '15602401',

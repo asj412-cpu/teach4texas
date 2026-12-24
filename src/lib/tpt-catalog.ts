@@ -59,6 +59,29 @@ export const TPT_LISTINGS: TptListing[] = [
     featured: true,
   },
   {
+    id: '18943278',
+    href: `${TPT}/Texas-History-Ultimate-Escape-Room-Biography-Bundle-Grades-34-18943278`,
+    image: '/images/covers/tpt-18943278-cover-1c868b72.jpg',
+    title: 'Texas History Ultimate Escape Room & Biography Bundle | Grades 3–4',
+    description:
+      'All 3 Texas history resources in one Ultimate Bundle: the Texas Independence Day & Texas Revolution Escape Room, the Texas Symbols, Landmarks & Flag Escape Room, and The Alamo & Sam Houston Texas Revolution Escape Room & Biography Pack. Each escape room has 4 stations where students read original passages and answer text-evidence questions. Bundle total: 52 printable PDF pages and 112 painted slides. Run each escape room on paper or project the painted PowerPoint deck. Bought separately the three resources are $14.97.',
+    price: '$10.99',
+    originalPrice: '$14.97',
+    category: 'vault',
+    featured: true,
+  },
+  {
+    id: '18944021',
+    href: `${TPT}/MLK-Day-I-Have-a-Dream-Reading-Comprehension-Escape-Room-Speech-Analysis-Kit-18944021`,
+    image: '/images/covers/tpt-18944021-cover-e46e901c.jpg',
+    title: 'MLK Day "I Have a Dream" Reading Comprehension Escape Room & Speech Analysis Kit',
+    description:
+      "No-prep Grades 3–5 MLK Day reading escape room and speech analysis kit: students step inside the Dream Archive and work through 4 illustrated stations to crack 4 Station Lock Codes and open the Final Master Archive Lock. Every passage is an original informational text, and no speech text is reprinted. Includes a 10-page teacher guide and answer key, 13 pages of student printables, and a 34-slide PowerPoint deck. 57 pages & slides.",
+    price: '$4.99',
+    category: 'vault',
+    featured: true,
+  },
+  {
     id: '17493794',
     href: `${TPT}/FREE-Score-Desk-Companion-STAAR-Click-Score-One-Pager-17493794`,
     image: '/images/covers/tpt-17493794-cover-f3cd87d8.jpg',
@@ -79,6 +102,17 @@ export const TPT_LISTINGS: TptListing[] = [
       'Free 6-slide Google Slides guide: TIA designation levels, 2026-27 allotments, TEA standards, and a teacher-side year plan.',
     price: 'FREE',
     category: 'free',
+  },
+  {
+    id: '18943831',
+    href: `${TPT}/FREE-Editable-Escape-Room-Printables-Sampler-Lock-Box-Clues-G3-5-TEKS-18943831`,
+    image: '/images/covers/tpt-18943831-cover-eeb97c4d.jpg',
+    title: 'FREE Editable Escape Room Printables Sampler & Lock-Box Clues G3-5 TEKS',
+    description:
+      'Free download: a no-prep Grades 3–5 Classroom Lock-Box Mystery with 2 ready-to-play lock-box stations, one TEKS Math station (multi-step multiplication and perimeter) and one TEKS Reading & Editing station (original passage, inference, and capitalization editing), plus a mini master lock. Includes a 4-page teacher guide and answer key, 10 pages of sampler printables in color and ink-saver versions, and a 6-slide editable lock-card deck. No physical locks needed.',
+    price: 'FREE',
+    category: 'free',
+    featured: true,
   },
   {
     id: '17493531',
@@ -110,6 +144,18 @@ export const TPT_LISTINGS: TptListing[] = [
     description:
       'Weekly Grade 4 STAAR ECR practice: 10 original passages in 8 sets. Students read a passage, plan, write, and self-score on Development and Organization of Ideas (0–3) and Conventions (0–2). TEKS 4.7(B), 4.7(C), 4.12(B), 4.12(C). 57-page student packet, 13-page teacher answer guide with 2 annotated models, and a 64-slide editable PPTX deck.',
     price: '$4.99',
+    category: 'score-desk',
+    featured: true,
+  },
+  {
+    id: '18943944',
+    href: `${TPT}/STAAR-Revising-Editing-Grammar-Escape-Rooms-Checklists-Bundle-Grades-35-18943944`,
+    image: '/images/covers/tpt-18943944-cover-59c9ae2d.jpg',
+    title: 'STAAR Revising, Editing & Grammar Escape Rooms + Checklists Bundle | Grades 3–5',
+    description:
+      'Three Teach4 Texas Grades 3–5 STAAR revising and editing resources in one bundle: the STAAR Grammar Boot Camp Escape Room for Editing & Revising, the Detective Grammar Escape Room for Subject-Verb Agreement, Pronouns & Commas (Grade 4), and the STAAR Revising & Editing Checklists, Task Cards & Sentence Editing Escape kit. Students learn the CUPS and ARMS checklists, practice with 16 STAAR-style revising and editing task cards, and review with three self-checking escape rooms. Aligned to TEKS 3/4/5.11(C)–(D). Bought separately the three resources are $14.97.',
+    price: '$10.99',
+    originalPrice: '$14.97',
     category: 'score-desk',
     featured: true,
   },
@@ -397,6 +443,17 @@ export const TPT_LISTINGS: TptListing[] = [
       'Mid-year T-TESS evidence tracker, goal-progress check, and conference-prep sheets for all 16 dimensions. Editable and printable.',
     price: '$5.99',
     category: 'classroom',
+  },
+  {
+    id: '18943620',
+    href: `${TPT}/T-TESS-Evidence-Binder-Domain-1-4-Artifact-Trackers-Observation-Lesson-Plans-18943620`,
+    image: '/images/covers/tpt-18943620-cover-232fd669.jpg',
+    title: 'T-TESS Evidence Binder, Domain 1-4 Artifact Trackers & Observation Lesson Plans',
+    description:
+      'T-TESS evidence binder kit for Texas teachers (K–12, all subjects): painted binder covers, spine labels, and Domain 1–4 section dividers, Domain 1–4 artifact and evidence trackers covering all 16 dimensions, formal observation lesson plan templates, and 18 editable PowerPoint slides. 58 total pages & slides. Independent resource, not affiliated with TEA.',
+    price: '$5.99',
+    category: 'classroom',
+    featured: true,
   },
   {
     id: '15602401',

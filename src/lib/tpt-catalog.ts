@@ -59,6 +59,51 @@ export const TPT_LISTINGS: TptListing[] = [
     featured: true,
   },
   {
+    id: '18954954',
+    href: `${TPT}/Complete-5th-Grade-STAAR-Science-Escape-Room-Vocab-Mega-Bundle-TEKS-18954954`,
+    image: '/images/covers/tpt-18954954-cover-65128649.jpg',
+    title: 'Complete 5th Grade STAAR Science Escape Room & Vocab Mega-Bundle | TEKS',
+    description:
+      'Complete 5th grade STAAR Science review mega-bundle of 5 Texas TEKS resources: 4 no-prep STAAR Science escape rooms plus 32 STAAR Science Vocabulary & Review Task Cards, 296 pages & slides in all. The escape rooms are the 5th Grade STAAR Science Escape Room (Current 2024–27 TEKS), the Force, Motion, Energy & Circuits Escape Room, the Earth & Space Escape Room, and the Food Webs, Ecosystems & Adaptations Escape Room. The task cards add 32 original science vocabulary and review cards, 8 per STAAR science strand. Every resource includes printable PDFs plus a 16:9 PowerPoint deck for whole-class or device play. Bought separately the five resources are $24.95.',
+    price: '$16.99',
+    originalPrice: '$24.95',
+    category: 'vault',
+    featured: true,
+  },
+  {
+    id: '18954991',
+    href: `${TPT}/5th-Grade-STAAR-Science-Matter-Mixtures-Solutions-Escape-Room-TEKS-18954991`,
+    image: '/images/covers/tpt-18954991-cover-dab7874a.jpg',
+    title: '5th Grade STAAR Science Matter, Mixtures & Solutions Escape Room | TEKS',
+    description:
+      'No-prep 5th grade STAAR Science escape room: in the Texas Chemistry Lab & Gulf Coast Refinery Science Escape, students reopen four sealed chemistry testing benches and the main glassware vault by analyzing lab charts and particle models and solving 16 original STAAR-style questions on properties of matter, mixtures and separation tools, solutions and conservation of matter, and matter as particles (TEKS 5.6A–5.6D). Includes a 6-page teacher guide and answer key, full-color and ink-saver student packets, a recording sheet, and a 30-slide PowerPoint deck. 59 pages & slides.',
+    price: '$4.99',
+    category: 'vault',
+    featured: true,
+  },
+  {
+    id: '18955136',
+    href: `${TPT}/Grades-45-STAAR-Measurement-Conversions-Reference-Chart-Escape-Room-TEKS-18955136`,
+    image: '/images/covers/tpt-18955136-cover-c9ed9a0d.jpg',
+    title: 'Grades 4–5 STAAR Measurement Conversions & Reference Chart Escape Room (TEKS)',
+    description:
+      'No-prep Grades 4–5 STAAR Math escape room: in Texas State Fair & Engineering Workshop Escape, Texas Workshop Engineers decode four measurement conversion stations to restore the Texas State Fair Workshop. 16 original TEKS word problems cover customary length and weight, fairground liquid volume, metric length, mass and capacity, and multi-step workshop challenges (TEKS 4.8A–4.8C, 5.7A), with a student-ready STAAR Measurement Reference Chart, length ladders, conversion tables, double number lines, and balance-scale diagrams. Includes a teacher guide and step-by-step answer key, full-color and ink-saver student packets, and a 30-slide PowerPoint deck. 59 pages & slides.',
+    price: '$4.99',
+    category: 'vault',
+    featured: true,
+  },
+  {
+    id: '18955223',
+    href: `${TPT}/Grades-35-STAAR-Fiction-Plot-Theme-Character-Analysis-Escape-Room-TEKS-18955223`,
+    image: '/images/covers/tpt-18955223-cover-acd97654.jpg',
+    title: 'Grades 3–5 STAAR Fiction, Plot, Theme & Character Analysis Escape Room (TEKS)',
+    description:
+      'No-prep Grades 3–5 STAAR fiction and literary elements escape room: in the Texas Storybook Theater & Riverwalk Stage Escape, students explore four painted backstage rooms and read four original Texas fiction stories to unlock four Station Lock Codes and restore the curtain. Stations cover plot elements, character analysis and relationships, theme and moral, and setting\'s influence on plot (TEKS 3.8A–D, 4.8A–D, 5.8A–D) across 16 STAAR questions. Includes a 12-page teacher guide and answer key, full-color and ink-saver student packets, recording sheets and certificates, and a 30-slide PowerPoint deck. 68 pages & slides.',
+    price: '$4.99',
+    category: 'vault',
+    featured: true,
+  },
+  {
     id: '17493794',
     href: `${TPT}/FREE-Score-Desk-Companion-STAAR-Click-Score-One-Pager-17493794`,
     image: '/images/covers/tpt-17493794-cover-f3cd87d8.jpg',
@@ -376,6 +421,17 @@ export const TPT_LISTINGS: TptListing[] = [
       'Editable guide to building a TIA portfolio for Recognized, Exemplary, or Master designation.',
     price: '$2.99',
     category: 'score-desk',
+    featured: true,
+  },
+  {
+    id: '18955264',
+    href: `${TPT}/TExES-ESL-Supplemental-154-Complete-Study-Guide-Practice-Exam-Review-Kit-18955264`,
+    image: '/images/covers/tpt-18955264-cover-35baa141.jpg',
+    title: 'TExES ESL Supplemental (154) Complete Study Guide, Practice Exam & Review Kit',
+    description:
+      'Study kit for Texas teachers and educator candidates preparing for the TExES English as a Second Language (ESL) Supplemental (Exam 154) certification test. Covers all three official exam domains and all 10 Competencies (001–010), including Texas ELPS, TELPAS proficiency level descriptors, Chapter 89 ESL/Bilingual program models, the LPAC compliance workflow, second language acquisition theories, SIOP sheltered instruction, and landmark ESL court cases. Includes a study planner and exam blueprint with 2-week and 4-week study calendars, a 24-page domain study guide, 4 cram sheets and 32 cut-and-fold flashcards, a full 40-question scenario-based practice exam with answer rationales, and a 36-slide PowerPoint review deck. 100 pages & slides. Independent study resource; not affiliated with TEA or Pearson.',
+    price: '$9.99',
+    category: 'classroom',
     featured: true,
   },
   {

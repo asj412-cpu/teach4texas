@@ -59,6 +59,51 @@ export const TPT_LISTINGS: TptListing[] = [
     featured: true,
   },
   {
+    id: '18950222',
+    href: `${TPT}/5th-Grade-STAAR-Science-Review-Bundle-202427-TEKS-Escape-Room-32-Task-Cards-18950222`,
+    image: '/images/covers/tpt-18950222-cover-9dca8b46.jpg',
+    title: '5th Grade STAAR Science Review Bundle | 2024–27 TEKS Escape Room + 32 Task Cards',
+    description:
+      'Complete 5th grade STAAR Science review in one bundle: the 5th Grade STAAR Science Escape Room and the 5th Grade STAAR Science Vocabulary & Review Task Cards, both aligned to the current 2024–27 Texas Science TEKS. In the escape room, students become science detectives in the Lone Star Science Lab, work through 4 illustrated lab stations, and solve 16 original STAAR-style missions. The 32 vocabulary task cards cover 8 terms per STAAR science strand, each set in a realistic Texas science scenario. No physical locks or boxes are needed, and answer keys are included. 119 pages & slides total. Bought separately the two resources are $9.98.',
+    price: '$7.99',
+    originalPrice: '$9.98',
+    category: 'vault',
+    featured: true,
+  },
+  {
+    id: '18950373',
+    href: `${TPT}/Grades-34-STAAR-Math-Multiplication-Division-Word-Problems-Escape-Room-18950373`,
+    image: '/images/covers/tpt-18950373-cover-a5c01143.jpg',
+    title: 'Grades 3–4 STAAR Math Multiplication & Division Word Problems Escape Room',
+    description:
+      'No-prep Grades 3–4 STAAR Math escape room for Reporting Category 2 review: in Lone Star Supply Depot Escape, students team up to solve 16 original STAAR-style multiplication and division word problems across 4 themed stations to unlock the Field Day supply vault. Problems cover TEKS 3.4K, 3.5B, 4.4H, and 4.5A, with accurately scaled arrays, area models, and strip diagrams. Includes a 6-page teacher guide and answer key, full-color and ink-saver student station pages, a recording sheet, and a 29-slide PowerPoint deck. 57 pages & slides.',
+    price: '$4.99',
+    category: 'vault',
+    featured: true,
+  },
+  {
+    id: '18950652',
+    href: `${TPT}/Earth-Day-Texas-Ecosystems-Reading-Science-Escape-Room-G35-Print-PPTX-18950652`,
+    image: '/images/covers/tpt-18950652-cover-5b25070b.jpg',
+    title: 'Earth Day Texas Ecosystems Reading & Science Escape Room | G3–5 Print + PPTX',
+    description:
+      'No-prep Earth Day escape room for Grades 3–5 that builds STAAR Reading (RLA) and 2024–27 Texas Science TEKS skills: students become Junior Texas Conservation Rangers and work through 4 original, fact-checked Texas ecoregion passages on the Gulf Coast, Hill Country, Big Bend desert, and East Texas Piney Woods. 16 cross-curricular STAAR-style questions lead to 4 Station Lock Codes and the Master Conservation Vault Word. Includes a 7-page teacher guide and answer key, color and ink-saver student printables, and a 40-slide PowerPoint deck. 69 pages & slides.',
+    price: '$4.99',
+    category: 'vault',
+    featured: true,
+  },
+  {
+    id: '18950812',
+    href: `${TPT}/End-of-Year-Summer-Campout-Math-Reading-Escape-Room-Grades-3-5-TEKS-18950812`,
+    image: '/images/covers/tpt-18950812-cover-ba48b1f9.jpg',
+    title: 'End of Year Summer Campout Math & Reading Escape Room | Grades 3-5 TEKS',
+    description:
+      'No-prep end-of-year escape room for Grades 3–5: at Cedar Creek Camp, students team up as Campout Explorers and rotate through 4 original spiral-review stations (2 Math + 2 RLA, 16 total challenges) to crack four 4-letter lock codes on the Golden Lantern Box and earn their completion certificate. Math stations cover multi-step operations, multiplication and division word problems, remainders, elapsed time, perimeter, area, and fractions; reading stations use an original fiction story and an original informational passage. Includes a 6-page teacher guide and answer key, color and ink-saver student pages, and a 31-slide PowerPoint deck. 59 pages & slides.',
+    price: '$4.99',
+    category: 'vault',
+    featured: true,
+  },
+  {
     id: '17493794',
     href: `${TPT}/FREE-Score-Desk-Companion-STAAR-Click-Score-One-Pager-17493794`,
     image: '/images/covers/tpt-17493794-cover-f3cd87d8.jpg',
@@ -376,6 +421,17 @@ export const TPT_LISTINGS: TptListing[] = [
       'Editable guide to building a TIA portfolio for Recognized, Exemplary, or Master designation.',
     price: '$2.99',
     category: 'score-desk',
+    featured: true,
+  },
+  {
+    id: '18950469',
+    href: `${TPT}/TExES-PPR-EC-12-160-Quick-Reference-Study-Practice-Kit-Print-PPTX-18950469`,
+    image: '/images/covers/tpt-18950469-cover-8be4bbb0.jpg',
+    title: 'TExES PPR EC-12 (160) Quick-Reference Study & Practice Kit | Print + PPTX',
+    description:
+      'Quick-reference study and practice kit for Texas teacher candidates preparing for the TExES Pedagogy and Professional Responsibilities (PPR) EC-12 (160) certification exam. Covers all 4 official Exam 160 domains (Competencies 001–013) in print PDF and PowerPoint formats, with four 2-page domain cheat sheets and 40 original EC-12 classroom scenario questions (10 per domain) with full distractor rationales. Includes an 11-page exam blueprint and cheat sheets PDF, 21 pages of practice questions, a 21-page answer key with rationales, and a 34-slide study and drill deck. 87 pages & slides. Independent study aid; not affiliated with TEA or Pearson / NES.',
+    price: '$9.99',
+    category: 'classroom',
     featured: true,
   },
   {

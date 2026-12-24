@@ -59,6 +59,62 @@ export const TPT_LISTINGS: TptListing[] = [
     featured: true,
   },
   {
+    id: '18957141',
+    href: `${TPT}/3rd-Grade-STAAR-All-Subjects-Review-Mega-Bundle-Math-RLA-TEKS-18957141`,
+    image: '/images/covers/tpt-18957141-cover-0da7dd08.jpg',
+    title: '3rd Grade STAAR All-Subjects Review Mega-Bundle (Math & RLA, TEKS)',
+    description:
+      'One complete 3rd grade STAAR review across Math and RLA: a mega-bundle of 5 Texas TEKS resources with 4 STAAR Math escape rooms and Grade 3 ECR writing practice, 349 pages & slides in all. The Math escape rooms cover multiplication and division word problems; multi-step word problems; geometry, area, perimeter and angles; and place value, rounding and comparing numbers. The RLA resource is ECR Practice Grade 3, with 10 original Texas passages in 8 complete sets and student self-scoring. Every resource includes printable PDFs plus a 16:9 PowerPoint deck for whole-class or device play. Bought separately the five resources are $24.95.',
+    price: '$16.99',
+    originalPrice: '$24.95',
+    category: 'vault',
+    featured: true,
+  },
+  {
+    id: '18957170',
+    href: `${TPT}/8th-Grade-STAAR-US-History-Civil-War-Reconstruction-Escape-Room-TEKS-18957170`,
+    image: '/images/covers/tpt-18957170-cover-37e7e0e1.jpg',
+    title: '8th Grade STAAR U.S. History: Civil War & Reconstruction Escape Room (TEKS)',
+    description:
+      'No-prep 8th grade U.S. History STAAR escape room: in Union Dispatch & Capitol Vault Escape, Cadet Couriers unlock four sealed Union Dispatch stations to crack the Master Vault Code Word. 16 original TEKS questions cover Manifest Destiny and Westward Expansion, Sectionalism and the road to the Civil War, the Civil War (1861–1865), and Reconstruction and the Constitutional Amendments (TEKS 8.6–8.9, 8.16B, 8.18C, 8.24A–B), with original dispatches, timelines, and comparison charts. Includes a 6-page teacher guide and answer key, full-color and ink-saver student packets, recording sheets and certificates, and a 30-slide PowerPoint deck. 60 pages & slides.',
+    price: '$4.99',
+    category: 'vault',
+    featured: true,
+  },
+  {
+    id: '18957301',
+    href: `${TPT}/Texas-Algebra-I-STAAR-EOC-Escape-Room-Linear-Quadratic-Exponential-TEKS-18957301`,
+    image: '/images/covers/tpt-18957301-cover-a83fd19f.jpg',
+    title: 'Texas Algebra I STAAR EOC Escape Room: Linear, Quadratic & Exponential (TEKS)',
+    description:
+      'No-prep Texas Algebra I STAAR EOC escape room: in the Lone Star Rocketry & Functions Vault Escape Room, students reopen four sealed engineering bays by analyzing function graphs and solving 16 original STAAR EOC-style problems aligned to Texas Algebra I TEKS. Stations cover linear equations and systems, quadratic graphs, factoring and roots, and exponential growth and decay. Includes an 8-page teacher guide and answer key, full-color and ink-saver student packets, recording sheets and certificates, and a 30-slide PowerPoint deck. 62 pages & slides.',
+    price: '$4.99',
+    category: 'vault',
+    featured: true,
+  },
+  {
+    id: '18957340',
+    href: `${TPT}/8th-Grade-STAAR-Math-Escape-Room-Slope-Linear-Pythagorean-Transformations-18957340`,
+    image: '/images/covers/tpt-18957340-cover-7e1b5fa1.jpg',
+    title: '8th Grade STAAR Math Escape Room: Slope, Linear, Pythagorean & Transformations',
+    description:
+      'No-prep 8th grade STAAR Math escape room: in the Lone Star Blueprint & Geometry Vault Escape Room, students reopen four sealed drafting stations by analyzing coordinate grids and geometry diagrams and solving 16 original STAAR-style math problems aligned to Texas TEKS. Stations cover slope and rate of change, linear equations and systems, the Pythagorean theorem and distance, and coordinate transformations and dilations. Includes an 8-page teacher guide and answer key, full-color and ink-saver student packets, recording sheets and certificates, and a 30-slide PowerPoint deck. 62 pages & slides.',
+    price: '$4.99',
+    category: 'vault',
+    featured: true,
+  },
+  {
+    id: '18957428',
+    href: `${TPT}/7th-Grade-Texas-History-Cotton-Cattle-Railroads-Oil-Boom-Escape-Room-TEKS-18957428`,
+    image: '/images/covers/tpt-18957428-cover-26fe8e94.jpg',
+    title: '7th Grade Texas History: Cotton, Cattle, Railroads & Oil Boom Escape Room (TEKS)',
+    description:
+      'No-prep 7th grade Texas History escape room: in Lone Star Frontier & Spindletop Vault Escape, Junior Archivists unlock four sealed historical archive drawers to crack the Master Vault Code Word. 16 original TEKS questions cover cattle trails and the open range, King Cotton and tenant farming, how railroads transformed Texas, and Spindletop and the age of oil (TEKS 7.6B–D, 7.7A–B, 7.12A–C, 7.19A, 7.19C), with original archive field notes and comparison charts. Includes a 6-page teacher guide and answer key, full-color and ink-saver student packets, a recording sheet and certificates, and a 30-slide PowerPoint deck. 60 pages & slides.',
+    price: '$4.99',
+    category: 'vault',
+    featured: true,
+  },
+  {
     id: '17493794',
     href: `${TPT}/FREE-Score-Desk-Companion-STAAR-Click-Score-One-Pager-17493794`,
     image: '/images/covers/tpt-17493794-cover-f3cd87d8.jpg',

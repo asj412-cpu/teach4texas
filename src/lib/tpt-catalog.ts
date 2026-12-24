@@ -59,6 +59,40 @@ export const TPT_LISTINGS: TptListing[] = [
     featured: true,
   },
   {
+    id: '18941811',
+    href: `${TPT}/Texas-History-Escape-Room-Bundle-Texas-Independence-Day-Texas-Symbols-G34-18941811`,
+    image: '/images/covers/tpt-18941811-cover-ac8893c5.jpg',
+    title: 'Texas History Escape Room Bundle | Texas Independence Day & Texas Symbols G3–4',
+    description:
+      'Both Texas history escape rooms in one bundle: the Texas Independence Day & Texas Revolution Escape Room and the Texas Symbols, Landmarks & Flag Escape Room. Each escape room has 4 stations and 16 text-evidence questions, and students crack 4 Lock Codes and a Final Master Code. Bundle total: 32 printable PDF pages and 76 painted slides. Run either escape room on paper with the printable student pages, or project the painted PowerPoint deck. Bought one at a time the two escape rooms are $9.98.',
+    price: '$7.49',
+    originalPrice: '$9.98',
+    category: 'vault',
+    featured: true,
+  },
+  {
+    id: '18942016',
+    href: `${TPT}/Presidents-Day-Math-Escape-Room-If-I-Were-President-Writing-Pack-G34-TEKS-18942016`,
+    image: '/images/covers/tpt-18942016-cover-65cd9826.jpg',
+    title: 'Presidents Day Math Escape Room & "If I Were President" Writing Pack G3–4 TEKS',
+    description:
+      'Grades 3–4 Presidents Day pack: students solve 16 TEKS-aligned math word problems across 4 historic stations to unlock The Presidential Math Vault, then move into a structured "If I Were President" opinion writing pack and bulletin board craftivity. Includes an 8-page teacher guide with worked answer key, writing rubric, and model essay, 11 pages of math escape room printables, a 9-page writing pack and craftivity, and a 28-slide digital escape room slideshow.',
+    price: '$4.99',
+    category: 'vault',
+    featured: true,
+  },
+  {
+    id: '18941933',
+    href: `${TPT}/Valentines-Day-Reading-Word-Search-Bingo-Party-Pack-Grades-35-No-Prep-18941933`,
+    image: '/images/covers/tpt-18941933-cover-4cda785c.jpg',
+    title: "Valentine's Day Reading, Word Search & Bingo Party Pack | Grades 3–5 No Prep",
+    description:
+      "No-prep Grades 3–5 Valentine's Day classroom party activity pack built around friendship, kindness, card-making history, and community. Includes 30 unique 5×5 bingo boards with 30 calling cards, a 34-slide bingo calling deck, 3 differentiated word searches with answer keys, and 4 original TEKS mini reading warm-ups with 16 multiple-choice questions and a text-evidence answer key, plus a 4-page teacher guide with a 60-minute party rotation plan. 51 PDF pages + 34 slides.",
+    price: '$4.99',
+    category: 'vault',
+    featured: true,
+  },
+  {
     id: '17493794',
     href: `${TPT}/FREE-Score-Desk-Companion-STAAR-Click-Score-One-Pager-17493794`,
     image: '/images/covers/tpt-17493794-cover-f3cd87d8.jpg',
@@ -99,6 +133,18 @@ export const TPT_LISTINGS: TptListing[] = [
     description:
       'Short constructed-response checklists for Grades 3 through EOC RLA. Reading SCR 0–2 (answer + evidence). Writing SCR 0–1. Google Slides deck + 4 PDFs.',
     price: '$4.99',
+    category: 'score-desk',
+    featured: true,
+  },
+  {
+    id: '18941903',
+    href: `${TPT}/STAAR-ECR-Prompts-Mega-Bundle-Grades-3-5-ECR-SCR-Writing-Organizers-Stems-18941903`,
+    image: '/images/covers/tpt-18941903-cover-2d767f49.jpg',
+    title: 'STAAR ECR Prompts Mega-Bundle | Grades 3-5 ECR & SCR Writing, Organizers, Stems',
+    description:
+      'All five Teach4 Texas STAAR writing resources for Grades 3–5 in one mega-bundle: ECR Practice for Grade 3, Grade 4, and Grade 5, plus ECR & SCR Graphic Organizers, Sentence Stems & Templates, and STAAR ECR Rubric Posters + Recording Sheets. 24 original ECR practice sets built on 30 original Texas passages, planning organizers and sentence stems for informational and argumentative ECRs and for SCRs, and rubric posters for the STAAR ECR scoring traits. Bought separately the five resources are $25.95.',
+    price: '$16.99',
+    originalPrice: '$25.95',
     category: 'score-desk',
     featured: true,
   },
@@ -527,6 +573,17 @@ export const TPT_LISTINGS: TptListing[] = [
       'Grammar escape room for grades 3–5 with three difficulty levels, from capitalization through advanced editing.',
     price: '$4.99',
     category: 'classroom',
+  },
+  {
+    id: '18941975',
+    href: `${TPT}/STAAR-Encouragement-Test-Motivation-Kit-Notes-Desk-Tags-Certificates-G35-18941975`,
+    image: '/images/covers/tpt-18941975-cover-25632826.jpg',
+    title: 'STAAR Encouragement & Test Motivation Kit | Notes, Desk Tags, Certificates G3–5',
+    description:
+      'Grades 3–5 STAAR encouragement and test motivation kit with growth-mindset encouragement notes, desk tent cards, effort certificates, punch cards, a class tracker, and morning-of-test pep-talk slides. 20 painted encouragement note designs, 8 fold-and-stand desk tent cards, Reading Language Arts, Mathematics, Science, and All-Star Effort certificates, 4 motivation punch cards, and a 30-star class tracker, in color and ink-saver versions, plus a 3-page teacher guide and 17 editable slides. A motivation kit, not test questions.',
+    price: '$4.99',
+    category: 'classroom',
+    featured: true,
   },
   {
     id: '15602003',

@@ -59,6 +59,29 @@ export const TPT_LISTINGS: TptListing[] = [
     featured: true,
   },
   {
+    id: '18948355',
+    href: `${TPT}/Grades-34-Spring-STAAR-Math-Escape-Rooms-3-Pack-Bundle-18948355`,
+    image: '/images/covers/tpt-18948355-cover-12540c69.jpg',
+    title: 'Grades 3–4 Spring & STAAR Math Escape Rooms 3-Pack Bundle',
+    description:
+      'Three Grades 3–4 math escape rooms in one bundle: the Groundhog Day Math Escape Room, the STAAR Math Fractions Escape Room, and the Spring Garden STAAR Math Escape Room, for a February-to-April math review covering operations, fractions, measurement, time, and data. Each escape room has 4 illustrated stations and 16 original math challenges, no physical locks or boxes are needed, and answer keys are included. 153 pages & slides total. Bought separately the three escape rooms are $14.97.',
+    price: '$10.99',
+    originalPrice: '$14.97',
+    category: 'vault',
+    featured: true,
+  },
+  {
+    id: '18948777',
+    href: `${TPT}/Womens-History-Month-Reading-Escape-Room-Grades-35-STAAR-RLA-Print-Digital-18948777`,
+    image: '/images/covers/tpt-18948777-cover-5f991591.jpg',
+    title: "Women's History Month Reading Escape Room | Grades 3–5 STAAR RLA Print + Digital",
+    description:
+      "No-prep Women's History Month reading comprehension escape room for Grades 3–5: student historians explore the Hall of Texas & American Trailblazers across 4 original, historically verified biographical stations on Barbara Jordan, Ellen Ochoa, Bessie Coleman, and Clara Barton. Students cite text evidence on 16 STAAR-style multiple-choice questions to crack 4 Station Lock Codes and unlock the Final Master Vault Code. Includes a 7-page teacher guide and answer key, 14 pages of student printables in color and ink-saver black and white, and a 36-slide PowerPoint deck. 57 pages & slides.",
+    price: '$4.99',
+    category: 'vault',
+    featured: true,
+  },
+  {
     id: '17493794',
     href: `${TPT}/FREE-Score-Desk-Companion-STAAR-Click-Score-One-Pager-17493794`,
     image: '/images/covers/tpt-17493794-cover-f3cd87d8.jpg',
@@ -109,6 +132,17 @@ export const TPT_LISTINGS: TptListing[] = [
     title: 'ECR Practice Grade 4 | STAAR ECR Prompts with Original Passages + Self-Scoring',
     description:
       'Weekly Grade 4 STAAR ECR practice: 10 original passages in 8 sets. Students read a passage, plan, write, and self-score on Development and Organization of Ideas (0–3) and Conventions (0–2). TEKS 4.7(B), 4.7(C), 4.12(B), 4.12(C). 57-page student packet, 13-page teacher answer guide with 2 annotated models, and a 64-slide editable PPTX deck.',
+    price: '$4.99',
+    category: 'score-desk',
+    featured: true,
+  },
+  {
+    id: '18949276',
+    href: `${TPT}/STAAR-Revising-Editing-Practice-Passages-Task-Cards-Grades-3-5-18949276`,
+    image: '/images/covers/tpt-18949276-cover-ea1b32d3.jpg',
+    title: 'STAAR Revising & Editing Practice Passages & Task Cards | Grades 3-5',
+    description:
+      'STAAR RLA revising and editing practice for Grades 3–5: 6 original Texas student draft passages written in STAAR student-paper style with numbered sentences, and 30 STAAR-style multiple-choice questions (18 revising, 12 editing). Revising covers combining, adding, and deleting sentences, transitions, word choice, and closing sentences; editing covers capitalization, verb tense, possessive apostrophes, commas, spelling, and homophones. Includes a 10-page teacher guide and answer key, 13 pages of practice passages, 30 task cards, a recording sheet, and a 39-slide PowerPoint deck. 55 printable pages + 39 slides.',
     price: '$4.99',
     category: 'score-desk',
     featured: true,
@@ -379,6 +413,17 @@ export const TPT_LISTINGS: TptListing[] = [
     featured: true,
   },
   {
+    id: '18948422',
+    href: `${TPT}/TExES-Core-Subjects-EC-6-391-Study-Practice-Kit-5-Subtests-Print-PPTX-18948422`,
+    image: '/images/covers/tpt-18948422-cover-3679ca8c.jpg',
+    title: 'TExES Core Subjects EC-6 (391) Study & Practice Kit | 5 Subtests Print + PPTX',
+    description:
+      'Quick-reference study and practice kit for Texas teacher candidates preparing for all five subtests of the TExES Core Subjects EC-6 (391) exam. Organizes every official subtest blueprint (901–905) into 2-page cheat sheets, with 50 original multiple-choice practice questions (10 per subtest) and complete teaching rationales. Includes a 12-page exam blueprint and cheat sheets PDF, 15 pages of practice questions and a recording sheet, a 12-page answer key with rationales, and a 38-slide PowerPoint study and drill deck. 77 pages & slides. Independent study resource; not affiliated with TEA or Pearson / NES.',
+    price: '$9.99',
+    category: 'classroom',
+    featured: true,
+  },
+  {
     id: '15593390',
     href: `${TPT}/T-TESS-Observation-Prep-Kit-Pre-Post-Conference-Templates-Evidence-Log-15593390`,
     image: '/images/covers/tpt-15593390-cover-ecce139c.jpg',
@@ -427,6 +472,17 @@ export const TPT_LISTINGS: TptListing[] = [
       'Five reading and writing lessons that embed STAAR 2.0 question types for grades 3–5.',
     price: '$9.99',
     category: 'classroom',
+  },
+  {
+    id: '18948580',
+    href: `${TPT}/5th-Grade-STAAR-Science-Vocabulary-Review-Task-Cards-202427-TEKS-Digital-18948580`,
+    image: '/images/covers/tpt-18948580-cover-2592bfe5.jpg',
+    title: '5th Grade STAAR Science Vocabulary & Review Task Cards | 2024–27 TEKS Digital',
+    description:
+      '32 original 5th grade STAAR science vocabulary and review task cards for print-and-cut classroom stations or whole-group PowerPoint projection. Every card highlights a high-frequency Grade 5 science vocabulary term in a realistic Texas science scenario, across all 4 strands: Matter & Energy, Force, Motion & Energy, Earth & Space, and Organisms & Environments. Aligned to the current 2024–27 Texas Science TEKS for Grade 5. Includes a 10-page teacher guide and answer key, the printable task card set, an ink-friendly recording sheet, and a 41-slide PowerPoint deck. 63 pages & slides.',
+    price: '$4.99',
+    category: 'classroom',
+    featured: true,
   },
   {
     id: '15602216',

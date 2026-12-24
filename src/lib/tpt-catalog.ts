@@ -59,6 +59,62 @@ export const TPT_LISTINGS: TptListing[] = [
     featured: true,
   },
   {
+    id: '18952815',
+    href: `${TPT}/Ultimate-STAAR-Math-Escape-Room-Mega-Bundle-Grades-35-TEKS-18952815`,
+    image: '/images/covers/tpt-18952815-cover-f38f1b87.jpg',
+    title: 'Ultimate STAAR Math Escape Room Mega-Bundle (Grades 3–5, TEKS)',
+    description:
+      'Five no-prep STAAR Math escape rooms for Grades 3–5 in one mega-bundle: the STAAR Math Fractions Escape Room, the Multiplication & Division Word Problems Escape Room, the Multi-Step Word Problems Escape Room, the Decimals & Personal Financial Literacy Escape Room, and the Spring Garden Area, Perimeter & Time Escape Room. 280 pages & slides, 20 escape stations, and 80 original TEKS problems. Every escape room includes printable PDFs plus a 16:9 PowerPoint deck for whole-class or device play. Bought separately the five escape rooms are $24.95.',
+    price: '$16.99',
+    originalPrice: '$24.95',
+    category: 'vault',
+    featured: true,
+  },
+  {
+    id: '18952900',
+    href: `${TPT}/STAAR-Authors-Purpose-Craft-Inference-Escape-Room-Grades-35-TEKS-RLA-18952900`,
+    image: '/images/covers/tpt-18952900-cover-e60266e9.jpg',
+    title: 'STAAR Author\'s Purpose, Craft & Inference Escape Room | Grades 3–5 TEKS RLA',
+    description:
+      'No-prep Grades 3–5 STAAR Reading Language Arts escape room: in The Lone Star Storyteller\'s Guild Escape, students step inside a historic Texas literary guild and vintage pressroom to crack four reading locks, collect four Master Vault Letters, and unlock the Guild Vault. Four original Texas passages cover author\'s purpose and message, author\'s craft, inferences and text evidence, and point of view, text structure, and print and graphic features across 16 STAAR-style questions. Includes a 7-page teacher guide and answer key, color and ink-saver student packets, recording sheets and certificates, and a 40-slide PowerPoint deck. 69 pages & slides.',
+    price: '$4.99',
+    category: 'vault',
+    featured: true,
+  },
+  {
+    id: '18953227',
+    href: `${TPT}/STAAR-Geometry-Area-Perimeter-Angles-Escape-Room-Grades-3-4-TEKS-18953227`,
+    image: '/images/covers/tpt-18953227-cover-d582a277.jpg',
+    title: 'STAAR Geometry, Area, Perimeter & Angles Escape Room | Grades 3-4 TEKS',
+    description:
+      'No-prep Grades 3–4 STAAR Math escape room: in Texas Architect\'s Blueprint Vault, Junior Texas Architects solve 16 original TEKS-aligned problems across 4 architectural blueprint stations to unlock the Golden Compass Vault. Problems cover shapes, lines and symmetry, measuring and unknown angles with a protractor, area and composite figures, and perimeter and missing side lengths, with mathematically exact diagrams. Includes a 6-page teacher guide and answer key, full-color and ink-saver student packets, a recording sheet, and a 30-slide PowerPoint deck. 58 pages & slides.',
+    price: '$4.99',
+    category: 'vault',
+    featured: true,
+  },
+  {
+    id: '18953354',
+    href: `${TPT}/Grades-45-STAAR-Data-Analysis-Dot-Plots-Stem-and-Leaf-Escape-Room-TEKS-18953354`,
+    image: '/images/covers/tpt-18953354-cover-c2d2df0b.jpg',
+    title: 'Grades 4–5 STAAR Data Analysis, Dot Plots & Stem-and-Leaf Escape Room (TEKS)',
+    description:
+      'No-prep Grades 4–5 STAAR Math escape room: in Lone Star Weather & Wildlife Data Lab, Junior Texas Field Analysts decode four Texas Hill Country research stations and unlock the Master Data Vault. 16 original TEKS word problems use mathematically exact dot plots, stem-and-leaf plots, bar graphs, double bar graphs, and scatterplots. Includes a 6-page teacher guide and step-by-step answer key, full-color and ink-saver student packets, a recording sheet, and a 30-slide PowerPoint deck. 58 pages & slides.',
+    price: '$4.99',
+    category: 'vault',
+    featured: true,
+  },
+  {
+    id: '18953478',
+    href: `${TPT}/5th-Grade-STAAR-Science-Force-Motion-Energy-Circuits-Escape-Room-TEKS-18953478`,
+    image: '/images/covers/tpt-18953478-cover-defaf6e7.jpg',
+    title: '5th Grade STAAR Science Force, Motion, Energy & Circuits Escape Room | TEKS',
+    description:
+      'No-prep 5th grade STAAR Science escape room: in the Lone Star Robotics & Power Lab Escape, students restore power to four testing bays by analyzing exact scientific diagrams and solving 16 original STAAR-style questions on force and motion, energy conversions, parallel circuits, and light reflection and refraction (TEKS 5.7A–5.8C). Includes a 6-page teacher guide and answer key, full-color and ink-saver student packets, a recording sheet, and a 30-slide PowerPoint deck. 59 pages & slides.',
+    price: '$4.99',
+    category: 'vault',
+    featured: true,
+  },
+  {
     id: '17493794',
     href: `${TPT}/FREE-Score-Desk-Companion-STAAR-Click-Score-One-Pager-17493794`,
     image: '/images/covers/tpt-17493794-cover-f3cd87d8.jpg',

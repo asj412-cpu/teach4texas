@@ -59,6 +59,62 @@ export const TPT_LISTINGS: TptListing[] = [
     featured: true,
   },
   {
+    id: '18953689',
+    href: `${TPT}/Ultimate-STAAR-RLA-Escape-Room-Review-Mega-Bundle-Grades-35-TEKS-18953689`,
+    image: '/images/covers/tpt-18953689-cover-7eb29b25.jpg',
+    title: 'Ultimate STAAR RLA Escape Room & Review Mega-Bundle | Grades 3–5 TEKS',
+    description:
+      'Complete Grades 3–5 STAAR RLA review mega-bundle of 5 Texas TEKS resources: 4 no-prep STAAR RLA escape rooms plus STAAR Revising & Editing Practice Passages & Task Cards, 354 pages & slides in all. The escape rooms are the STAAR RLA Paired Passages & SCR Escape Room, the Spring Reading Comprehension & Poetry Escape Room, the STAAR Informational Text & Main Idea Escape Room, and the STAAR Author\'s Purpose, Craft & Inference Escape Room. The revising & editing resource adds 6 original Texas student drafts, 30 STAAR-style questions, and 30 task cards. Every resource includes printable PDFs plus a 16:9 PowerPoint deck for whole-class or device play. Bought separately the five resources are $24.95.',
+    price: '$16.99',
+    originalPrice: '$24.95',
+    category: 'vault',
+    featured: true,
+  },
+  {
+    id: '18954344',
+    href: `${TPT}/5th-Grade-STAAR-Science-Earth-Space-Escape-Room-Weather-Rocks-TEKS-18954344`,
+    image: '/images/covers/tpt-18954344-cover-245ddf63.jpg',
+    title: '5th Grade STAAR Science Earth & Space Escape Room | Weather, Rocks & TEKS',
+    description:
+      'No-prep 5th grade STAAR Science escape room: in the Texas Canyon & Weather Station Escape, a sudden Panhandle dust storm locks down the Palo Duro Canyon & Weather Field Station, and student teams investigate 4 TEKS-aligned Earth & Space stations to reopen it. Stations cover weather, climate and the water cycle; sedimentary rock and fossil fuels; rapid and slow landform changes; and Earth\'s rotation and the day/night cycle (TEKS 5.9A, 5.10A–5.10C, with 4.10C weather vs. climate). Includes a 6-page teacher guide and answer key, full-color and ink-saver student packets, a recording sheet, and a 30-slide PowerPoint deck. 59 pages & slides.',
+    price: '$4.99',
+    category: 'vault',
+    featured: true,
+  },
+  {
+    id: '18953925',
+    href: `${TPT}/5th-Grade-STAAR-Science-Food-Webs-Ecosystems-Adaptations-Escape-Room-TEKS-18953925`,
+    image: '/images/covers/tpt-18953925-cover-9976700f.jpg',
+    title: '5th Grade STAAR Science Food Webs, Ecosystems & Adaptations Escape Room | TEKS',
+    description:
+      'No-prep 5th grade STAAR Science escape room: in the Texas Wildlife Preserve & Field Bio-Lab Escape, students reopen four locked field research stations by analyzing ecosystem schematics and solving 16 original STAAR-style questions on marsh and creek ecosystems, Gulf Coast food webs, Texas adaptations, and inherited traits vs. learned behaviors (TEKS 5.12A, 5.12B, 5.13A, 5.13B). Includes a 6-page teacher guide and answer key, full-color and ink-saver student packets, a recording sheet, and a 30-slide PowerPoint deck. 59 pages & slides.',
+    price: '$4.99',
+    category: 'vault',
+    featured: true,
+  },
+  {
+    id: '18954543',
+    href: `${TPT}/Grade-5-STAAR-Coordinate-Planes-Input-Output-Patterns-Escape-Room-TEKS-18954543`,
+    image: '/images/covers/tpt-18954543-cover-88e94edc.jpg',
+    title: 'Grade 5 STAAR Coordinate Planes, Input-Output & Patterns Escape Room (TEKS)',
+    description:
+      'No-prep Grade 5 STAAR Math escape room: in Houston Mission Control & Drone Navigation Escape, Texas Flight Navigators decode four coordinate plane, telemetry input-output, and algebraic pattern stations to restore Flight Control. 16 original TEKS word problems use mathematically exact first-quadrant coordinate grids, additive and multiplicative input-output tables, coordinate pattern graphs, and order-of-operations launch consoles (TEKS 5.4B, 5.4C, 5.4D, 5.4F, 5.8A, 5.8B, 5.8C). Includes a 6-page teacher guide and step-by-step answer key, full-color and ink-saver student packets, a recording sheet, and a 30-slide PowerPoint deck. 58 pages & slides.',
+    price: '$4.99',
+    category: 'vault',
+    featured: true,
+  },
+  {
+    id: '18954433',
+    href: `${TPT}/STAAR-Context-Clues-Greek-Latin-Roots-Vocabulary-Escape-Room-Grades-35-18954433`,
+    image: '/images/covers/tpt-18954433-cover-7b075fb2.jpg',
+    title: 'STAAR Context Clues, Greek & Latin Roots & Vocabulary Escape Room | Grades 3–5',
+    description:
+      'No-prep Grades 3–5 STAAR vocabulary escape room: in the Texas Wordsmith Archives & Cipher Library Escape, cadets explore a grand old Texas archive library, unlock four vocabulary stations, collect Letter Tiles, and crack the Master Lexicon Vault. Stations cover context clues, prefixes and suffixes, Greek and Latin roots, and multiple-meaning words, dictionary entries, and shades of meaning across 16 STAAR-style questions (TEKS 3.3A–D, 4.3A–C, 5.3A–C). Includes a 15-page teacher guide and answer key, full-color and ink-saver student packets, recording sheets and certificates, and a 30-slide PowerPoint deck. 71 pages & slides.',
+    price: '$4.99',
+    category: 'vault',
+    featured: true,
+  },
+  {
     id: '17493794',
     href: `${TPT}/FREE-Score-Desk-Companion-STAAR-Click-Score-One-Pager-17493794`,
     image: '/images/covers/tpt-17493794-cover-f3cd87d8.jpg',

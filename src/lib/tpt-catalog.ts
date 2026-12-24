@@ -59,6 +59,51 @@ export const TPT_LISTINGS: TptListing[] = [
     featured: true,
   },
   {
+    id: '18942402',
+    href: `${TPT}/February-Classroom-Activities-Mega-Bundle-6-Resources-Grades-35-18942402`,
+    image: '/images/covers/tpt-18942402-cover-8cc63352.jpg',
+    title: 'February Classroom Activities Mega-Bundle (6 Resources) | Grades 3–5',
+    description:
+      "Six Teach4 Texas February classroom resources for Grades 3–5 in one mega-bundle: the Groundhog Day Math Escape Room, the Valentine's Day Reading Comprehension Escape Room, the Valentine's Day Reading, Word Search & Bingo Party Pack, the Ruby Bridges Biography & Reading Comprehension Escape Room, the Presidents Day Reading Comprehension Escape Room, and the Presidents Day Math Escape Room & \"If I Were President\" Writing Pack. Every escape room works as print or as a digital, editable PowerPoint deck. Bought separately the six resources are $29.94.",
+    price: '$19.99',
+    originalPrice: '$29.94',
+    category: 'vault',
+    featured: true,
+  },
+  {
+    id: '18942530',
+    href: `${TPT}/Black-History-Month-Bulletin-Board-Word-Search-Biography-Project-Kit-G3-5-18942530`,
+    image: '/images/covers/tpt-18942530-cover-56cd70ac.jpg',
+    title: 'Black History Month Bulletin Board, Word Search & Biography Project Kit | G3-5',
+    description:
+      'No-prep Grades 3–5 Black History Month kit: a painted hallway bulletin board kit, four themed word searches with highlighted answer keys, twelve historically verified biography pennants, a TEKS research organizer and rubric, plus an editable 16-slide PowerPoint deck. 48 printable PDF pages + 16 editable slides.',
+    price: '$4.99',
+    category: 'vault',
+    featured: true,
+  },
+  {
+    id: '18942486',
+    href: `${TPT}/The-Alamo-Sam-Houston-Texas-Revolution-Escape-Room-Biography-Pack-G4-TEKS-18942486`,
+    image: '/images/covers/tpt-18942486-cover-f26f1483.jpg',
+    title: 'The Alamo & Sam Houston Texas Revolution Escape Room & Biography Pack | G4 TEKS',
+    description:
+      '4th grade Texas history escape room and biography pack (TEKS 4.3A–E): students act as Texas Historians unlocking The Lone Star History Vault through 4 historical stations, followed by a verified Sam Houston Biography & Primary-Source Pack. Includes a 6-page teacher guide and answer key, 10 pages of escape room printables, a 4-page biography pack, and a 36-slide PowerPoint deck. Run it as print gallery-walk stations or project the deck.',
+    price: '$4.99',
+    category: 'vault',
+    featured: true,
+  },
+  {
+    id: '18942567',
+    href: `${TPT}/George-Washington-Abraham-Lincoln-Presidents-Day-Biography-Escape-Room-G34-18942567`,
+    image: '/images/covers/tpt-18942567-cover-80964f6d.jpg',
+    title: 'George Washington & Abraham Lincoln Presidents Day Biography Escape Room G3–4',
+    description:
+      'No-prep Grades 3–4 Presidents Day biography escape room: students investigate 4 historical stations, including chronological biography timelines, a 6-quote verified primary-source cipher vault, and a side-by-side leadership comparison matrix, to crack 4 Station Lock Codes and unlock the Final Master Archive Code. Includes an 8-page teacher guide and answer key, 13 pages of student printables, and a 32-slide PowerPoint deck. No physical locks needed.',
+    price: '$4.99',
+    category: 'vault',
+    featured: true,
+  },
+  {
     id: '17493794',
     href: `${TPT}/FREE-Score-Desk-Companion-STAAR-Click-Score-One-Pager-17493794`,
     image: '/images/covers/tpt-17493794-cover-f3cd87d8.jpg',
@@ -109,6 +154,17 @@ export const TPT_LISTINGS: TptListing[] = [
     title: 'ECR Practice Grade 4 | STAAR ECR Prompts with Original Passages + Self-Scoring',
     description:
       'Weekly Grade 4 STAAR ECR practice: 10 original passages in 8 sets. Students read a passage, plan, write, and self-score on Development and Organization of Ideas (0–3) and Conventions (0–2). TEKS 4.7(B), 4.7(C), 4.12(B), 4.12(C). 57-page student packet, 13-page teacher answer guide with 2 annotated models, and a 64-slide editable PPTX deck.',
+    price: '$4.99',
+    category: 'score-desk',
+    featured: true,
+  },
+  {
+    id: '18942600',
+    href: `${TPT}/STAAR-Revising-Editing-Checklists-Task-Cards-Sentence-Editing-Escape-G3-5-18942600`,
+    image: '/images/covers/tpt-18942600-cover-55a21dce.jpg',
+    title: 'STAAR Revising & Editing Checklists, Task Cards & Sentence Editing Escape G3-5',
+    description:
+      'Grades 3–5 STAAR Revising & Editing toolkit aligned to TEKS 3.11(C)-(D), 4.11(C)-(D), and 5.11(C)-(D): student-friendly CUPS & ARMS checklists, 16 STAAR-style revising and editing task cards, and a 4-station Sentence Editing Escape Room (The Lone Star Pressroom Rescue), in print PDF and 30 editable PowerPoint slides. Includes a 7-page teacher guide with answer key. 68 total pages & slides.',
     price: '$4.99',
     category: 'score-desk',
     featured: true,

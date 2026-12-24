@@ -51,7 +51,7 @@ const ids = [...catalog.matchAll(/id:\s*'(\d+)'/g)].map((m) => m[1]);
 const uniqueHrefs = new Set(hrefs);
 const uniqueIds = new Set(ids);
 
-if (hrefs.length !== 52) failures.push(`Expected exactly 52 live TPT hrefs, found ${hrefs.length}`);
+if (hrefs.length !== 57) failures.push(`Expected exactly 57 live TPT hrefs, found ${hrefs.length}`);
 if (uniqueHrefs.size !== hrefs.length) failures.push('Duplicate TPT hrefs in catalog');
 if (uniqueIds.size !== ids.length) failures.push('Duplicate TPT ids in catalog');
 if (hrefs.some((h) => !h.includes('/Product/'))) failures.push('Catalog href is not a product URL');
@@ -62,6 +62,11 @@ const requiredIds = [
   '17493531', // ECR posters
   '17493627', // SCR checklists
   '18925477', // ECR Practice Grade 4 | STAAR ECR Prompts with Original Passages + Self-Scoring
+  '18942402', // February Classroom Activities Mega-Bundle (6 Resources) | Grades 3–5
+  '18942530', // Black History Month Bulletin Board, Word Search & Biography Project Kit | G3-5
+  '18942486', // The Alamo & Sam Houston Texas Revolution Escape Room & Biography Pack | G4 TEKS
+  '18942567', // George Washington & Abraham Lincoln Presidents Day Biography Escape Room G3–4
+  '18942600', // STAAR Revising & Editing Checklists, Task Cards & Sentence Editing Escape G3-5
   '17493690', // RACE posters
   '15602263', // TIA Portfolio Guide & Evidence Kit (LIVE; replaces unpublished 17493754)
   '17696158', // Texas Grade 3 Morning Work 4 Weeks TEKS Warmups Print + Easel

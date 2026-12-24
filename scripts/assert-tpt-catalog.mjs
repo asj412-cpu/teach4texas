@@ -51,7 +51,7 @@ const ids = [...catalog.matchAll(/id:\s*'(\d+)'/g)].map((m) => m[1]);
 const uniqueHrefs = new Set(hrefs);
 const uniqueIds = new Set(ids);
 
-if (hrefs.length !== 52) failures.push(`Expected exactly 52 live TPT hrefs, found ${hrefs.length}`);
+if (hrefs.length !== 57) failures.push(`Expected exactly 57 live TPT hrefs, found ${hrefs.length}`);
 if (uniqueHrefs.size !== hrefs.length) failures.push('Duplicate TPT hrefs in catalog');
 if (uniqueIds.size !== ids.length) failures.push('Duplicate TPT ids in catalog');
 if (hrefs.some((h) => !h.includes('/Product/'))) failures.push('Catalog href is not a product URL');
@@ -62,6 +62,11 @@ const requiredIds = [
   '17493531', // ECR posters
   '17493627', // SCR checklists
   '18925477', // ECR Practice Grade 4 | STAAR ECR Prompts with Original Passages + Self-Scoring
+  '18947913', // 5th Grade STAAR Science Escape Room | Current 2024–27 TEKS Print + Digital
+  '18947442', // STAAR Math Fractions Escape Room | Grades 3–4 TEKS Equivalent & Compare
+  '18946809', // Grades 3–5 STAAR Grammar & Editing Escape Rooms Complete 4-Pack Bundle
+  '18945760', // Grades 3–5 Spring & STAAR RLA Reading Escape Rooms 3-Pack Bundle
+  '18947725', // Spring Garden STAAR Math Escape Room | Grades 3–4 Area, Perimeter & Time
   '17493690', // RACE posters
   '15602263', // TIA Portfolio Guide & Evidence Kit (LIVE; replaces unpublished 17493754)
   '17696158', // Texas Grade 3 Morning Work 4 Weeks TEKS Warmups Print + Easel

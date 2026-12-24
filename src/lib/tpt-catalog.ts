@@ -59,6 +59,51 @@ export const TPT_LISTINGS: TptListing[] = [
     featured: true,
   },
   {
+    id: '18945760',
+    href: `${TPT}/Grades-35-Spring-STAAR-RLA-Reading-Escape-Rooms-3-Pack-Bundle-18945760`,
+    image: '/images/covers/tpt-18945760-cover-af2b84da.jpg',
+    title: 'Grades 3–5 Spring & STAAR RLA Reading Escape Rooms 3-Pack Bundle',
+    description:
+      "Three spring reading escape rooms for Grades 3–5 in one bundle: the STAAR RLA Paired Passages & SCR Escape Room, the St. Patrick's Day Reading Comprehension & Figurative Language Escape Room (Grades 3–4), and the Spring Reading & Poetry Escape Room, for a March-to-April reading plan that ends with National Poetry Month. Each escape room has 4 illustrated stations and 16 STAAR-style questions, and answer keys are included. 181 pages & slides total. Bought separately the three escape rooms are $14.97.",
+    price: '$10.99',
+    originalPrice: '$14.97',
+    category: 'vault',
+    featured: true,
+  },
+  {
+    id: '18947913',
+    href: `${TPT}/5th-Grade-STAAR-Science-Escape-Room-Current-202427-TEKS-Print-Digital-18947913`,
+    image: '/images/covers/tpt-18947913-cover-da032955.jpg',
+    title: '5th Grade STAAR Science Escape Room | Current 2024–27 TEKS Print + Digital',
+    description:
+      'No-prep 5th grade STAAR science escape room: students become science detectives in the Lone Star Science Lab and work through 4 illustrated lab stations (Matter & Energy; Force, Motion & Energy; Earth & Space; Organisms & Environments) to crack 4 Station Lock Codes and open the Final Master Science Lab Lock. Aligned to the current 2024–27 Texas Science TEKS for Grade 5. Includes a 10-page teacher guide and answer key, 13 pages of student printables, and a 33-slide PowerPoint deck. 56 pages & slides.',
+    price: '$4.99',
+    category: 'vault',
+    featured: true,
+  },
+  {
+    id: '18947442',
+    href: `${TPT}/STAAR-Math-Fractions-Escape-Room-Grades-34-TEKS-Equivalent-Compare-18947442`,
+    image: '/images/covers/tpt-18947442-cover-06e63b1a.jpg',
+    title: 'STAAR Math Fractions Escape Room | Grades 3–4 TEKS Equivalent & Compare',
+    description:
+      'No-prep Grades 3–4 STAAR Math fractions escape room: students step inside the Cadet Corps Fraction Workshop and work through 4 illustrated stations on equivalent fractions, fractions on number lines, comparing fractions, and adding and subtracting fractions with equal denominators to crack 4 Station Lock Codes and open the Master Fraction Workshop Lock. Every fraction bar, area model, and number line is drawn to scale. Includes a 14-page teacher guide and answer key, 12 pages of student printables, and a 29-slide PowerPoint deck. 55 pages & slides.',
+    price: '$4.99',
+    category: 'vault',
+    featured: true,
+  },
+  {
+    id: '18947725',
+    href: `${TPT}/Spring-Garden-STAAR-Math-Escape-Room-Grades-34-Area-Perimeter-Time-18947725`,
+    image: '/images/covers/tpt-18947725-cover-7ff58feb.jpg',
+    title: 'Spring Garden STAAR Math Escape Room | Grades 3–4 Area, Perimeter & Time',
+    description:
+      'No-prep Grades 3–4 spring STAAR Math escape room: students explore 4 illustrated Spring Garden stations on garden bed area, fence and pathway perimeter, greenhouse elapsed time, and spring harvest data analysis to crack 4 Station Lock Codes and open the Final Master Vault. 16 original STAAR-style problems aligned to Texas Math TEKS, with mathematically exact diagrams. Includes a 10-page teacher guide and answer key, 13 pages of student printables, and a 29-slide PowerPoint deck. 52 pages & slides.',
+    price: '$4.99',
+    category: 'vault',
+    featured: true,
+  },
+  {
     id: '17493794',
     href: `${TPT}/FREE-Score-Desk-Companion-STAAR-Click-Score-One-Pager-17493794`,
     image: '/images/covers/tpt-17493794-cover-f3cd87d8.jpg',
@@ -110,6 +155,18 @@ export const TPT_LISTINGS: TptListing[] = [
     description:
       'Weekly Grade 4 STAAR ECR practice: 10 original passages in 8 sets. Students read a passage, plan, write, and self-score on Development and Organization of Ideas (0–3) and Conventions (0–2). TEKS 4.7(B), 4.7(C), 4.12(B), 4.12(C). 57-page student packet, 13-page teacher answer guide with 2 annotated models, and a 64-slide editable PPTX deck.',
     price: '$4.99',
+    category: 'score-desk',
+    featured: true,
+  },
+  {
+    id: '18946809',
+    href: `${TPT}/Grades-35-STAAR-Grammar-Editing-Escape-Rooms-Complete-4-Pack-Bundle-18946809`,
+    image: '/images/covers/tpt-18946809-cover-8a685316.jpg',
+    title: 'Grades 3–5 STAAR Grammar & Editing Escape Rooms Complete 4-Pack Bundle',
+    description:
+      'Four Teach4 Texas self-checking grammar escape rooms in one bundle: the STAAR Grammar Boot Camp (Editing & Revising, Grades 3–5), Grammar Galaxy (Parts of Speech, Grade 3), Detective Grammar (Subject-Verb Agreement, Pronouns & Commas, Grade 4), and Grammar Island Survivor (Conjunctions, Prepositions & Irregular Verbs, Grade 5). Students play in Present mode; a wrong answer shows a hint that teaches the rule and returns the student to the same question. Bought separately the four escape rooms are $19.96.',
+    price: '$14.99',
+    originalPrice: '$19.96',
     category: 'score-desk',
     featured: true,
   },

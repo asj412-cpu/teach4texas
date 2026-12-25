@@ -14,6 +14,8 @@ export type TptListing = {
   category: TptCategory;
   /** Real product preview screenshot (site path), when we have one. Never a mockup. */
   image?: string;
+  /** Cover image aspect ratio: '4:5' (800x1000, default) or '1:1' (800x800, square TPT covers). */
+  coverAspect?: '4:5' | '1:1';
   featured?: boolean;
   /** Live Pinterest pin URL for this listing; Pin It links here instead of the create-pin button. */
   pin?: string;
@@ -56,6 +58,54 @@ export const TPT_LISTINGS: TptListing[] = [
     price: '$11.99',
     originalPrice: '$14.97',
     category: 'vault',
+    featured: true,
+  },
+  {
+    id: '18959150',
+    href: `${TPT}/Middle-School-STAAR-RLA-Reading-Poetry-Literary-Analysis-Escape-Room-6-8-TEKS-18959150`,
+    image: '/images/covers/tpt-18959150-cover-60e65a61.jpg',
+    title: 'Middle School STAAR RLA Reading Poetry Literary Analysis Escape Room 6-8 TEKS',
+    description:
+      'No-prep middle school STAAR RLA escape room for grades 6–8: in The Lone Star Lantern Library Vault Escape, Texas Cadet Corps Literary Archivists inspect four sealed archival manuscripts to crack the Master Vault Code Word. 16 original STAAR-style questions cover reading comprehension, inference and theme; poetry structure and graphical elements; figurative language, mood, voice and tone; and literary analysis of plot, character, setting and point of view, aligned to Grades 6–8 ELAR TEKS. Includes full-color and ink-saver black & white printables plus a 30-slide PowerPoint deck. 62 pages & slides.',
+    price: '$4.99',
+    category: 'vault',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '18959173',
+    href: `${TPT}/4th-Grade-Texas-History-Escape-Room-Regions-Native-Texans-Missions-Alamo-18959173`,
+    image: '/images/covers/tpt-18959173-cover-8157a3a1.jpg',
+    title: '4th Grade Texas History Escape Room: Regions, Native Texans, Missions & Alamo',
+    description:
+      'No-prep 4th grade Texas History escape room: Texas Cadet Corps Explorers race through four illustrated stations to unlock the Lone Star Heritage Vault, solving 16 original TEKS questions aligned to 4th grade Social Studies TEKS. Stations cover the four physical regions of Texas, Native Texans, Spanish missions, presidios and empresarios, and the Texas Revolution and Republic, including the Alamo. No physical locks or cutting prep are required. Includes full-color and ink-saver printables plus a 30-slide PowerPoint deck. 62 pages & slides.',
+    price: '$4.99',
+    category: 'vault',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '18959215',
+    href: `${TPT}/Grades-3-5-STAAR-Poetry-Figurative-Language-Paired-Passages-Escape-Room-TEKS-18959215`,
+    image: '/images/covers/tpt-18959215-cover-0a0a677b.jpg',
+    title: 'Grades 3-5 STAAR Poetry, Figurative Language & Paired Passages Escape Room TEKS',
+    description:
+      'No-prep Grades 3–5 STAAR poetry and paired-passage escape room: in Lone Star Verse & Lantern Academy Poetry Vault Escape, Strategy Cadets travel through four illustrated poetry stations to unlock the Master Vault Code Word. Stations cover rhyme, stanzas and sound devices; imagery and figurative language; theme and text evidence; and paired-passage synthesis, with original poems and an informational mini-passage aligned to Grades 3–5 ELAR TEKS. Includes full-color and ink-saver black & white printables plus a 30-slide PowerPoint deck. 62 pages & slides.',
+    price: '$4.99',
+    category: 'vault',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '18959367',
+    href: `${TPT}/6th-7th-Grade-Texas-Science-Escape-Room-Cells-Body-Systems-Energy-Earth-TEKS-18959367`,
+    image: '/images/covers/tpt-18959367-cover-927f3c05.jpg',
+    title: '6th & 7th Grade Texas Science Escape Room Cells Body Systems Energy Earth TEKS',
+    description:
+      'No-prep 6th and 7th grade Texas Science escape room: in The Lone Star Science Discovery Vault Escape, Texas Cadet Corps Science Investigators tour four sealed lab wings to crack the Master Vault Code Word. 16 original STAAR-style science questions cover cells, cell theory and organisms; human body systems and homeostasis; energy transformations and thermal energy transfer; and Earth systems, tectonics and watersheds, aligned to Grade 6 and Grade 7 Science TEKS. Includes full-color and ink-saver black & white printables plus a 30-slide PowerPoint deck. 62 pages & slides.',
+    price: '$4.99',
+    category: 'vault',
+    coverAspect: '1:1',
     featured: true,
   },
   {
@@ -376,6 +426,18 @@ export const TPT_LISTINGS: TptListing[] = [
       'Editable guide to building a TIA portfolio for Recognized, Exemplary, or Master designation.',
     price: '$2.99',
     category: 'score-desk',
+    featured: true,
+  },
+  {
+    id: '18959235',
+    href: `${TPT}/TExES-Core-Subjects-4-8-211-Exam-Prep-Practice-Test-Pack-Print-PPTX-18959235`,
+    image: '/images/covers/tpt-18959235-cover-f367d30c.jpg',
+    title: 'TExES Core Subjects 4-8 (211) Exam Prep & Practice Test Pack | Print + PPTX',
+    description:
+      'Exam prep and practice test pack for all four Subject Exams of the TExES Core Subjects 4-8 (211) Texas teacher certification exam, for Texas teacher candidates, student teachers, and alternative-certification cohorts. It organizes the TExES 211 framework (all 58 competencies across Subject Exams 806, 807, 808, and 809) into 2-page cheat sheets, a 4-week study schedule, 48 original Grades 4-8 scenario multiple-choice practice questions (12 per Subject Exam) in color and ink-saver grayscale, full answer rationales, a readiness diagnostic rubric, and a 30-slide 16:9 PowerPoint review deck. 92 pages & slides. Independent study resource; not affiliated with TEA or Pearson.',
+    price: '$9.99',
+    category: 'classroom',
+    coverAspect: '1:1',
     featured: true,
   },
   {

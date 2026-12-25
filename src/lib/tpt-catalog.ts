@@ -14,6 +14,8 @@ export type TptListing = {
   category: TptCategory;
   /** Real product preview screenshot (site path), when we have one. Never a mockup. */
   image?: string;
+  /** Cover image aspect ratio: '4:5' (800x1000, default) or '1:1' (800x800, square TPT covers). */
+  coverAspect?: '4:5' | '1:1';
   featured?: boolean;
   /** Live Pinterest pin URL for this listing; Pin It links here instead of the create-pin button. */
   pin?: string;
@@ -56,6 +58,42 @@ export const TPT_LISTINGS: TptListing[] = [
     price: '$11.99',
     originalPrice: '$14.97',
     category: 'vault',
+    featured: true,
+  },
+  {
+    id: '18960294',
+    href: `${TPT}/Middle-School-Texas-Math-Financial-Literacy-Percents-Escape-Room-TEKS-6-8-18960294`,
+    image: '/images/covers/tpt-18960294-cover-5ccead88.jpg',
+    title: 'Middle School Texas Math Financial Literacy & Percents Escape Room TEKS 6-8',
+    description:
+      'No-prep middle school Texas math escape room on personal financial literacy and percents: in The Lone Star Mint Vault Escape, 6th, 7th, and 8th grade Texas Cadet Corps math cadets work four sealed treasury stations to crack the Master Vault Code Word. Original STAAR-style questions cover sales tax, income tax, tips and discounts; budgets, net worth, and debit versus credit; simple interest and loan costs; and compound interest and college savings, aligned to Grades 6-8 Mathematics TEKS 6.5B, 6.14, 7.13, and 8.12. Includes full-color and ink-saver black & white printables plus a 30-slide PowerPoint deck. 62 pages & slides.',
+    price: '$4.99',
+    category: 'vault',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '18960345',
+    href: `${TPT}/5th-Grade-STAAR-Volume-Perimeter-Area-Escape-Room-TEKS-54H-56-18960345`,
+    image: '/images/covers/tpt-18960345-cover-417f0a94.jpg',
+    title: '5th Grade STAAR Volume, Perimeter & Area Escape Room TEKS 5.4H & 5.6',
+    description:
+      'No-prep 5th grade STAAR Math escape room: in The Lone Star Cargo & Architecture Vault Escape, Texas Cadet Corps math engineers work four sealed architectural stations to crack the Master Vault Code Word. Original STAAR-style questions cover unit cube packing, rectangular prism volume (V = l x w x h and V = B x h), perimeter and area blueprints, and missing-dimension and composite shape challenges (TEKS 5.4H, 5.6A, 5.6B), with original field briefs and exact-scale isometric models. Includes full-color and ink-saver black & white printables plus a 30-slide PowerPoint deck. 62 pages & slides.',
+    price: '$4.99',
+    category: 'vault',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '18960379',
+    href: `${TPT}/Grades-3-5-STAAR-Revising-Transitions-Escape-Room-TEKS-311C-411C-511C-18960379`,
+    image: '/images/covers/tpt-18960379-cover-8d166513.jpg',
+    title: 'Grades 3-5 STAAR Revising & Transitions Escape Room TEKS 3.11C 4.11C 5.11C',
+    description:
+      'No-prep Grades 3-5 STAAR RLA revising escape room, the Lone Star Revision Pressroom Vault Escape Room, focused strictly on revising, never spelling or punctuation editing (TEKS 3.11C, 4.11C, 5.11C, plus supporting organization TEKS 3.11B, 4.11B, 5.11B). Strategy Cadets work through 4 illustrated pressroom stations with 4 original numbered-sentence student drafts, solve 16 STAAR-style revising questions, and decode 4 self-checking Station Lock Words to crack the Master Vault Code, with no physical locks or prep boxes needed. Includes full-color and ink-saver black & white printables plus a 30-slide PowerPoint deck. 62 pages & slides.',
+    price: '$4.99',
+    category: 'vault',
+    coverAspect: '1:1',
     featured: true,
   },
   {
@@ -376,6 +414,31 @@ export const TPT_LISTINGS: TptListing[] = [
       'Editable guide to building a TIA portfolio for Recognized, Exemplary, or Master designation.',
     price: '$2.99',
     category: 'score-desk',
+    featured: true,
+  },
+  {
+    id: '18960093',
+    href: `${TPT}/TExES-ELAR-7-12-331-Exam-Prep-Practice-Test-CR-Pack-Print-PPTX-18960093`,
+    image: '/images/covers/tpt-18960093-cover-45607d25.jpg',
+    title: 'TExES ELAR 7-12 (331) Exam Prep, Practice Test & CR Pack | Print + PPTX',
+    description:
+      'Exam prep, practice test, and constructed-response pack for the TExES English Language Arts and Reading 7-12 (331) Texas teacher certification exam, for Texas teacher candidates, student teachers, and alternative-certification cohorts. Exam 331 is the current active TExES ELAR 7-12 exam; it replaced the retired exam 231. The pack follows the current Exam 331 blueprint, including the Domain V constructed-response task. 104 pages & slides (74 printable PDF pages + 30 PowerPoint slides). Independent study resource; not affiliated with TEA or Pearson.',
+    price: '$9.99',
+    category: 'classroom',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '18960182',
+    href: `${TPT}/TExES-Grades-4-12-Teacher-Cert-3-Exam-Bundle-Core-211-Math-235-PPR-160-18960182`,
+    image: '/images/covers/tpt-18960182-cover-484bf45f.jpg',
+    title: 'TExES Grades 4-12 Teacher Cert 3-Exam Bundle | Core 211, Math 235 & PPR 160',
+    description:
+      'Native TPT bundle for three Texas teacher certification exams: TExES Core Subjects 4-8 (211), TExES Mathematics 7-12 (235), and TExES Pedagogy and Professional Responsibilities EC-12 (160). It links three live Teach4 Texas exam prep kits and delivers 276 pages & slides (182 printable PDF pages + 94 PowerPoint slides), 136 original practice questions, candidate study plans, high-yield cheat sheets, and answer keys with full rationales. Each kit is built for print or on-screen review. Bought separately the three kits are $29.97. Independent study resource; not affiliated with TEA or Pearson.',
+    price: '$21.99',
+    originalPrice: '$29.97',
+    category: 'classroom',
+    coverAspect: '1:1',
     featured: true,
   },
   {

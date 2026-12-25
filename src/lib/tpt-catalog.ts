@@ -14,6 +14,8 @@ export type TptListing = {
   category: TptCategory;
   /** Real product preview screenshot (site path), when we have one. Never a mockup. */
   image?: string;
+  /** Cover image aspect ratio: '4:5' (800x1000, default) or '1:1' (800x800, square TPT covers). */
+  coverAspect?: '4:5' | '1:1';
   featured?: boolean;
   /** Live Pinterest pin URL for this listing; Pin It links here instead of the create-pin button. */
   pin?: string;
@@ -56,6 +58,68 @@ export const TPT_LISTINGS: TptListing[] = [
     price: '$11.99',
     originalPrice: '$14.97',
     category: 'vault',
+    featured: true,
+  },
+  {
+    id: '18958092',
+    href: `${TPT}/Texas-High-School-STAAR-EOC-Escape-Room-Mega-Bundle-Algebra-Bio-English-US-Hist-18958092`,
+    image: '/images/covers/tpt-18958092-cover-cc0b2e71.jpg',
+    title: 'Texas High School STAAR EOC Escape Room Mega-Bundle Algebra Bio English US Hist',
+    description:
+      'One complete, zero-prep review for every Texas high school STAAR End-of-Course exam: a mega-bundle of all four Teach4 Texas high school EOC escape rooms, covering Algebra I, Biology, English I & II, and U.S. History Since 1877, totaling 244 pages & slides (124 printable PDF pages + 120 PowerPoint slides) and 64 original TEKS-aligned STAAR EOC questions. No physical locks, boxes, or envelopes are required. Bought separately the four escape rooms are $19.96.',
+    price: '$13.99',
+    originalPrice: '$19.96',
+    category: 'vault',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '18958050',
+    href: `${TPT}/8th-Grade-STAAR-All-Subjects-Escape-Room-Mega-Bundle-Math-Science-US-History-18958050`,
+    image: '/images/covers/tpt-18958050-cover-e047a9e1.jpg',
+    title: '8th Grade STAAR All-Subjects Escape Room Mega-Bundle Math Science US History',
+    description:
+      'All four 8th grade Texas STAAR review escape rooms in one complete, zero-prep All-Subjects Mega-Bundle covering Grade 8 Math, Grade 8 Science, and Grade 8 U.S. History (American Revolution through Reconstruction), aligned to the Texas TEKS. The 4-product mega-bundle delivers 244 pages & slides (124 printable PDF pages + 120 PowerPoint slides), with full-color and ink-saver black-and-white packets, student lock-tracker recording sheets, completion certificates, and worked teacher answer keys. No physical locks, boxes, or envelopes are required. Bought separately the four escape rooms are $19.96.',
+    price: '$13.99',
+    originalPrice: '$19.96',
+    category: 'vault',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '18958241',
+    href: `${TPT}/6th-Grade-STAAR-Math-Ratios-Rates-Proportions-Percents-Integers-Escape-Room-TEKS-18958241`,
+    image: '/images/covers/tpt-18958241-cover-b6469051.jpg',
+    title: '6th Grade STAAR Math Ratios Rates Proportions Percents Integers Escape Room TEKS',
+    description:
+      'No-prep 6th grade STAAR Math escape room: in Lone Star Supply Command Vault Escape, Supply Cadets unlock four sealed command vaults to crack the Master Vault Code Word. Original STAAR-style problems cover ratios and rates, measurement and scale proportions, percents, and integers and rational numbers (TEKS 6.2C–D, 6.3C–D, 6.4B–H, 6.5A–B), with original field notes and math reference diagrams. Includes full-color and ink-saver black & white printables plus a 30-slide PowerPoint deck. 60 pages & slides.',
+    price: '$4.99',
+    category: 'vault',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '18958293',
+    href: `${TPT}/7th-Grade-STAAR-Math-Escape-Room-Equations-Inequalities-Probability-Circles-18958293`,
+    image: '/images/covers/tpt-18958293-cover-96c025cd.jpg',
+    title: '7th Grade STAAR Math Escape Room: Equations, Inequalities, Probability & Circles',
+    description:
+      'No-prep 7th grade STAAR Math escape room: in the Lone Star Engineering Observatory & Math Vault Escape Room, students reopen four sealed math chambers by analyzing math blueprints and solving 16 original STAAR-style problems aligned to Grade 7 Math TEKS. Stations cover two-step equations, two-step inequalities and number lines, simple and compound probability, and circles and composite figures. Includes a teacher guide and answer key, full-color and ink-saver student packets, recording sheets and certificates, and a 30-slide PowerPoint deck. 62 pages & slides.',
+    price: '$4.99',
+    category: 'vault',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '18958270',
+    href: `${TPT}/Middle-School-STAAR-RLA-Escape-Room-ECR-Argumentative-Text-Evidence-6-8-TEKS-18958270`,
+    image: '/images/covers/tpt-18958270-cover-9d838cb1.jpg',
+    title: 'Middle School STAAR RLA Escape Room ECR Argumentative Text Evidence 6-8 TEKS',
+    description:
+      'No-prep middle school STAAR RLA escape room for grades 6–8: in The Lone Star Civic Debate Vault Escape, Texas Cadet Corps Editorial Fellows unlock four sealed civic debate drawers to crack the Master Vault Code Word. 16 original STAAR-style questions cover argumentative claims and counterarguments, text evidence and rhetoric, Extended Constructed Response (ECR) blueprints, and STAAR ECR rubric calibration with revising and editing, aligned to Grades 6–8 ELAR TEKS. Includes full-color and ink-saver black & white printables plus a 30-slide PowerPoint deck. 62 pages & slides.',
+    price: '$4.99',
+    category: 'vault',
+    coverAspect: '1:1',
     featured: true,
   },
   {

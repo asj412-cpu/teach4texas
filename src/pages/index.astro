@@ -82,6 +82,7 @@ const coverFor = (item: { id: string; image?: string }) => {
             originalPrice={item.originalPrice}
             highlight={item.price === 'FREE'}
             image={coverFor(item)}
+            coverAspect={item.coverAspect}
           />
         ))}
       </div>

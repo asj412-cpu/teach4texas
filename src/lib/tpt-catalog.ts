@@ -14,6 +14,8 @@ export type TptListing = {
   category: TptCategory;
   /** Real product preview screenshot (site path), when we have one. Never a mockup. */
   image?: string;
+  /** Cover image aspect ratio: '4:5' (800x1000, default) or '1:1' (800x800, square TPT covers). */
+  coverAspect?: '4:5' | '1:1';
   featured?: boolean;
   /** Live Pinterest pin URL for this listing; Pin It links here instead of the create-pin button. */
   pin?: string;
@@ -56,6 +58,68 @@ export const TPT_LISTINGS: TptListing[] = [
     price: '$11.99',
     originalPrice: '$14.97',
     category: 'vault',
+    featured: true,
+  },
+  {
+    id: '18957728',
+    href: `${TPT}/7th-Grade-Texas-History-Complete-Trilogy-Escape-Room-Bundle-TEKS-18957728`,
+    image: '/images/covers/tpt-18957728-cover-f20620d3.jpg',
+    title: '7th Grade Texas History Complete Trilogy Escape Room Bundle TEKS',
+    description:
+      'One complete 7th grade Texas History review: a trilogy of 3 TEKS escape rooms covering Native Texans, Missions & Explorers; Texas Revolution, Republic & Statehood; and Cotton, Cattle, Railroads & Oil Boom, 180 pages & slides in all. In each escape room, students work through 4 illustrated stations to crack station lock codes and open a final master lock, with no physical locks or boxes needed. Every escape room includes printable PDFs in full color and ink-saver black and white, plus a 16:9 PowerPoint deck for whole-class or device play. Bought separately the three escape rooms are $14.97.',
+    price: '$10.99',
+    originalPrice: '$14.97',
+    category: 'vault',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '18957688',
+    href: `${TPT}/8th-Grade-STAAR-US-History-Complete-Escape-Room-Bundle-Revolution-Reconstruction-18957688`,
+    image: '/images/covers/tpt-18957688-cover-0e97358b.jpg',
+    title: '8th Grade STAAR US History Complete Escape Room Bundle Revolution-Reconstruction',
+    description:
+      'One complete 8th grade STAAR U.S. History review from the American Revolution through Reconstruction: a bundle of 2 Texas TEKS escape rooms, 120 pages & slides in all. In each escape room, students work through 4 illustrated stations, answer 16 original TEKS questions, and record answers on a recording sheet to unlock the station codes and the final Master Vault Code Word, with no physical locks or boxes needed. Every escape room includes full-color and ink-saver black & white printables plus a 30-slide 16:9 PowerPoint deck for whole-class or device play. Bought separately the two escape rooms are $9.98.',
+    price: '$7.99',
+    originalPrice: '$9.98',
+    category: 'vault',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '18957772',
+    href: `${TPT}/Texas-Biology-STAAR-EOC-Review-Escape-Room-Cells-DNA-Genetics-Ecology-TEKS-18957772`,
+    image: '/images/covers/tpt-18957772-cover-9edc6be3.jpg',
+    title: 'Texas Biology STAAR EOC Review Escape Room Cells DNA Genetics Ecology TEKS',
+    description:
+      'No-prep high school Biology STAAR EOC escape room for grades 9–10: in Lone Star Bio-Vault Escape, Bio-Cadets unlock four sealed research labs to crack the Master Vault Code Word. 16 original TEKS questions cover cells (structure, transport and the cell cycle), DNA and mutations, meiosis and genetics, and energy and Texas ecology (TEKS B.5, B.7, B.8, B.12, B.13), with original lab field notes and scientific reference diagrams. Includes a teacher guide and answer key, full-color and ink-saver student packets, recording sheets and certificates, and a 30-slide PowerPoint deck. 60 pages & slides.',
+    price: '$4.99',
+    category: 'vault',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '18957894',
+    href: `${TPT}/Texas-US-History-Since-1877-STAAR-EOC-Escape-Room-Gilded-Age-WWII-Civil-Rights-18957894`,
+    image: '/images/covers/tpt-18957894-cover-a1a62c50.jpg',
+    title: 'Texas US History Since 1877 STAAR EOC Escape Room Gilded Age WWII Civil Rights',
+    description:
+      'No-prep high school U.S. History Since 1877 STAAR EOC escape room for grades 10–11: in American History Archive Vault Escape, Junior Archivists unlock four sealed National History Vault chambers to crack the Master Vault Code Word. 16 original TEKS questions cover the Gilded Age and Progressive Era, the Roaring 20s, Great Depression and New Deal, World War II and the early Cold War, and the Civil Rights Movement and modern America, with original archive field notes and comparison charts. Includes a teacher guide and answer key, full-color and ink-saver student packets, recording sheets and certificates, and a 30-slide PowerPoint deck. 60 pages & slides.',
+    price: '$4.99',
+    category: 'vault',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '18957842',
+    href: `${TPT}/Texas-English-I-II-STAAR-EOC-Escape-Room-Reading-Revising-Editing-ECR-TEKS-18957842`,
+    image: '/images/covers/tpt-18957842-cover-2b7f57fd.jpg',
+    title: 'Texas English I & II STAAR EOC Escape Room Reading Revising Editing ECR TEKS',
+    description:
+      'No-prep Texas English I & II STAAR EOC escape room for grades 9–10: in The Lone Star Pressroom Vault Escape, Senior Editorial Fellows unlock four sealed editorial vault drawers to crack the Master Vault Code Word. 16 original STAAR-style questions cover literary and informational reading analysis, revising, editing, and extended and short constructed response (ECR/SCR) calibration, with original paired passages, editorial drafts, and galley proofs. Includes a teacher guide and answer key, full-color and ink-saver student packets, recording sheets and certificates, and a 30-slide PowerPoint deck. 62 pages & slides.',
+    price: '$4.99',
+    category: 'vault',
+    coverAspect: '1:1',
     featured: true,
   },
   {

@@ -14,6 +14,8 @@ export type TptListing = {
   category: TptCategory;
   /** Real product preview screenshot (site path), when we have one. Never a mockup. */
   image?: string;
+  /** Cover image aspect ratio: '4:5' (800x1000, default) or '1:1' (800x800, square TPT covers). */
+  coverAspect?: '4:5' | '1:1';
   featured?: boolean;
   /** Live Pinterest pin URL for this listing; Pin It links here instead of the create-pin button. */
   pin?: string;
@@ -59,6 +61,55 @@ export const TPT_LISTINGS: TptListing[] = [
     featured: true,
   },
   {
+    id: '18958540',
+    href: `${TPT}/Middle-School-STAAR-Math-Escape-Room-Bundle-6th-7th-8th-Grade-Review-TEKS-18958540`,
+    image: '/images/covers/tpt-18958540-cover-bc6eee63.jpg',
+    title: 'Middle School STAAR Math Escape Room Bundle 6th 7th 8th Grade Review TEKS',
+    description:
+      'All three middle school Texas STAAR Math review escape rooms in one complete, zero-prep bundle covering 6th, 7th, and 8th grade, aligned to the Texas TEKS. The 3-product bundle delivers 184 pages & slides (94 printable PDF pages + 90 PowerPoint slides), with full-color packets, ink-saver black-and-white packets, and complete worked teacher answer keys. No physical locks, boxes, or envelopes are required, and each escape room is built for about 35–45 minutes. Bought separately the three escape rooms are $14.97.',
+    price: '$10.99',
+    originalPrice: '$14.97',
+    category: 'vault',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '18958787',
+    href: `${TPT}/Middle-School-STAAR-RLA-Revising-Editing-Grammar-Escape-Room-6-8-TEKS-18958787`,
+    image: '/images/covers/tpt-18958787-cover-c4febc50.jpg',
+    title: 'Middle School STAAR RLA Revising Editing Grammar Escape Room 6-8 TEKS',
+    description:
+      'No-prep middle school STAAR RLA revising and editing escape room for grades 6–8: in The Lone Star Copy Desk Vault Escape, Texas Cadet Corps Editorial Fellows inspect four sealed student newsroom drafts to crack the Master Vault Code Word. Original STAAR-style revising and editing questions cover clarity and transitions; sentence boundaries, clauses and commas; verbs, pronouns and modifiers; and punctuation, capitalization and spelling, aligned to Grades 6–8 ELAR TEKS. Includes full-color and ink-saver black & white printables plus a 30-slide PowerPoint deck. 62 pages & slides.',
+    price: '$4.99',
+    category: 'vault',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '18958672',
+    href: `${TPT}/6th-Grade-Texas-World-Cultures-Geography-Escape-Room-Maps-Econ-Gov-TEKS-18958672`,
+    image: '/images/covers/tpt-18958672-cover-72a6e10a.jpg',
+    title: '6th Grade Texas World Cultures & Geography Escape Room: Maps, Econ & Gov TEKS',
+    description:
+      'No-prep 6th grade Texas World Cultures & Geography escape room: students join the Texas Cadet Corps World Explorers inside Cartography Command to solve 16 original TEKS questions across four illustrated stations and crack the Master Vault Code, with no physical locks, envelopes, or logins required. Stations cover maps and location, economic systems and development indicators, limited and unlimited governments, and culture and cultural diffusion. Includes full-color and ink-saver black & white printables plus a 30-slide PowerPoint deck. 62 pages & slides.',
+    price: '$4.99',
+    category: 'vault',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '18958716',
+    href: `${TPT}/Grades-3-5-STAAR-Test-Taking-Strategies-Confidence-Bootcamp-Escape-Room-TEKS-18958716`,
+    image: '/images/covers/tpt-18958716-cover-74a17952.jpg',
+    title: 'Grades 3-5 STAAR Test-Taking Strategies & Confidence Bootcamp Escape Room TEKS',
+    description:
+      'No-prep Grades 3–5 STAAR test-taking strategies escape room: in Lone Star Confidence Bootcamp Vault Escape, Strategy Cadets unlock four illustrated academy stations to crack the Master Vault Code Word. Original STAAR-style challenges cover question deconstruction and trap words, process of elimination, evidence and reasonableness checks, and pacing, brain-reset and confidence mindset, aligned to cross-curricular Grades 3–5 Texas TEKS across RLA, Mathematics, and Science. Includes full-color and ink-saver black & white printables plus a 30-slide PowerPoint deck. 60 pages & slides.',
+    price: '$4.99',
+    category: 'vault',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
     id: '17493794',
     href: `${TPT}/FREE-Score-Desk-Companion-STAAR-Click-Score-One-Pager-17493794`,
     image: '/images/covers/tpt-17493794-cover-f3cd87d8.jpg',
@@ -79,6 +130,18 @@ export const TPT_LISTINGS: TptListing[] = [
       'Free 6-slide Google Slides guide: TIA designation levels, 2026-27 allotments, TEA standards, and a teacher-side year plan.',
     price: 'FREE',
     category: 'free',
+  },
+  {
+    id: '18958693',
+    href: `${TPT}/FREE-Middle-School-High-School-STAAR-Escape-Room-Sampler-Grades-610-TEKS-18958693`,
+    image: '/images/covers/tpt-18958693-cover-e5f1f1fc.jpg',
+    title: 'FREE Middle School & High School STAAR Escape Room Sampler (Grades 6–10, TEKS)',
+    description:
+      'Free download: a 10–15 minute STAAR escape room warm-up for grades 6–10. In the Secondary Command Sampler, students clear 2 mini-stations, solve 8 original STAAR-style questions across secondary Math and RLA, and open the 4-letter Sampler Vault Code, with no physical locks, boxes, or envelopes required. A classroom-ready lead-in to the full Teach4 Texas middle school and high school STAAR escape room bundles. 29 pages & slides.',
+    price: 'FREE',
+    category: 'free',
+    coverAspect: '1:1',
+    featured: true,
   },
   {
     id: '17493531',

@@ -8,9 +8,11 @@ interface Props {
   cta?: string;
   highlight?: boolean;
   image?: string;
+  coverAspect?: '4:5' | '1:1';
 }
 
-const { href, title, description, price, originalPrice, cta, highlight = false, image } = Astro.props;
+const { href, title, description, price, originalPrice, cta, highlight = false, image, coverAspect = '4:5' } = Astro.props;
+const coverHeight = coverAspect === '1:1' ? 800 : 1000;
 const isFree = price === 'FREE';
 const onSale = Boolean(originalPrice && originalPrice !== price);
 const priceLabel = cta ?? (isFree ? 'Free download on TPT' : `${price} on TPT`);
@@ -26,7 +28,7 @@ const priceLabel = cta ?? (isFree ? 'Free download on TPT' : `${price} on TPT`);
   ]}
 >
   {image && (
-    <img src={image} alt={`Product preview: ${title}`} width="800" height="1000" loading="lazy" class="w-full h-auto rounded mb-4" />
+    <img src={image} alt={`Product preview: ${title}`} width="800" height={coverHeight} loading="lazy" class="w-full h-auto rounded mb-4" />
   )}
   {isFree && (
     <span class="inline-block bg-rq-gold text-rq-navy text-base font-bold px-2 py-1 rounded mb-2">FREE DOWNLOAD</span>

@@ -14,6 +14,8 @@ export type TptListing = {
   category: TptCategory;
   /** Real product preview screenshot (site path), when we have one. Never a mockup. */
   image?: string;
+  /** Cover image aspect ratio: '4:5' (800x1000, default) or '1:1' (800x800, square TPT covers). */
+  coverAspect?: '4:5' | '1:1';
   featured?: boolean;
   /** Live Pinterest pin URL for this listing; Pin It links here instead of the create-pin button. */
   pin?: string;
@@ -56,6 +58,43 @@ export const TPT_LISTINGS: TptListing[] = [
     price: '$11.99',
     originalPrice: '$14.97',
     category: 'vault',
+    featured: true,
+  },
+  {
+    id: '18961136',
+    href: `${TPT}/5th-Grade-STAAR-Math-Escape-Room-Bundle-Fractions-Volume-Order-of-Ops-More-18961136`,
+    image: '/images/covers/tpt-18961136-cover-67814bbc.jpg',
+    title: '5th Grade STAAR Math Escape Room Bundle | Fractions, Volume, Order of Ops & More',
+    description:
+      'All four 5th Grade Texas STAAR Math review escape rooms in one complete, zero-prep bundle, aligned to the Grade 5 Texas TEKS. The escape rooms cover coordinate planes, input-output tables and patterns; fraction operations; volume, perimeter and area; and order of operations and equations. The 4-product bundle delivers 244 pages & slides (124 printable PDF pages + 120 PowerPoint slides). No physical locks, boxes, or envelopes are required. Bought separately the four escape rooms are $19.96.',
+    price: '$12.99',
+    originalPrice: '$19.96',
+    category: 'vault',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '18961350',
+    href: `${TPT}/High-School-Chemistry-Texas-TEKS-Escape-Room-Periodic-Table-Bonding-Stoich-18961350`,
+    image: '/images/covers/tpt-18961350-cover-8d37f6fc.jpg',
+    title: 'High School Chemistry Texas TEKS Escape Room | Periodic Table, Bonding & Stoich',
+    description:
+      'No-prep high school Chemistry escape room: in The Lone Star Analytical Chemistry Vault Escape, Texas Cadet Corps chemistry investigators work four sealed laboratory stations to crack the Master Vault Code. Original Chemistry questions cover periodic trends, valence electrons, and atomic theory; chemical bonding, IUPAC nomenclature, and VSEPR molecular geometry; moles, balancing equations, and stoichiometry; and gas laws, molarity dilutions, and solubility curves, aligned to the current Texas High School Chemistry TEKS (19 TAC §112.43). No physical locks or cutting prep required. Includes full-color and ink-saver black & white printables plus a 30-slide PowerPoint deck. 62 pages & slides.',
+    price: '$4.99',
+    category: 'vault',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '18961397',
+    href: `${TPT}/1st-Grade-TX-Math-Escape-Room-Place-Value-AddSub-Coins-Time-12-1517-18961397`,
+    image: '/images/covers/tpt-18961397-cover-f30722f5.jpg',
+    title: '1st Grade TX Math Escape Room | Place Value, Add/Sub, Coins & Time (1.2-1.5,1.7)',
+    description:
+      'No-prep 1st grade Texas TEKS math escape room: in The Lone Star General Store & Clocktower Vault Escape, Texas Cadet Corps Junior Rangers work four sealed stations to crack the Master Vault Code Word. Original questions cover place value to 120, addition and subtraction within 20, Texas coins and skip counting, and telling time to the hour and half hour plus measuring length with non-standard units, aligned to Grade 1 Mathematics TEKS 1.2-1.5 and 1.7 (19 TAC §111.3). Includes full-color and ink-saver black & white printables plus a 30-slide PowerPoint deck. 62 pages & slides.',
+    price: '$4.99',
+    category: 'vault',
+    coverAspect: '1:1',
     featured: true,
   },
   {
@@ -376,6 +415,31 @@ export const TPT_LISTINGS: TptListing[] = [
       'Editable guide to building a TIA portfolio for Recognized, Exemplary, or Master designation.',
     price: '$2.99',
     category: 'score-desk',
+    featured: true,
+  },
+  {
+    id: '18961118',
+    href: `${TPT}/TExES-7-12-Secondary-Cert-3-Exam-Bundle-ELAR-331-Social-Studies-232-Sci-236-18961118`,
+    image: '/images/covers/tpt-18961118-cover-3caf855f.jpg',
+    title: 'TExES 7-12 Secondary Cert 3-Exam Bundle | ELAR 331, Social Studies 232 & Sci 236',
+    description:
+      'Native TPT bundle for three secondary Texas teacher certification exams: TExES English Language Arts and Reading 7-12 (331), TExES Social Studies 7-12 (232), and TExES Science 7-12 (236). It links three live Teach4 Texas exam prep kits and delivers 299 pages & slides (209 printable PDF pages + 90 PowerPoint slides), 144 original selected-response practice questions, 2 ELAR constructed-response practice prompts, 4-week study plans, high-yield cheat sheets, and answer keys with full rationales. Each kit is built for print or on-screen review. Bought separately the three kits are $29.97. Independent study resource; not affiliated with TEA or Pearson.',
+    price: '$21.99',
+    originalPrice: '$29.97',
+    category: 'classroom',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '18961332',
+    href: `${TPT}/TExES-Mathematics-4-8-115-Exam-Prep-Practice-Test-Pack-Print-PPTX-18961332`,
+    image: '/images/covers/tpt-18961332-cover-b198ef9c.jpg',
+    title: 'TExES Mathematics 4-8 (115) Exam Prep & Practice Test Pack | Print + PPTX',
+    description:
+      'Exam prep, practice test, and review deck pack for the active TExES Mathematics 4-8 (115) Texas teacher certification exam, for Texas middle-grades math teacher candidates, student teachers, and alternative-certification cohorts. Aligned to the current TExES Mathematics 4-8 (115) test framework, it organizes all 6 official domains and all 19 official competencies into formula and concept cheat sheets, a 4-week study schedule, 12 Domain Drill Cards, a Texas TEKS Grades 4-8 vertical progression sheet, 50 original selected-response practice questions in color and ink-saver grayscale, a 30-slide PowerPoint review deck, and a complete answer key and readiness rubric. 91 pages & slides. Independent study resource; not affiliated with TEA or Pearson.',
+    price: '$9.99',
+    category: 'classroom',
+    coverAspect: '1:1',
     featured: true,
   },
   {

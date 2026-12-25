@@ -51,7 +51,7 @@ const ids = [...catalog.matchAll(/id:\s*'(\d+)'/g)].map((m) => m[1]);
 const uniqueHrefs = new Set(hrefs);
 const uniqueIds = new Set(ids);
 
-if (hrefs.length !== 52) failures.push(`Expected exactly 52 live TPT hrefs, found ${hrefs.length}`);
+if (hrefs.length !== 57) failures.push(`Expected exactly 57 live TPT hrefs, found ${hrefs.length}`);
 if (uniqueHrefs.size !== hrefs.length) failures.push('Duplicate TPT hrefs in catalog');
 if (uniqueIds.size !== ids.length) failures.push('Duplicate TPT ids in catalog');
 if (hrefs.some((h) => !h.includes('/Product/'))) failures.push('Catalog href is not a product URL');
@@ -62,6 +62,11 @@ const requiredIds = [
   '17493531', // ECR posters
   '17493627', // SCR checklists
   '18925477', // ECR Practice Grade 4 | STAAR ECR Prompts with Original Passages + Self-Scoring
+  '18959150', // Middle School STAAR RLA Reading Poetry Literary Analysis Escape Room 6-8 TEKS
+  '18959173', // 4th Grade Texas History Escape Room: Regions, Native Texans, Missions & Alamo
+  '18959215', // Grades 3-5 STAAR Poetry, Figurative Language & Paired Passages Escape Room TEKS
+  '18959367', // 6th & 7th Grade Texas Science Escape Room Cells Body Systems Energy Earth TEKS
+  '18959235', // TExES Core Subjects 4-8 (211) Exam Prep & Practice Test Pack | Print + PPTX
   '17493690', // RACE posters
   '15602263', // TIA Portfolio Guide & Evidence Kit (LIVE; replaces unpublished 17493754)
   '17696158', // Texas Grade 3 Morning Work 4 Weeks TEKS Warmups Print + Easel

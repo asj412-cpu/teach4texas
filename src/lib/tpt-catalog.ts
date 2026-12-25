@@ -14,6 +14,8 @@ export type TptListing = {
   category: TptCategory;
   /** Real product preview screenshot (site path), when we have one. Never a mockup. */
   image?: string;
+  /** Cover image aspect ratio: '4:5' (800x1000, default) or '1:1' (800x800, square TPT covers). */
+  coverAspect?: '4:5' | '1:1';
   featured?: boolean;
   /** Live Pinterest pin URL for this listing; Pin It links here instead of the create-pin button. */
   pin?: string;
@@ -56,6 +58,42 @@ export const TPT_LISTINGS: TptListing[] = [
     price: '$11.99',
     originalPrice: '$14.97',
     category: 'vault',
+    featured: true,
+  },
+  {
+    id: '18960826',
+    href: `${TPT}/High-School-Geometry-Texas-TEKS-Escape-Room-Triangles-Circles-Trig-G5-G12-18960826`,
+    image: '/images/covers/tpt-18960826-cover-80e7b1f1.jpg',
+    title: 'High School Geometry Texas TEKS Escape Room Triangles Circles Trig G.5-G.12',
+    description:
+      'No-prep high school Geometry escape room: in The Lone Star Observatory & Drafting Vault Escape, Texas Cadet Corps geometry engineers work four sealed observatory stations to crack the Master Vault Code Word. Original Geometry questions cover triangle congruence, similarity, and angle proofs; coordinate transformations and rigid motions; right-triangle trigonometry and special right triangles; and circles, arc length, sector area, and circle equations, aligned to High School Geometry TEKS. Includes full-color and ink-saver black & white printables plus a 30-slide PowerPoint deck. 62 pages & slides.',
+    price: '$4.99',
+    category: 'vault',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '18960803',
+    href: `${TPT}/2nd-Grade-Texas-TEKS-Math-Escape-Room-Place-Value-Regrouping-Money-Time-22-29-18960803`,
+    image: '/images/covers/tpt-18960803-cover-3913cc72.jpg',
+    title: '2nd Grade Texas TEKS Math Escape Room Place Value Regrouping Money Time 2.2-2.9',
+    description:
+      'No-prep 2nd grade Texas TEKS math escape room: in The Lone Star General Store & Clocktower Vault Escape, Texas Cadet Corps Junior Rangers work four sealed stations to crack the Master Vault Code Word. Original questions cover place value to 1,200, addition and subtraction with regrouping, counting coins and money to $1.00, and telling time to the nearest minute plus measuring length, aligned to Grade 2 Mathematics TEKS 2.2-2.9. Includes full-color and ink-saver black & white printables plus a 30-slide PowerPoint deck. 62 pages & slides.',
+    price: '$4.99',
+    category: 'vault',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '18960673',
+    href: `${TPT}/5th-Grade-STAAR-Order-of-Operations-Equations-Escape-Room-TEKS-54B-54E-54F-18960673`,
+    image: '/images/covers/tpt-18960673-cover-3dfcdf2a.jpg',
+    title: '5th Grade STAAR Order of Operations & Equations Escape Room TEKS 5.4B 5.4E 5.4F',
+    description:
+      'No-prep 5th grade STAAR Math escape room: in The Lone Star Code Foundry & Equation Vault Escape, Texas Cadet Corps math decoders work four sealed foundry stations to crack the Master Vault Code Word. Original STAAR-style questions cover grouping symbols (parentheses and brackets), the left-to-right order of operations with whole numbers, decimals, and fractions, writing equations for multi-step problems, and solving multi-step equations with error analysis (TEKS 5.4B, 5.4E, 5.4F). TEKS 5.4F covers numerical expressions without exponents, so this resource uses no exponents. Includes full-color and ink-saver black & white printables plus a 30-slide PowerPoint deck. 62 pages & slides.',
+    price: '$4.99',
+    category: 'vault',
+    coverAspect: '1:1',
     featured: true,
   },
   {
@@ -376,6 +414,30 @@ export const TPT_LISTINGS: TptListing[] = [
       'Editable guide to building a TIA portfolio for Recognized, Exemplary, or Master designation.',
     price: '$2.99',
     category: 'score-desk',
+    featured: true,
+  },
+  {
+    id: '18960744',
+    href: `${TPT}/TExES-Social-Studies-7-12-232-Exam-Prep-Practice-Test-Pack-Print-PPTX-18960744`,
+    image: '/images/covers/tpt-18960744-cover-6d8f8948.jpg',
+    title: 'TExES Social Studies 7-12 (232) Exam Prep & Practice Test Pack | Print + PPTX',
+    description:
+      'Exam prep, practice test, and review deck pack for the active TExES Social Studies 7-12 (232) Texas teacher certification exam, for Texas teacher candidates, student teachers, and alternative-certification cohorts. Aligned to the current TExES Social Studies 7-12 (232) exam blueprint, it organizes all 7 official domains and all 26 competencies into cheat sheets, a 4-week study plan, a 48-question practice test in color and ink-saver grayscale, four original stimulus charts, full answer rationales, a readiness rubric, and a 30-slide PowerPoint review deck. 96 pages & slides. Independent study resource; not affiliated with TEA or Pearson.',
+    price: '$9.99',
+    category: 'classroom',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '18960976',
+    href: `${TPT}/TExES-Science-7-12-236-Exam-Prep-Practice-Test-Review-Deck-Print-PPTX-18960976`,
+    image: '/images/covers/tpt-18960976-cover-ce9f6941.jpg',
+    title: 'TExES Science 7-12 (236) Exam Prep, Practice Test & Review Deck | Print + PPTX',
+    description:
+      'Exam prep, practice test, and review deck pack for the active TExES Science 7-12 (236) Texas teacher certification exam, for Texas STEM teacher candidates, student teachers, and alternative-certification cohorts. Aligned to the current TExES Science 7-12 (236) test framework, it organizes all 10 official domains and all 47 official competencies into formula and concept cheat sheets, a 4-week study schedule, 48 original selected-response practice questions in color and ink-saver grayscale, a 30-slide PowerPoint review deck, and a complete answer key and readiness rubric. 99 pages & slides. Independent study resource; not affiliated with TEA or Pearson.',
+    price: '$9.99',
+    category: 'classroom',
+    coverAspect: '1:1',
     featured: true,
   },
   {

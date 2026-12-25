@@ -14,6 +14,8 @@ export type TptListing = {
   category: TptCategory;
   /** Real product preview screenshot (site path), when we have one. Never a mockup. */
   image?: string;
+  /** Cover image aspect ratio: '4:5' (800x1000, default) or '1:1' (800x800, square TPT covers). */
+  coverAspect?: '4:5' | '1:1';
   featured?: boolean;
   /** Live Pinterest pin URL for this listing; Pin It links here instead of the create-pin button. */
   pin?: string;
@@ -56,6 +58,56 @@ export const TPT_LISTINGS: TptListing[] = [
     price: '$11.99',
     originalPrice: '$14.97',
     category: 'vault',
+    featured: true,
+  },
+  {
+    id: '18959553',
+    href: `${TPT}/Middle-School-STAAR-RLA-Escape-Room-Complete-Bundle-Grades-6-8-TEKS-3-Pack-18959553`,
+    image: '/images/covers/tpt-18959553-cover-2ea647d6.jpg',
+    title: 'Middle School STAAR RLA Escape Room Complete Bundle Grades 6-8 TEKS 3-Pack',
+    description:
+      'All three middle school Texas STAAR RLA review escape rooms in one complete, zero-prep bundle for grades 6–8, aligned to the Texas ELAR TEKS. The escape rooms cover ECR argumentative text evidence, revising and editing grammar, and reading, poetry and literary analysis. The 3-product bundle delivers 186 pages & slides (96 printable PDF pages + 90 PowerPoint slides), with full-color packets, ink-saver black-and-white packets, and complete teacher answer keys. No physical locks, boxes, or envelopes are required. Bought separately the three escape rooms are $14.97.',
+    price: '$10.99',
+    originalPrice: '$14.97',
+    category: 'vault',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '18959581',
+    href: `${TPT}/Middle-School-Texas-Science-Escape-Room-Bundle-Grades-6-8-STAAR-TEKS-2-Pack-18959581`,
+    image: '/images/covers/tpt-18959581-cover-6d5e89b3.jpg',
+    title: 'Middle School Texas Science Escape Room Bundle Grades 6-8 STAAR TEKS 2-Pack',
+    description:
+      'Both middle school Texas Science escape rooms in one zero-prep bundle covering 6th, 7th, and 8th grade, aligned to the current Texas Science TEKS: the 6th & 7th Grade Texas Science Escape Room (cells, body systems, energy and Earth) and the 8th Grade STAAR Science Escape Room (Newton\'s laws, tectonics, chemistry and space). The 2-product bundle delivers 124 pages & slides (64 printable PDF pages + 60 PowerPoint slides), with full-color packets, ink-saver black-and-white packets, and complete teacher answer keys. No physical locks, boxes, or envelopes are required. Bought separately the two escape rooms are $9.98.',
+    price: '$7.99',
+    originalPrice: '$9.98',
+    category: 'vault',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '18959840',
+    href: `${TPT}/3rd-Grade-STAAR-Elapsed-Time-Perimeter-Area-Escape-Room-TEKS-36-37-18959840`,
+    image: '/images/covers/tpt-18959840-cover-49aeed96.jpg',
+    title: '3rd Grade STAAR Elapsed Time, Perimeter & Area Escape Room TEKS 3.6-3.7',
+    description:
+      'No-prep 3rd grade STAAR Math escape room: in The Lone Star Clocktower Vault Escape, Texas Cadet Corps Mathematicians work through the Clocktower Gallery and Blueprint Workshop to crack the Master Vault Code Word. Original STAAR-style questions cover elapsed time and time intervals, perimeter and missing side lengths, area of rectangles, and composite figures (TEKS 3.6C, 3.6D, 3.7B, 3.7C), with original clocktower logs, exact-scale clocks, polygons, and unit-square grids. Includes full-color and ink-saver black & white printables plus a 30-slide PowerPoint deck. 62 pages & slides.',
+    price: '$4.99',
+    category: 'vault',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '18959860',
+    href: `${TPT}/5th-Grade-STAAR-Fractions-Operations-Escape-Room-Add-Subtract-Multiply-Divide-18959860`,
+    image: '/images/covers/tpt-18959860-cover-7cbd6206.jpg',
+    title: '5th Grade STAAR Fractions Operations Escape Room Add Subtract Multiply Divide',
+    description:
+      'No-prep 5th grade STAAR fraction escape room: in The Lone Star Fraction Foundry Vault Escape, Texas Cadet Corps math cadets work four sealed foundry stations to crack the Master Vault Code Word. Original STAAR-style questions cover adding fractions and mixed numbers, subtracting with regrouping, multiplying whole numbers and fractions, and dividing unit fractions and whole numbers (TEKS 5.3H, 5.3I, 5.3J, 5.3K, 5.3L), with original foundry briefs and exact-scale fraction models. Includes full-color and ink-saver black & white printables plus a 30-slide PowerPoint deck. 62 pages & slides.',
+    price: '$4.99',
+    category: 'vault',
+    coverAspect: '1:1',
     featured: true,
   },
   {
@@ -376,6 +428,18 @@ export const TPT_LISTINGS: TptListing[] = [
       'Editable guide to building a TIA portfolio for Recognized, Exemplary, or Master designation.',
     price: '$2.99',
     category: 'score-desk',
+    featured: true,
+  },
+  {
+    id: '18959685',
+    href: `${TPT}/TExES-Mathematics-7-12-235-Exam-Prep-Practice-Test-Pack-Print-PPTX-18959685`,
+    image: '/images/covers/tpt-18959685-cover-75948da8.jpg',
+    title: 'TExES Mathematics 7-12 (235) Exam Prep & Practice Test Pack | Print + PPTX',
+    description:
+      'Exam prep and practice test pack for the TExES Mathematics 7-12 (235) Texas teacher certification exam, for Texas teacher candidates, student teachers, and alternative-certification cohorts. It organizes the TExES Mathematics 7-12 (235) framework (all 6 domains and 21 competencies) into high-yield cheat sheets, a 4-week study schedule, 48 original multiple-choice practice questions in color and ink-saver grayscale, full answer rationales, a readiness diagnostic rubric, and a 30-slide 16:9 PowerPoint review deck. 97 pages & slides. Independent study resource; not affiliated with TEA or Pearson.',
+    price: '$9.99',
+    category: 'classroom',
+    coverAspect: '1:1',
     featured: true,
   },
   {

@@ -14,6 +14,8 @@ export type TptListing = {
   category: TptCategory;
   /** Real product preview screenshot (site path), when we have one. Never a mockup. */
   image?: string;
+  /** Cover image aspect ratio: '4:5' (800x1000, default) or '1:1' (800x800, square TPT covers). */
+  coverAspect?: '4:5' | '1:1';
   featured?: boolean;
   /** Live Pinterest pin URL for this listing; Pin It links here instead of the create-pin button. */
   pin?: string;
@@ -56,6 +58,44 @@ export const TPT_LISTINGS: TptListing[] = [
     price: '$11.99',
     originalPrice: '$14.97',
     category: 'vault',
+    featured: true,
+  },
+  {
+    id: '19033582',
+    href: `${TPT}/High-School-Texas-Social-Studies-Escape-Room-3-Pack-US-History-Gov-Econ-19033582`,
+    image: '/images/covers/tpt-19033582-cover-41b03314.jpg',
+    title: 'High School Texas Social Studies Escape Room 3-Pack | US History, Gov & Econ',
+    description:
+      'Three high school Texas TEKS escape rooms in one bundle for U.S. History Since 1877, U.S. Government, and Economics. Includes all three complete resources: 184 pages & slides (94 printable PDF pages + 90 PowerPoint slides). Across 12 stations, students answer 48 original questions and unlock each course\'s final vault. Use them for STAAR End-of-Course review, semester finals, unit review, small groups, or substitute plans. No physical locks are needed. Bought separately the three escape rooms are $14.97.',
+    price: '$10.99',
+    originalPrice: '$14.97',
+    category: 'vault',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '19033642',
+    href: `${TPT}/Grades-3-5-Texas-TEKS-Science-Escape-Room-3-Pack-Bundle-Print-Digital-19033642`,
+    image: '/images/covers/tpt-19033642-cover-474a5e9f.jpg',
+    title: 'Grades 3-5 Texas TEKS Science Escape Room 3-Pack Bundle | Print + Digital',
+    description:
+      'Three complete Texas TEKS science escape rooms for 3rd, 4th, and 5th grade in one print and digital bundle. Includes 180 pages & slides (87 printable PDF pages + 93 PowerPoint slides). Students explore 12 painted stations and solve 48 original science questions about matter, force and energy, Earth and space, and organisms and ecosystems. Bought separately the three escape rooms are $14.97.',
+    price: '$10.99',
+    originalPrice: '$14.97',
+    category: 'vault',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '19033698',
+    href: `${TPT}/2nd-Grade-Texas-TEKS-Reading-RLA-Escape-Room-Phonics-Comprehension-Grammar-19033698`,
+    image: '/images/covers/tpt-19033698-cover-0e44bd7f.jpg',
+    title: '2nd Grade Texas TEKS Reading RLA Escape Room | Phonics, Comprehension & Grammar',
+    description:
+      '2nd grade reading escape room: in The Storybook Library Escape, Storybook Detectives work through four illustrated library stations on phonics, comprehension, and grammar to solve 16 original multiple-choice questions. Each station reveals a lock word, and the four lock words lead to the Master Library Code. Aligned to 16 verified Grade 2 ELAR TEKS (19 TAC §110.4). 62 pages & slides (32 printable PDF pages + 30 PowerPoint slides).',
+    price: '$4.99',
+    category: 'vault',
+    coverAspect: '1:1',
     featured: true,
   },
   {
@@ -376,6 +416,31 @@ export const TPT_LISTINGS: TptListing[] = [
       'Editable guide to building a TIA portfolio for Recognized, Exemplary, or Master designation.',
     price: '$2.99',
     category: 'score-desk',
+    featured: true,
+  },
+  {
+    id: '19033533',
+    href: `${TPT}/TExES-Social-Studies-4-12-Cert-2-Exam-Bundle-Exams-118-232-Print-PPTX-19033533`,
+    image: '/images/covers/tpt-19033533-cover-6ad8c71d.jpg',
+    title: 'TExES Social Studies 4-12 Cert 2-Exam Bundle | Exams 118 & 232 Print + PPTX',
+    description:
+      'Bundle for two Texas teacher certification exams: TExES Social Studies 4-8 (118) and Social Studies 7-12 (232). It supports Texas middle and high school social studies candidates, alternative certification cohorts, and university educator preparation programs. Both complete packs include 187 pages & slides (127 printable PDF pages + 60 PowerPoint slides) and 96 original selected-response questions with full rationales. Bought separately the two packs are $19.98. Independent study resource; not affiliated with TEA or Pearson.',
+    price: '$14.99',
+    originalPrice: '$19.98',
+    category: 'classroom',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '19033752',
+    href: `${TPT}/TExES-Principal-as-Instructional-Leader-268-Exam-Prep-CR-Pack-PrintPPTX-19033752`,
+    image: '/images/covers/tpt-19033752-cover-ad7fb089.jpg',
+    title: 'TExES Principal as Instructional Leader (268) Exam Prep & CR Pack | Print+PPTX',
+    description:
+      'Original Teach4 Texas exam prep and constructed-response pack for the TExES Principal as Instructional Leader (268) exam. It covers all six exam domains and all 11 competencies: school environment, leading learning, human capital, executive leadership, strategic operations, and ethics. Includes 48 selected-response practice questions, 4 constructed-response case studies, 83 printable PDF pages, and a 30-slide PowerPoint presentation. 113 pages & slides. Independent study resource; not affiliated with TEA or Pearson.',
+    price: '$9.99',
+    category: 'classroom',
+    coverAspect: '1:1',
     featured: true,
   },
   {

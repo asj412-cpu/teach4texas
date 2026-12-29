@@ -51,7 +51,7 @@ const ids = [...catalog.matchAll(/id:\s*'(\d+)'/g)].map((m) => m[1]);
 const uniqueHrefs = new Set(hrefs);
 const uniqueIds = new Set(ids);
 
-if (hrefs.length !== 52) failures.push(`Expected exactly 52 live TPT hrefs, found ${hrefs.length}`);
+if (hrefs.length !== 57) failures.push(`Expected exactly 57 live TPT hrefs, found ${hrefs.length}`);
 if (uniqueHrefs.size !== hrefs.length) failures.push('Duplicate TPT hrefs in catalog');
 if (uniqueIds.size !== ids.length) failures.push('Duplicate TPT ids in catalog');
 if (hrefs.some((h) => !h.includes('/Product/'))) failures.push('Catalog href is not a product URL');
@@ -62,6 +62,11 @@ const requiredIds = [
   '17493531', // ECR posters
   '17493627', // SCR checklists
   '18925477', // ECR Practice Grade 4 | STAAR ECR Prompts with Original Passages + Self-Scoring
+  '19032126', // K-2 Texas TEKS Math Escape Room 3-Pack Bundle | Kindergarten, 1st & 2nd Grade
+  '19032173', // TExES Grades 4-8 Certification 3-Exam Bundle | Core 211, Math 115, Science 116
+  '19032259', // TExES ELAR 4-8 (217) Exam Prep & Practice Test Pack | Print + PPTX
+  '19032344', // 4th Grade Texas TEKS Science Escape Room | Matter, Energy, Earth & Life
+  '19032605', // High School U.S. Government Texas TEKS Escape Room | Constitution & Civics
   '17493690', // RACE posters
   '15602263', // TIA Portfolio Guide & Evidence Kit (LIVE; replaces unpublished 17493754)
   '17696158', // Texas Grade 3 Morning Work 4 Weeks TEKS Warmups Print + Easel

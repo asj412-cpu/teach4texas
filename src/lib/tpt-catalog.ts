@@ -14,6 +14,8 @@ export type TptListing = {
   category: TptCategory;
   /** Real product preview screenshot (site path), when we have one. Never a mockup. */
   image?: string;
+  /** Cover image aspect ratio: '4:5' (800x1000, default) or '1:1' (800x800, square TPT covers). */
+  coverAspect?: '4:5' | '1:1';
   featured?: boolean;
   /** Live Pinterest pin URL for this listing; Pin It links here instead of the create-pin button. */
   pin?: string;
@@ -56,6 +58,43 @@ export const TPT_LISTINGS: TptListing[] = [
     price: '$11.99',
     originalPrice: '$14.97',
     category: 'vault',
+    featured: true,
+  },
+  {
+    id: '19032126',
+    href: `${TPT}/K-2-Texas-TEKS-Math-Escape-Room-3-Pack-Bundle-Kindergarten-1st-2nd-Grade-19032126`,
+    image: '/images/covers/tpt-19032126-cover-36ad68d4.jpg',
+    title: 'K-2 Texas TEKS Math Escape Room 3-Pack Bundle | Kindergarten, 1st & 2nd Grade',
+    description:
+      'Three Texas TEKS math escape rooms for Kindergarten, 1st Grade, and 2nd Grade in one bundle. The 3-product bundle includes all three complete resources: 186 pages & slides (96 printable PDF pages + 90 PowerPoint slides). Across the three grades, students visit 12 stations and answer 48 original math questions. Use it for math review, small groups, mixed-grade lessons, centers, or intervention. Kindergarten includes a teacher read-aloud for every station. No physical locks, envelopes, or cutting are required to play. Bought separately the three escape rooms are $14.97.',
+    price: '$10.99',
+    originalPrice: '$14.97',
+    category: 'vault',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '19032344',
+    href: `${TPT}/4th-Grade-Texas-TEKS-Science-Escape-Room-Matter-Energy-Earth-Life-19032344`,
+    image: '/images/covers/tpt-19032344-cover-2571e961.jpg',
+    title: '4th Grade Texas TEKS Science Escape Room | Matter, Energy, Earth & Life',
+    description:
+      '4th grade science escape room: in The Lone Star Science Field Station Escape, Texas Cadet Corps Science Rangers work through four painted stations to solve 16 original multiple-choice questions and form the Master Vault Code. Stations cover matter, mixtures and solutions; forces, energy and circuits; seasons, the water cycle and Earth\'s changing surface; and producers, food webs, fossils and inherited traits. Aligned to 19 TAC §112.6 Grade 4 Science TEKS. 62 pages & slides.',
+    price: '$4.99',
+    category: 'vault',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '19032605',
+    href: `${TPT}/High-School-US-Government-Texas-TEKS-Escape-Room-Constitution-Civics-19032605`,
+    image: '/images/covers/tpt-19032605-cover-b5cbf8f2.jpg',
+    title: 'High School U.S. Government Texas TEKS Escape Room | Constitution & Civics',
+    description:
+      'Collaborative high school U.S. Government escape room for grades 11–12: in The Lone Star Constitutional Archives Vault Escape, the Texas Cadet Corps Civics & Government Team works through four stations covering constitutional foundations, the three branches, federalism and civil liberties, and civic participation and free enterprise, aligned to 19 TAC §113.44(d). Students answer 16 original multiple-choice questions and decode four station lock words to open the master vault. Takes 45–60 minutes; no physical locks needed. 62 pages & slides.',
+    price: '$4.99',
+    category: 'vault',
+    coverAspect: '1:1',
     featured: true,
   },
   {
@@ -376,6 +415,31 @@ export const TPT_LISTINGS: TptListing[] = [
       'Editable guide to building a TIA portfolio for Recognized, Exemplary, or Master designation.',
     price: '$2.99',
     category: 'score-desk',
+    featured: true,
+  },
+  {
+    id: '19032173',
+    href: `${TPT}/TExES-Grades-4-8-Certification-3-Exam-Bundle-Core-211-Math-115-Science-116-19032173`,
+    image: '/images/covers/tpt-19032173-cover-fe233678.jpg',
+    title: 'TExES Grades 4-8 Certification 3-Exam Bundle | Core 211, Math 115, Science 116',
+    description:
+      'Bundle for three Texas teacher certification exams: TExES Core Subjects 4-8 (211), Mathematics 4-8 (115), and Science 4-8 (116). Designed for adult teacher candidates, student teachers, alternative-certification fellows, and educator preparation cohorts, it includes 277 pages & slides (187 printable PDF pages + 90 PowerPoint slides) and 158 original practice questions. Bought separately the three packs are $29.97. Independent study resource; not affiliated with TEA or Pearson.',
+    price: '$19.99',
+    originalPrice: '$29.97',
+    category: 'classroom',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '19032259',
+    href: `${TPT}/TExES-ELAR-4-8-217-Exam-Prep-Practice-Test-Pack-Print-PPTX-19032259`,
+    image: '/images/covers/tpt-19032259-cover-f77de934.jpg',
+    title: 'TExES ELAR 4-8 (217) Exam Prep & Practice Test Pack | Print + PPTX',
+    description:
+      'Original Teach4 Texas exam prep and practice test pack for the TExES English Language Arts and Reading 4-8 (217) exam. It covers all five exam domains and all fourteen competencies, from reading foundations to constructed responses. Includes a four-week study schedule, domain review guides, 40 printable flashcards, 48 original selected-response questions, two constructed-response prompts, a complete answer key with explanations, and a 30-slide editable PowerPoint presentation. 93 pages & slides. Independent study resource; not affiliated with TEA or Pearson.',
+    price: '$9.99',
+    category: 'classroom',
+    coverAspect: '1:1',
     featured: true,
   },
   {

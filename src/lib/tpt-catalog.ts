@@ -14,6 +14,8 @@ export type TptListing = {
   category: TptCategory;
   /** Real product preview screenshot (site path), when we have one. Never a mockup. */
   image?: string;
+  /** Cover image aspect ratio: '4:5' (800x1000, default) or '1:1' (800x800, square TPT covers). */
+  coverAspect?: '4:5' | '1:1';
   featured?: boolean;
   /** Live Pinterest pin URL for this listing; Pin It links here instead of the create-pin button. */
   pin?: string;
@@ -56,6 +58,56 @@ export const TPT_LISTINGS: TptListing[] = [
     price: '$11.99',
     originalPrice: '$14.97',
     category: 'vault',
+    featured: true,
+  },
+  {
+    id: '18961535',
+    href: `${TPT}/High-School-Texas-TEKS-STEM-Escape-Room-Bundle-Algebra-Geom-Bio-Chem-18961535`,
+    image: '/images/covers/tpt-18961535-cover-acb66fa1.jpg',
+    title: 'High School Texas TEKS STEM Escape Room Bundle | Algebra, Geom, Bio, Chem',
+    description:
+      'Four high school Texas TEKS STEM escape rooms in one zero-prep bundle: Algebra I, Geometry, Biology, and Chemistry. This Native TPT Bundle delivers 246 pages & slides (126 printable PDF pages + 120 PowerPoint slides) for high school math and science review, including STAAR EOC review, end-of-unit review, stations, intervention, or sub plans. Print the color or ink-saver black-and-white packets, or project the decks. No physical locks, boxes, or envelopes are required. Bought separately the 4 escape rooms are $19.96.',
+    price: '$12.99',
+    originalPrice: '$19.96',
+    category: 'vault',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '18961567',
+    href: `${TPT}/Grades-3-5-STAAR-RLA-Escape-Room-3-Pack-Bundle-Poetry-Revising-Test-Prep-18961567`,
+    image: '/images/covers/tpt-18961567-cover-98e2d70c.jpg',
+    title: 'Grades 3-5 STAAR RLA Escape Room 3-Pack Bundle | Poetry, Revising, Test Prep',
+    description:
+      'Three Grades 3-5 Texas STAAR RLA review escape rooms in one zero-prep bundle, covering test-taking strategies and confidence; poetry, figurative language and paired passages; and revising and transitions. This 3-product Native TPT Bundle delivers 184 pages & slides (94 printable PDF pages + 90 PowerPoint slides). Use these escape rooms for spring STAAR RLA test prep, reading and writing review, literacy centers, intervention groups, or sub plans. No physical locks, boxes, or envelopes are required. Bought separately the 3 escape rooms are $14.97.',
+    price: '$10.99',
+    originalPrice: '$14.97',
+    category: 'vault',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '18961641',
+    href: `${TPT}/High-School-Algebra-II-Texas-TEKS-Escape-Room-Quadratics-Logs-Rationals-18961641`,
+    image: '/images/covers/tpt-18961641-cover-1523bf38.jpg',
+    title: 'High School Algebra II Texas TEKS Escape Room | Quadratics, Logs, Rationals',
+    description:
+      'No-prep high school Algebra II escape room for grades 10–12: in The Lone Star Aerospace Trajectory Vault Escape, the Texas Cadet Corps Mathematics Team unlocks four sealed mission stations covering quadratic and square root equations, polynomial operations and factoring, exponential and logarithmic functions, and rational functions and equations. Sixteen original problems are aligned to 15 High School Algebra II Texas TEKS standards (19 TAC §111.40). No physical locks or cutting prep required. Includes full-color and ink-saver black & white printables plus a 30-slide PowerPoint deck. 62 pages & slides.',
+    price: '$4.99',
+    category: 'vault',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '19031886',
+    href: `${TPT}/Kindergarten-Texas-TEKS-Math-Escape-Room-Counting-Comparing-Shapes-AddSub-19031886`,
+    image: '/images/covers/tpt-19031886-cover-39ea2d1e.jpg',
+    title: 'Kindergarten Texas TEKS Math Escape Room | Counting, Comparing, Shapes & Add/Sub',
+    description:
+      'No-prep kindergarten Texas TEKS math read-aloud escape room: in The Lone Star Toyshop Treasure Chest Escape, kindergarten cadets visit four painted stations covering counting and cardinality to 20, comparing numbers and one more or one less, early addition and subtraction within 10, and 2D shapes and 3D solids (19 TAC §111.2 TEKS K.2, K.3, K.6). A grown-up reads each short prompt aloud, and cadets use pictures, ten-frames, and shape models to find the code letters. 16 original questions. 62 pages & slides.',
+    price: '$4.99',
+    category: 'vault',
+    coverAspect: '1:1',
     featured: true,
   },
   {
@@ -376,6 +428,18 @@ export const TPT_LISTINGS: TptListing[] = [
       'Editable guide to building a TIA portfolio for Recognized, Exemplary, or Master designation.',
     price: '$2.99',
     category: 'score-desk',
+    featured: true,
+  },
+  {
+    id: '18961653',
+    href: `${TPT}/TExES-Science-4-8-116-Exam-Prep-Practice-Test-Pack-Print-PPTX-18961653`,
+    image: '/images/covers/tpt-18961653-cover-b45a1102.jpg',
+    title: 'TExES Science 4-8 (116) Exam Prep & Practice Test Pack | Print + PPTX',
+    description:
+      'Exam prep, practice test, and review deck pack for the active TExES Science 4-8 (116) Texas teacher certification exam, for Texas middle-grades science teacher candidates, student teachers, and alternative-certification cohorts. It covers all 5 official domains and all 23 official competencies with study guides, a 4-week study plan, a Periodic Table and formula reference sheet, 40 flashcards, 60 original selected-response practice questions, a 30-slide PowerPoint review deck, and a complete answer key and readiness rubric. 94 pages & slides. Independent study resource; not affiliated with TEA or Pearson.',
+    price: '$9.99',
+    category: 'classroom',
+    coverAspect: '1:1',
     featured: true,
   },
   {

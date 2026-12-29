@@ -14,6 +14,8 @@ export type TptListing = {
   category: TptCategory;
   /** Real product preview screenshot (site path), when we have one. Never a mockup. */
   image?: string;
+  /** Cover image aspect ratio: '4:5' (800x1000, default) or '1:1' (800x800, square TPT covers). */
+  coverAspect?: '4:5' | '1:1';
   featured?: boolean;
   /** Live Pinterest pin URL for this listing; Pin It links here instead of the create-pin button. */
   pin?: string;
@@ -56,6 +58,43 @@ export const TPT_LISTINGS: TptListing[] = [
     price: '$11.99',
     originalPrice: '$14.97',
     category: 'vault',
+    featured: true,
+  },
+  {
+    id: '19032831',
+    href: `${TPT}/High-School-Texas-TEKS-Math-Escape-Room-3-Pack-Bundle-Algebra-I-Geom-Alg-II-19032831`,
+    image: '/images/covers/tpt-19032831-cover-9592a74c.jpg',
+    title: 'High School Texas TEKS Math Escape Room 3-Pack Bundle | Algebra I, Geom & Alg II',
+    description:
+      'Three complete high school Texas TEKS math escape rooms for Algebra I, Geometry, and Algebra II in one bundle. Includes 186 pages & slides (96 printable PDF pages + 90 PowerPoint slides). Students join painted Texas Cadet Corps missions across 12 stations and solve 48 original math questions. Use these escape rooms for Algebra I STAAR EOC review, Geometry and Algebra II unit review, small groups, intervention, or substitute plans. No physical locks or envelopes are needed. Bought separately the three escape rooms are $14.97.',
+    price: '$10.99',
+    originalPrice: '$14.97',
+    category: 'vault',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '19032976',
+    href: `${TPT}/High-School-Economics-Texas-TEKS-Escape-Room-Free-Enterprise-Markets-19032976`,
+    image: '/images/covers/tpt-19032976-cover-b7a3be76.jpg',
+    title: 'High School Economics Texas TEKS Escape Room | Free Enterprise & Markets',
+    description:
+      'Collaborative high school Economics escape room for grades 11–12: in The Lone Star Market Vault Escape, the Texas Cadet Corps Economics Team works through four stations covering scarcity and economic systems, supply and demand, free enterprise and business organizations, and monetary policy, taxes, and personal finance, aligned to 16 verified High School Economics TEKS (19 TAC §118.4(c)). Students answer 16 original multiple-choice questions and decode four station lock words to open the master vault. Takes 45–60 minutes; no physical locks needed. 62 pages & slides.',
+    price: '$4.99',
+    category: 'vault',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '19033020',
+    href: `${TPT}/3rd-Grade-Texas-TEKS-Science-Escape-Room-Matter-Force-Earth-Ecosystems-19033020`,
+    image: '/images/covers/tpt-19033020-cover-f10a9707.jpg',
+    title: '3rd Grade Texas TEKS Science Escape Room | Matter, Force, Earth & Ecosystems',
+    description:
+      '3rd grade science escape room: in The Lone Star Science Museum Escape, Texas Cadet Corps Science Rangers work through four painted stations on matter, force and motion, Earth and space, and ecosystems to solve 16 original multiple-choice questions. Each station reveals a lock word, and the four lock words form the Master Vault Code. Aligned to 18 verified, 2021-adopted Grade 3 Science TEKS (19 TAC §112.5). Includes full-color and ink-saver black & white printables plus a 30-slide PowerPoint deck. 62 pages & slides.',
+    price: '$4.99',
+    category: 'vault',
+    coverAspect: '1:1',
     featured: true,
   },
   {
@@ -376,6 +415,31 @@ export const TPT_LISTINGS: TptListing[] = [
       'Editable guide to building a TIA portfolio for Recognized, Exemplary, or Master designation.',
     price: '$2.99',
     category: 'score-desk',
+    featured: true,
+  },
+  {
+    id: '19032911',
+    href: `${TPT}/TExES-ELAR-Literacy-3-Exam-Bundle-STR-293-ELAR-4-8-217-ELAR-7-12-331-19032911`,
+    image: '/images/covers/tpt-19032911-cover-7e6f600c.jpg',
+    title: 'TExES ELAR & Literacy 3-Exam Bundle | STR 293, ELAR 4-8 (217) & ELAR 7-12 (331)',
+    description:
+      'Bundle for three Texas teacher certification exams: TExES Science of Teaching Reading (293), English Language Arts and Reading 4-8 (217), and English Language Arts and Reading 7-12 (331). It supports early childhood, elementary, middle school, and high school literacy teacher candidates, with 241 pages & slides (181 printable PDF pages + 60 PowerPoint slides), 96 unique selected-response practice questions, 12 constructed-response prompts, and 88 printable flashcards. Bought separately the three packs are $29.97. Independent study resource; not affiliated with TEA or Pearson.',
+    price: '$19.99',
+    originalPrice: '$29.97',
+    category: 'classroom',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '19033298',
+    href: `${TPT}/TExES-Social-Studies-4-8-118-Exam-Prep-Practice-Test-Pack-Print-PPTX-19033298`,
+    image: '/images/covers/tpt-19033298-cover-27deba56.jpg',
+    title: 'TExES Social Studies 4-8 (118) Exam Prep & Practice Test Pack | Print + PPTX',
+    description:
+      'Original Teach4 Texas exam prep and practice test pack for the TExES Social Studies 4-8 (118) exam. It covers both exam domains and all seven competencies: history, geography, economics, government and citizenship, culture and science-technology-society, social studies foundations and skills, and social studies instruction and assessment. Includes 48 original selected-response practice questions, 61 printable PDF pages, and a 30-slide editable PowerPoint presentation. 91 pages & slides. Independent study resource; not affiliated with TEA or Pearson.',
+    price: '$9.99',
+    category: 'classroom',
+    coverAspect: '1:1',
     featured: true,
   },
   {

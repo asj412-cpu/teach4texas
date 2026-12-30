@@ -14,6 +14,8 @@ export type TptListing = {
   category: TptCategory;
   /** Real product preview screenshot (site path), when we have one. Never a mockup. */
   image?: string;
+  /** Cover image aspect ratio: '4:5' (800x1000, default) or '1:1' (800x800, square TPT covers). */
+  coverAspect?: '4:5' | '1:1';
   featured?: boolean;
   /** Live Pinterest pin URL for this listing; Pin It links here instead of the create-pin button. */
   pin?: string;
@@ -337,6 +339,56 @@ export const TPT_LISTINGS: TptListing[] = [
       "No-prep Women's History Month reading comprehension escape room for Grades 3–5: student historians explore the Hall of Texas & American Trailblazers across 4 original, historically verified biographical stations on Barbara Jordan, Ellen Ochoa, Bessie Coleman, and Clara Barton. Students cite text evidence on 16 STAAR-style multiple-choice questions to crack 4 Station Lock Codes and unlock the Final Master Vault Code. Includes a 7-page teacher guide and answer key, 14 pages of student printables in color and ink-saver black and white, and a 36-slide PowerPoint deck. 57 pages & slides.",
     price: '$4.99',
     category: 'vault',
+    featured: true,
+  },
+  {
+    id: '19043176',
+    href: `${TPT}/High-School-Texas-Social-Studies-Escape-Room-5-Pack-Mega-Bundle-TEKS-9th-12th-19043176`,
+    image: '/images/covers/tpt-19043176-cover-319b267c.jpg',
+    title: 'High School Texas Social Studies Escape Room 5-Pack Mega Bundle | TEKS 9th-12th',
+    description:
+      'Five complete Texas TEKS social studies escape rooms for grades 9–12: U.S. History Since 1877, U.S. Government, Economics, World History, and World Geography. Aligned to Texas TEKS (19 TAC §113.41–§113.44 and §118.4). Includes 308 pages & slides (158 printable PDF pages + 150 PowerPoint slides). Bought separately the five escape rooms are $24.95.',
+    price: '$16.99',
+    originalPrice: '$24.95',
+    category: 'vault',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '19043216',
+    href: `${TPT}/High-School-Texas-Environmental-Systems-Escape-Room-TEKS-11250-Review-19043216`,
+    image: '/images/covers/tpt-19043216-cover-ffdcb1ad.jpg',
+    title: 'High School Texas Environmental Systems Escape Room | TEKS 112.50 Review',
+    description:
+      'High school Environmental Systems escape room for grades 9–12. In The Lone Star Watershed & Biome Field Station, students work through four missions on biomes, ecosystems, and energy flow; population dynamics and ecological succession; water, soil, air quality, and pollution; and energy, sustainability, and environmental policy. They answer 16 original multiple-choice questions and complete a synthesis challenge. Aligned to Environmental Systems TEKS (19 TAC §112.50, adopted 2021). 62 pages & slides (32 printable PDF pages + 30 PowerPoint slides).',
+    price: '$4.99',
+    category: 'vault',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '19043280',
+    href: `${TPT}/High-School-Texas-Science-Escape-Room-4-Pack-Bundle-Bio-Chem-Physics-IPC-19043280`,
+    image: '/images/covers/tpt-19043280-cover-acc320f0.jpg',
+    title: 'High School Texas Science Escape Room 4-Pack Bundle | Bio, Chem, Physics & IPC',
+    description:
+      'Four complete Texas TEKS science escape rooms for grades 9–12: Biology, Chemistry, Physics, and Integrated Physics and Chemistry. Aligned to Texas Science TEKS (19 TAC §112.42–§112.45). Includes 246 pages & slides (126 printable PDF pages + 120 PowerPoint slides). Bought separately the four escape rooms are $19.96.',
+    price: '$13.99',
+    originalPrice: '$19.96',
+    category: 'vault',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '19043401',
+    href: `${TPT}/6th-Grade-Texas-STAAR-Math-Escape-Room-Geometry-Area-Data-Financial-Lit-19043401`,
+    image: '/images/covers/tpt-19043401-cover-0d25de60.jpg',
+    title: '6th Grade Texas STAAR Math Escape Room | Geometry, Area, Data & Financial Lit',
+    description:
+      '6th Grade Texas STAAR Math escape room: in The Lone Star Civic Design & Treasury Lab, students investigate four stations covering area and volume; the coordinate plane and polygons; data displays and measures of center and spread; and personal financial literacy. They solve 16 original STAAR-style multiple-choice questions and complete a final synthesis challenge. Aligned to Grade 6 Math TEKS (19 TAC §111.26). 62 pages & slides (32 printable PDF pages + 30 PowerPoint slides).',
+    price: '$4.99',
+    category: 'vault',
+    coverAspect: '1:1',
     featured: true,
   },
   {
@@ -827,6 +879,18 @@ export const TPT_LISTINGS: TptListing[] = [
       'Quick-reference study and practice kit for Texas teacher candidates preparing for all five subtests of the TExES Core Subjects EC-6 (391) exam. Organizes every official subtest blueprint (901–905) into 2-page cheat sheets, with 50 original multiple-choice practice questions (10 per subtest) and complete teaching rationales. Includes a 12-page exam blueprint and cheat sheets PDF, 15 pages of practice questions and a recording sheet, a 12-page answer key with rationales, and a 38-slide PowerPoint study and drill deck. 77 pages & slides. Independent study resource; not affiliated with TEA or Pearson / NES.',
     price: '$9.99',
     category: 'classroom',
+    featured: true,
+  },
+  {
+    id: '19043363',
+    href: `${TPT}/TExES-Music-EC-12-177-Exam-Prep-Pack-Study-Guide-Practice-Test-PPTX-19043363`,
+    image: '/images/covers/tpt-19043363-cover-26b54633.jpg',
+    title: 'TExES Music EC-12 (177) Exam Prep Pack | Study Guide, Practice Test & PPTX',
+    description:
+      'Original Teach4 Texas exam prep pack for the TExES Music EC-12 (177) exam, based on the Pearson TX NESINC Exam 177 framework and aligned to Texas Fine Arts Music TEKS (19 TAC Chapter 117). Covers 5 domains and 12 competencies, including listening, music theory and composition, music history and culture, classroom performance, and music education. Includes a study guide, practice questions, and flashcards. 86 pages & slides (56 printable PDF pages + 30 PowerPoint slides). Independent study resource; not affiliated with TEA, SBEC, or Pearson.',
+    price: '$9.99',
+    category: 'classroom',
+    coverAspect: '1:1',
     featured: true,
   },
   {

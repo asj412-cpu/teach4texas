@@ -51,7 +51,7 @@ const ids = [...catalog.matchAll(/id:\s*'(\d+)'/g)].map((m) => m[1]);
 const uniqueHrefs = new Set(hrefs);
 const uniqueIds = new Set(ids);
 
-if (hrefs.length !== 97) failures.push(`Expected exactly 97 live TPT hrefs, found ${hrefs.length}`);
+if (hrefs.length !== 102) failures.push(`Expected exactly 102 live TPT hrefs, found ${hrefs.length}`);
 if (uniqueHrefs.size !== hrefs.length) failures.push('Duplicate TPT hrefs in catalog');
 if (uniqueIds.size !== ids.length) failures.push('Duplicate TPT ids in catalog');
 if (hrefs.some((h) => !h.includes('/Product/'))) failures.push('Catalog href is not a product URL');
@@ -107,6 +107,11 @@ const requiredIds = [
   '18949276', // STAAR Revising & Editing Practice Passages & Task Cards | Grades 3-5
   '18948777', // Women's History Month Reading Escape Room | Grades 3–5 STAAR RLA Print + Digital
   '18948422', // TExES Core Subjects EC-6 (391) Study & Practice Kit | 5 Subtests Print + PPTX
+  '19043592', // TExES Fine Arts EC-12 2-Exam Bundle | Art (178) & Music (177) Exam Prep Packs
+  '19043647', // Middle School Texas STAAR Math Escape Room 3-Pack | Geometry, Data & Probability
+  '19043775', // High School Forensic Science Escape Room | Texas TEKS 130.339 DNA & Evidence
+  '19043837', // High School Anatomy & Physiology Escape Room | Texas TEKS 130.224 Body Systems
+  '19043885', // TExES Health EC-12 (257) Exam Prep Pack | Study Guide, Practice Test & PPTX
   '17493690', // RACE posters
   '15602263', // TIA Portfolio Guide & Evidence Kit (LIVE; replaces unpublished 17493754)
   '17696158', // Texas Grade 3 Morning Work 4 Weeks TEKS Warmups Print + Easel

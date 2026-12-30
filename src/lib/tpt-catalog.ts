@@ -14,6 +14,8 @@ export type TptListing = {
   category: TptCategory;
   /** Real product preview screenshot (site path), when we have one. Never a mockup. */
   image?: string;
+  /** Cover image aspect ratio: '4:5' (800x1000, default) or '1:1' (800x800, square TPT covers). */
+  coverAspect?: '4:5' | '1:1';
   featured?: boolean;
   /** Live Pinterest pin URL for this listing; Pin It links here instead of the create-pin button. */
   pin?: string;
@@ -337,6 +339,56 @@ export const TPT_LISTINGS: TptListing[] = [
       "No-prep Women's History Month reading comprehension escape room for Grades 3–5: student historians explore the Hall of Texas & American Trailblazers across 4 original, historically verified biographical stations on Barbara Jordan, Ellen Ochoa, Bessie Coleman, and Clara Barton. Students cite text evidence on 16 STAAR-style multiple-choice questions to crack 4 Station Lock Codes and unlock the Final Master Vault Code. Includes a 7-page teacher guide and answer key, 14 pages of student printables in color and ink-saver black and white, and a 36-slide PowerPoint deck. 57 pages & slides.",
     price: '$4.99',
     category: 'vault',
+    featured: true,
+  },
+  {
+    id: '19043592',
+    href: `${TPT}/TExES-Fine-Arts-EC-12-2-Exam-Bundle-Art-178-Music-177-Exam-Prep-Packs-19043592`,
+    image: '/images/covers/tpt-19043592-cover-70111df8.jpg',
+    title: 'TExES Fine Arts EC-12 2-Exam Bundle | Art (178) & Music (177) Exam Prep Packs',
+    description:
+      'Two complete TExES EC-12 exam prep packs for Art (178) and Music (177), following the Pearson TX NESINC exam frameworks and aligned to Texas Fine Arts TEKS (19 TAC Chapter 117). Includes 176 pages & slides (116 printable PDF pages + 60 PowerPoint slides). Bought separately the two exam prep packs are $19.98. Independent study resource; not affiliated with TEA, SBEC, or Pearson.',
+    price: '$14.99',
+    originalPrice: '$19.98',
+    category: 'classroom',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '19043647',
+    href: `${TPT}/Middle-School-Texas-STAAR-Math-Escape-Room-3-Pack-Geometry-Data-Probability-19043647`,
+    image: '/images/covers/tpt-19043647-cover-08a2c979.jpg',
+    title: 'Middle School Texas STAAR Math Escape Room 3-Pack | Geometry, Data & Probability',
+    description:
+      'Three complete Texas STAAR Math escape rooms for grades 6–8: Grade 6 Geometry, Area, Data & Financial Lit; Grade 7 Probability, Box Plots & Data; and Grade 8 Volume, Surface Area & Scatterplots. Aligned to Texas Math TEKS (19 TAC §111.26–§111.28). Includes 186 pages & slides (96 printable PDF pages + 90 PowerPoint slides). Bought separately the three escape rooms are $14.97.',
+    price: '$10.99',
+    originalPrice: '$14.97',
+    category: 'vault',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '19043775',
+    href: `${TPT}/High-School-Forensic-Science-Escape-Room-Texas-TEKS-130339-DNA-Evidence-19043775`,
+    image: '/images/covers/tpt-19043775-cover-59eb36f1.jpg',
+    title: 'High School Forensic Science Escape Room | Texas TEKS 130.339 DNA & Evidence',
+    description:
+      'High school Forensic Science escape room for grades 9–12. In The Lone Star Museum Artifact Theft & Crime Lab, students work through four missions on crime scene processing and chain of custody; fingerprints and impression evidence; trace evidence; and DNA profiling and forensic toxicology. They solve 16 original multiple-choice questions and complete a final forensic lab report synthesis challenge. Aligned to Forensic Science TEKS (19 TAC §130.339). 62 pages & slides (32 printable PDF pages + 30 PowerPoint slides).',
+    price: '$4.99',
+    category: 'vault',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '19043837',
+    href: `${TPT}/High-School-Anatomy-Physiology-Escape-Room-Texas-TEKS-130224-Body-Systems-19043837`,
+    image: '/images/covers/tpt-19043837-cover-9aa01f38.jpg',
+    title: 'High School Anatomy & Physiology Escape Room | Texas TEKS 130.224 Body Systems',
+    description:
+      'High school Anatomy and Physiology escape room for grades 9–12. In The Lone Star Clinical Diagnostics & Physiology Lab, students investigate four clinical lab stations covering anatomical terminology and homeostasis; the skeletal, muscular, and integumentary systems; the cardiovascular, respiratory, and immune systems; and nervous, endocrine, digestive, and renal regulation. They solve 16 original multiple-choice questions and complete a final clinical synthesis challenge. Aligned to Anatomy and Physiology TEKS (19 TAC §130.224). 62 pages & slides (32 printable PDF pages + 30 PowerPoint slides).',
+    price: '$4.99',
+    category: 'vault',
+    coverAspect: '1:1',
     featured: true,
   },
   {
@@ -827,6 +879,18 @@ export const TPT_LISTINGS: TptListing[] = [
       'Quick-reference study and practice kit for Texas teacher candidates preparing for all five subtests of the TExES Core Subjects EC-6 (391) exam. Organizes every official subtest blueprint (901–905) into 2-page cheat sheets, with 50 original multiple-choice practice questions (10 per subtest) and complete teaching rationales. Includes a 12-page exam blueprint and cheat sheets PDF, 15 pages of practice questions and a recording sheet, a 12-page answer key with rationales, and a 38-slide PowerPoint study and drill deck. 77 pages & slides. Independent study resource; not affiliated with TEA or Pearson / NES.',
     price: '$9.99',
     category: 'classroom',
+    featured: true,
+  },
+  {
+    id: '19043885',
+    href: `${TPT}/TExES-Health-EC-12-257-Exam-Prep-Pack-Study-Guide-Practice-Test-PPTX-19043885`,
+    image: '/images/covers/tpt-19043885-cover-b60ae4c7.jpg',
+    title: 'TExES Health EC-12 (257) Exam Prep Pack | Study Guide, Practice Test & PPTX',
+    description:
+      'Original Teach4 Texas exam prep pack for the TExES Health EC-12 (257) exam, based on the Pearson TX NESINC Exam 257 framework and aligned to Texas Health Education TEKS (19 TAC Chapter 115). Covers 5 domains and 13 competencies. Includes a study guide and domain study notes. 88 pages & slides (58 printable PDF pages + 30 PowerPoint slides). Independent study resource; not affiliated with TEA, SBEC, or Pearson.',
+    price: '$9.99',
+    category: 'classroom',
+    coverAspect: '1:1',
     featured: true,
   },
   {

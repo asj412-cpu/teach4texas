@@ -14,6 +14,8 @@ export type TptListing = {
   category: TptCategory;
   /** Real product preview screenshot (site path), when we have one. Never a mockup. */
   image?: string;
+  /** Cover image aspect ratio: '4:5' (800x1000, default) or '1:1' (800x800, square TPT covers). */
+  coverAspect?: '4:5' | '1:1';
   featured?: boolean;
   /** Live Pinterest pin URL for this listing; Pin It links here instead of the create-pin button. */
   pin?: string;
@@ -337,6 +339,43 @@ export const TPT_LISTINGS: TptListing[] = [
       "No-prep Women's History Month reading comprehension escape room for Grades 3–5: student historians explore the Hall of Texas & American Trailblazers across 4 original, historically verified biographical stations on Barbara Jordan, Ellen Ochoa, Bessie Coleman, and Clara Barton. Students cite text evidence on 16 STAAR-style multiple-choice questions to crack 4 Station Lock Codes and unlock the Final Master Vault Code. Includes a 7-page teacher guide and answer key, 14 pages of student printables in color and ink-saver black and white, and a 36-slide PowerPoint deck. 57 pages & slides.",
     price: '$4.99',
     category: 'vault',
+    featured: true,
+  },
+  {
+    id: '19041408',
+    href: `${TPT}/2nd-Grade-Texas-TEKS-Math-Reading-RLA-Escape-Room-2-Pack-Bundle-19041408`,
+    image: '/images/covers/tpt-19041408-cover-b277756f.jpg',
+    title: '2nd Grade Texas TEKS Math & Reading RLA Escape Room 2-Pack Bundle',
+    description:
+      'Two complete 2nd grade Texas TEKS escape rooms for Math and Reading RLA in one bundle. Students work through 8 painted stations and solve 32 original questions on place value, regrouping, money, time, measurement, phonics, comprehension, and grammar. Includes 124 pages & slides (64 printable PDF pages + 60 PowerPoint slides). Bought separately the two escape rooms are $9.98.',
+    price: '$7.99',
+    originalPrice: '$9.98',
+    category: 'vault',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '19041541',
+    href: `${TPT}/1st-Grade-Texas-TEKS-Reading-RLA-Escape-Room-Phonics-Decoding-Grammar-19041541`,
+    image: '/images/covers/tpt-19041541-cover-adebf3e1.jpg',
+    title: '1st Grade Texas TEKS Reading RLA Escape Room | Phonics, Decoding & Grammar',
+    description:
+      '1st grade reading escape room: in The Lone Star Reading Ranch, Ranch Hands work through four painted ranch missions on phonics, decoding, comprehension, and grammar to solve 16 original multiple-choice questions. Each mission reveals a lock word, and the four lock words lead to the Master Ranch Code. Aligned to Grade 1 ELAR TEKS (19 TAC §110.3). 62 pages & slides (32 printable PDF pages + 30 PowerPoint slides).',
+    price: '$4.99',
+    category: 'vault',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '19041594',
+    href: `${TPT}/High-School-Texas-World-History-Escape-Room-TEKS-11342-Review-Game-19041594`,
+    image: '/images/covers/tpt-19041594-cover-a67674b3.jpg',
+    title: 'High School Texas World History Escape Room | TEKS 113.42 Review Game',
+    description:
+      'High school World History escape room for grades 9–12. In The Grand Archives of World History, students work through four missions spanning all six official Texas periodization eras, from 8000 BC to the present. They read adapted source excerpts, timelines, and data tables, answer 16 original multiple-choice questions, and complete a synthesis challenge. Aligned to the 2022-adopted World History Studies TEKS (19 TAC §113.42). 62 pages & slides (32 printable PDF pages + 30 PowerPoint slides).',
+    price: '$4.99',
+    category: 'vault',
+    coverAspect: '1:1',
     featured: true,
   },
   {
@@ -827,6 +866,31 @@ export const TPT_LISTINGS: TptListing[] = [
       'Quick-reference study and practice kit for Texas teacher candidates preparing for all five subtests of the TExES Core Subjects EC-6 (391) exam. Organizes every official subtest blueprint (901–905) into 2-page cheat sheets, with 50 original multiple-choice practice questions (10 per subtest) and complete teaching rationales. Includes a 12-page exam blueprint and cheat sheets PDF, 15 pages of practice questions and a recording sheet, a 12-page answer key with rationales, and a 38-slide PowerPoint study and drill deck. 77 pages & slides. Independent study resource; not affiliated with TEA or Pearson / NES.',
     price: '$9.99',
     category: 'classroom',
+    featured: true,
+  },
+  {
+    id: '19041460',
+    href: `${TPT}/TExES-Grades-4-8-All-Subjects-4-Exam-Mega-Bundle-115-116-217-118-19041460`,
+    image: '/images/covers/tpt-19041460-cover-368807ca.jpg',
+    title: 'TExES Grades 4-8 All-Subjects 4-Exam Mega Bundle | 115, 116, 217 & 118',
+    description:
+      'Bundle for four Texas teacher certification exams: TExES Mathematics 4-8 (115), Science 4-8 (116), English Language Arts and Reading 4-8 (217), and Social Studies 4-8 (118). All four complete packs include 369 pages & slides (249 printable PDF pages + 120 PowerPoint slides), 206 original selected-response questions, 2 ELAR constructed-response prompts, 120 flashcards, and 12 Math domain drill cards. Bought separately the four packs are $39.96. Independent study resource; not affiliated with TEA or Pearson.',
+    price: '$27.99',
+    originalPrice: '$39.96',
+    category: 'classroom',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '19041666',
+    href: `${TPT}/TExES-School-Counselor-EC-12-252-Exam-Prep-CR-Pack-PrintPPTX-19041666`,
+    image: '/images/covers/tpt-19041666-cover-942e8174.jpg',
+    title: 'TExES School Counselor EC-12 (252) Exam Prep & CR Pack | Print+PPTX',
+    description:
+      'Original Teach4 Texas exam prep and constructed-response pack for the TExES School Counselor EC-12 (252) exam, based on the Pearson TX NESINC Exam 252 framework and 19 TAC §239.15. Covers all 4 domains and 10 competencies, with 48 selected-response practice questions, 3 constructed-response case studies, and 40 flashcards. Includes 97 pages & slides (67 printable PDF pages + 30 PowerPoint slides). Independent study resource; not affiliated with TEA or Pearson.',
+    price: '$9.99',
+    category: 'classroom',
+    coverAspect: '1:1',
     featured: true,
   },
   {

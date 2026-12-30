@@ -51,7 +51,7 @@ const ids = [...catalog.matchAll(/id:\s*'(\d+)'/g)].map((m) => m[1]);
 const uniqueHrefs = new Set(hrefs);
 const uniqueIds = new Set(ids);
 
-if (hrefs.length !== 97) failures.push(`Expected exactly 97 live TPT hrefs, found ${hrefs.length}`);
+if (hrefs.length !== 102) failures.push(`Expected exactly 102 live TPT hrefs, found ${hrefs.length}`);
 if (uniqueHrefs.size !== hrefs.length) failures.push('Duplicate TPT hrefs in catalog');
 if (uniqueIds.size !== ids.length) failures.push('Duplicate TPT ids in catalog');
 if (hrefs.some((h) => !h.includes('/Product/'))) failures.push('Catalog href is not a product URL');
@@ -107,6 +107,11 @@ const requiredIds = [
   '18949276', // STAAR Revising & Editing Practice Passages & Task Cards | Grades 3-5
   '18948777', // Women's History Month Reading Escape Room | Grades 3–5 STAAR RLA Print + Digital
   '18948422', // TExES Core Subjects EC-6 (391) Study & Practice Kit | 5 Subtests Print + PPTX
+  '19042732', // High School Texas World History & World Geography Escape Room 2-Pack Bundle
+  '19042791', // K-2 Texas TEKS Math & Reading RLA Escape Room 6-Pack Mega Bundle | K, 1st & 2nd
+  '19042880', // High School Texas IPC Escape Room | TEKS 112.44 Physics & Chemistry Review
+  '19042914', // TExES Art EC-12 (178) Exam Prep Pack | Study Guide, Practice Test & PPTX
+  '19042832', // 8th Grade Texas STAAR Math Escape Room | Volume, Surface Area & Scatterplots
   '17493690', // RACE posters
   '15602263', // TIA Portfolio Guide & Evidence Kit (LIVE; replaces unpublished 17493754)
   '17696158', // Texas Grade 3 Morning Work 4 Weeks TEKS Warmups Print + Easel

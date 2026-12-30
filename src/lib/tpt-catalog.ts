@@ -14,6 +14,8 @@ export type TptListing = {
   category: TptCategory;
   /** Real product preview screenshot (site path), when we have one. Never a mockup. */
   image?: string;
+  /** Cover image aspect ratio: '4:5' (800x1000, default) or '1:1' (800x800, square TPT covers). */
+  coverAspect?: '4:5' | '1:1';
   featured?: boolean;
   /** Live Pinterest pin URL for this listing; Pin It links here instead of the create-pin button. */
   pin?: string;
@@ -337,6 +339,56 @@ export const TPT_LISTINGS: TptListing[] = [
       "No-prep Women's History Month reading comprehension escape room for Grades 3–5: student historians explore the Hall of Texas & American Trailblazers across 4 original, historically verified biographical stations on Barbara Jordan, Ellen Ochoa, Bessie Coleman, and Clara Barton. Students cite text evidence on 16 STAAR-style multiple-choice questions to crack 4 Station Lock Codes and unlock the Final Master Vault Code. Includes a 7-page teacher guide and answer key, 14 pages of student printables in color and ink-saver black and white, and a 36-slide PowerPoint deck. 57 pages & slides.",
     price: '$4.99',
     category: 'vault',
+    featured: true,
+  },
+  {
+    id: '19042732',
+    href: `${TPT}/High-School-Texas-World-History-World-Geography-Escape-Room-2-Pack-Bundle-19042732`,
+    image: '/images/covers/tpt-19042732-cover-d673b09e.jpg',
+    title: 'High School Texas World History & World Geography Escape Room 2-Pack Bundle',
+    description:
+      'Two complete Texas TEKS escape rooms for high school World History and World Geography, grades 9–12. Students complete 8 painted missions, answer 32 original multiple-choice questions, and respond to two synthesis challenges. Aligned to Texas TEKS (19 TAC §113.42 and §113.43(d)). Includes 124 pages & slides (64 printable PDF pages + 60 PowerPoint slides). Bought separately the two escape rooms are $9.98.',
+    price: '$7.99',
+    originalPrice: '$9.98',
+    category: 'vault',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '19042791',
+    href: `${TPT}/K-2-Texas-TEKS-Math-Reading-RLA-Escape-Room-6-Pack-Mega-Bundle-K-1st-2nd-19042791`,
+    image: '/images/covers/tpt-19042791-cover-a98f51b6.jpg',
+    title: 'K-2 Texas TEKS Math & Reading RLA Escape Room 6-Pack Mega Bundle | K, 1st & 2nd',
+    description:
+      'Six complete Texas TEKS escape rooms for Math and Reading RLA in Kindergarten, 1st Grade, and 2nd Grade. Students work through 24 stations and missions and solve 96 original questions. Aligned to K–2 Math and ELAR TEKS (19 TAC §111.2–§111.4 and §110.2–§110.4). Includes 372 pages & slides (192 printable PDF pages + 180 PowerPoint slides). Bought separately the six escape rooms are $29.94.',
+    price: '$19.99',
+    originalPrice: '$29.94',
+    category: 'vault',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '19042880',
+    href: `${TPT}/High-School-Texas-IPC-Escape-Room-TEKS-11244-Physics-Chemistry-Review-19042880`,
+    image: '/images/covers/tpt-19042880-cover-fa990577.jpg',
+    title: 'High School Texas IPC Escape Room | TEKS 112.44 Physics & Chemistry Review',
+    description:
+      'High school Integrated Physics and Chemistry escape room for grades 9–12. In The Lone Star Matter & Motion Lab, students work through four missions on motion and forces; energy, waves, and electricity; properties of matter and the periodic table; and chemical reactions, solutions, and nuclear energy. They answer 16 original multiple-choice questions and complete a synthesis challenge. Aligned to IPC TEKS (19 TAC §112.44, adopted 2020). 62 pages & slides (32 printable PDF pages + 30 PowerPoint slides).',
+    price: '$4.99',
+    category: 'vault',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '19042832',
+    href: `${TPT}/8th-Grade-Texas-STAAR-Math-Escape-Room-Volume-Surface-Area-Scatterplots-19042832`,
+    image: '/images/covers/tpt-19042832-cover-c7c09291.jpg',
+    title: '8th Grade Texas STAAR Math Escape Room | Volume, Surface Area & Scatterplots',
+    description:
+      '8th Grade Texas STAAR Math escape room: in The Lone Star Architecture & Finance Studio, students investigate four stations covering volume of cylinders, cones, and spheres; lateral and total surface area; scatterplots, trend lines, and mean absolute deviation; and simple and compound interest. They solve 16 original STAAR-style multiple-choice questions and complete a final synthesis challenge. Aligned to Grade 8 Math TEKS (19 TAC §111.28). 62 pages & slides (32 printable PDF pages + 30 PowerPoint slides).',
+    price: '$4.99',
+    category: 'vault',
+    coverAspect: '1:1',
     featured: true,
   },
   {
@@ -827,6 +879,18 @@ export const TPT_LISTINGS: TptListing[] = [
       'Quick-reference study and practice kit for Texas teacher candidates preparing for all five subtests of the TExES Core Subjects EC-6 (391) exam. Organizes every official subtest blueprint (901–905) into 2-page cheat sheets, with 50 original multiple-choice practice questions (10 per subtest) and complete teaching rationales. Includes a 12-page exam blueprint and cheat sheets PDF, 15 pages of practice questions and a recording sheet, a 12-page answer key with rationales, and a 38-slide PowerPoint study and drill deck. 77 pages & slides. Independent study resource; not affiliated with TEA or Pearson / NES.',
     price: '$9.99',
     category: 'classroom',
+    featured: true,
+  },
+  {
+    id: '19042914',
+    href: `${TPT}/TExES-Art-EC-12-178-Exam-Prep-Pack-Study-Guide-Practice-Test-PPTX-19042914`,
+    image: '/images/covers/tpt-19042914-cover-2f65b4cb.jpg',
+    title: 'TExES Art EC-12 (178) Exam Prep Pack | Study Guide, Practice Test & PPTX',
+    description:
+      'Original Teach4 Texas exam prep pack for the TExES Art EC-12 (178) exam, based on the Pearson TX NESINC Exam 178 framework and aligned to Texas Fine Arts TEKS (19 TAC Chapter 117). Covers all 4 domains and 22 competencies, with a study guide, 48 original selected-response questions, 3 applied art critique case prompts, and 40 flashcards. Includes 90 pages & slides (60 printable PDF pages + 30 PowerPoint slides). Independent study resource; not affiliated with TEA, SBEC, or Pearson.',
+    price: '$9.99',
+    category: 'classroom',
+    coverAspect: '1:1',
     featured: true,
   },
   {

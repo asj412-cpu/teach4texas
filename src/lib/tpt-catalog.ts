@@ -14,6 +14,8 @@ export type TptListing = {
   category: TptCategory;
   /** Real product preview screenshot (site path), when we have one. Never a mockup. */
   image?: string;
+  /** Cover image aspect ratio: '4:5' (800x1000, default) or '1:1' (800x800, square TPT covers). */
+  coverAspect?: '4:5' | '1:1';
   featured?: boolean;
   /** Live Pinterest pin URL for this listing; Pin It links here instead of the create-pin button. */
   pin?: string;
@@ -337,6 +339,56 @@ export const TPT_LISTINGS: TptListing[] = [
       "No-prep Women's History Month reading comprehension escape room for Grades 3–5: student historians explore the Hall of Texas & American Trailblazers across 4 original, historically verified biographical stations on Barbara Jordan, Ellen Ochoa, Bessie Coleman, and Clara Barton. Students cite text evidence on 16 STAAR-style multiple-choice questions to crack 4 Station Lock Codes and unlock the Final Master Vault Code. Includes a 7-page teacher guide and answer key, 14 pages of student printables in color and ink-saver black and white, and a 36-slide PowerPoint deck. 57 pages & slides.",
     price: '$4.99',
     category: 'vault',
+    featured: true,
+  },
+  {
+    id: '19042260',
+    href: `${TPT}/Kindergarten-Texas-TEKS-Math-Reading-RLA-Escape-Room-2-Pack-Bundle-19042260`,
+    image: '/images/covers/tpt-19042260-cover-a74f7675.jpg',
+    title: 'Kindergarten Texas TEKS Math & Reading RLA Escape Room 2-Pack Bundle',
+    description:
+      'Two complete Kindergarten Texas TEKS escape rooms for Math and Reading RLA in one bundle. Students work through 8 painted stations and missions and solve 32 original questions on counting, comparing, shapes, joining and separating, letter sounds, rhyming, decoding, and comprehension. Aligned to Kindergarten TEKS (19 TAC §111.2 and §110.2). Includes 124 pages & slides (64 printable PDF pages + 60 PowerPoint slides). Bought separately the two escape rooms are $9.98.',
+    price: '$7.99',
+    originalPrice: '$9.98',
+    category: 'vault',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '19042294',
+    href: `${TPT}/K-2-Texas-TEKS-Reading-RLA-Escape-Room-3-Pack-Bundle-K-1st-2nd-Grade-19042294`,
+    image: '/images/covers/tpt-19042294-cover-f868a591.jpg',
+    title: 'K-2 Texas TEKS Reading RLA Escape Room 3-Pack Bundle | K, 1st & 2nd Grade',
+    description:
+      'Three complete Texas TEKS Reading RLA escape rooms for Kindergarten, 1st Grade, and 2nd Grade in one bundle. Students work through 12 missions and reading stations and solve 48 original questions on phonics, decoding, comprehension, and grammar. Aligned to K–2 ELAR TEKS (19 TAC §110.2, §110.3, and §110.4). Includes 186 pages & slides (96 printable PDF pages + 90 PowerPoint slides). Bought separately the three escape rooms are $14.97.',
+    price: '$10.99',
+    originalPrice: '$14.97',
+    category: 'vault',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '19042344',
+    href: `${TPT}/High-School-Texas-Physics-Escape-Room-TEKS-11245-Motion-Energy-Circuits-19042344`,
+    image: '/images/covers/tpt-19042344-cover-0d63dfd7.jpg',
+    title: 'High School Texas Physics Escape Room | TEKS 112.45 Motion, Energy & Circuits',
+    description:
+      'High school Physics escape room for grades 9–12. In The Lone Star Physics Lab & Launchpad, students work through four missions on kinematics, Newton\'s laws and gravitation, work, energy, and momentum, and waves and electric circuits. They read telemetry logs, lab notes, graphs, and diagrams, answer 16 original multiple-choice questions, and complete a synthesis challenge. Aligned to Physics TEKS (19 TAC §112.45, adopted 2020). 62 pages & slides (32 printable PDF pages + 30 PowerPoint slides).',
+    price: '$4.99',
+    category: 'vault',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '19042386',
+    href: `${TPT}/7th-Grade-Texas-STAAR-Math-Escape-Room-Probability-Box-Plots-Data-TEKS-19042386`,
+    image: '/images/covers/tpt-19042386-cover-617791fd.jpg',
+    title: '7th Grade Texas STAAR Math Escape Room | Probability, Box Plots & Data TEKS',
+    description:
+      '7th Grade Texas STAAR Math escape room: in The Lone Star Data Observatory, students investigate four Texas field stations covering simple and complementary probability, compound probability and tree diagrams, comparative box plots and dot plots, and random samples and population inferences. They answer 16 original STAAR-style multiple-choice questions and complete a final data synthesis challenge. Aligned to Grade 7 Math TEKS (19 TAC §111.27). 62 pages & slides (32 printable PDF pages + 30 PowerPoint slides).',
+    price: '$4.99',
+    category: 'vault',
+    coverAspect: '1:1',
     featured: true,
   },
   {
@@ -827,6 +879,18 @@ export const TPT_LISTINGS: TptListing[] = [
       'Quick-reference study and practice kit for Texas teacher candidates preparing for all five subtests of the TExES Core Subjects EC-6 (391) exam. Organizes every official subtest blueprint (901–905) into 2-page cheat sheets, with 50 original multiple-choice practice questions (10 per subtest) and complete teaching rationales. Includes a 12-page exam blueprint and cheat sheets PDF, 15 pages of practice questions and a recording sheet, a 12-page answer key with rationales, and a 38-slide PowerPoint study and drill deck. 77 pages & slides. Independent study resource; not affiliated with TEA or Pearson / NES.',
     price: '$9.99',
     category: 'classroom',
+    featured: true,
+  },
+  {
+    id: '19042498',
+    href: `${TPT}/TExES-Educational-Diagnostician-EC-12-253-Exam-Prep-CR-Pack-PrintPPTX-19042498`,
+    image: '/images/covers/tpt-19042498-cover-f1ce8c35.jpg',
+    title: 'TExES Educational Diagnostician EC-12 (253) Exam Prep & CR Pack | Print+PPTX',
+    description:
+      'Original Teach4 Texas exam prep and constructed-response pack for the TExES Educational Diagnostician EC–12 (253) exam, based on the Pearson TX NESINC Exam 253 framework (19 TAC §239.80–§239.86). Covers all 4 domains and 8 competencies (001–008), with 48 scenario-based selected-response questions, 3 multi-exhibit constructed-response case studies, and 40 flashcards. Includes 97 pages & slides (67 printable PDF pages + 30 PowerPoint slides). Independent study resource; not affiliated with TEA or Pearson.',
+    price: '$9.99',
+    category: 'classroom',
+    coverAspect: '1:1',
     featured: true,
   },
   {

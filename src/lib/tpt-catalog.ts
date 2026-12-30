@@ -14,6 +14,8 @@ export type TptListing = {
   category: TptCategory;
   /** Real product preview screenshot (site path), when we have one. Never a mockup. */
   image?: string;
+  /** Cover image aspect ratio: '4:5' (800x1000, default) or '1:1' (800x800, square TPT covers). */
+  coverAspect?: '4:5' | '1:1';
   featured?: boolean;
   /** Live Pinterest pin URL for this listing; Pin It links here instead of the create-pin button. */
   pin?: string;
@@ -337,6 +339,43 @@ export const TPT_LISTINGS: TptListing[] = [
       "No-prep Women's History Month reading comprehension escape room for Grades 3–5: student historians explore the Hall of Texas & American Trailblazers across 4 original, historically verified biographical stations on Barbara Jordan, Ellen Ochoa, Bessie Coleman, and Clara Barton. Students cite text evidence on 16 STAAR-style multiple-choice questions to crack 4 Station Lock Codes and unlock the Final Master Vault Code. Includes a 7-page teacher guide and answer key, 14 pages of student printables in color and ink-saver black and white, and a 36-slide PowerPoint deck. 57 pages & slides.",
     price: '$4.99',
     category: 'vault',
+    featured: true,
+  },
+  {
+    id: '19041888',
+    href: `${TPT}/1st-Grade-Texas-TEKS-Math-Reading-RLA-Escape-Room-2-Pack-Bundle-19041888`,
+    image: '/images/covers/tpt-19041888-cover-dc377371.jpg',
+    title: '1st Grade Texas TEKS Math & Reading RLA Escape Room 2-Pack Bundle',
+    description:
+      'Two complete 1st grade Texas TEKS escape rooms for Math and Reading RLA in one bundle. Students work through 8 painted stations and solve 32 original questions on place value, addition and subtraction, coins, time, measurement, phonics, decoding, comprehension, and grammar. Includes 124 pages & slides (64 printable PDF pages + 60 PowerPoint slides). Bought separately the two escape rooms are $9.98.',
+    price: '$7.99',
+    originalPrice: '$9.98',
+    category: 'vault',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '19041968',
+    href: `${TPT}/Kindergarten-Texas-TEKS-Reading-RLA-Escape-Room-Letter-Sounds-Rhyming-19041968`,
+    image: '/images/covers/tpt-19041968-cover-95fcddec.jpg',
+    title: 'Kindergarten Texas TEKS Reading RLA Escape Room | Letter Sounds & Rhyming',
+    description:
+      'Kindergarten reading escape room: in The Bluebonnet Alphabet Meadow, Campers work through four painted meadow missions on letter sounds, rhyming, decoding, comprehension, and print concepts to solve 16 original multiple-choice questions. Each mission reveals a lock word, and the four lock words lead to the Master Meadow Code. Aligned to Kindergarten ELAR TEKS (19 TAC §110.2). 62 pages & slides (32 printable PDF pages + 30 PowerPoint slides).',
+    price: '$4.99',
+    category: 'vault',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '19042053',
+    href: `${TPT}/High-School-Texas-World-Geography-Escape-Room-TEKS-11343-Review-Game-19042053`,
+    image: '/images/covers/tpt-19042053-cover-ef2640b1.jpg',
+    title: 'High School Texas World Geography Escape Room | TEKS 113.43 Review Game',
+    description:
+      'High school World Geography escape room for grades 9–12. In The Global Cartographer\'s Atlas, students work through four missions on physical geography, culture and regions, population and cities, and economic, political, and environmental geography. They read field notes, map notes, and data tables, answer 16 original multiple-choice questions, and complete a synthesis challenge. Aligned to World Geography Studies TEKS (19 TAC §113.43(d)). 62 pages & slides (32 printable PDF pages + 30 PowerPoint slides).',
+    price: '$4.99',
+    category: 'vault',
+    coverAspect: '1:1',
     featured: true,
   },
   {
@@ -827,6 +866,31 @@ export const TPT_LISTINGS: TptListing[] = [
       'Quick-reference study and practice kit for Texas teacher candidates preparing for all five subtests of the TExES Core Subjects EC-6 (391) exam. Organizes every official subtest blueprint (901–905) into 2-page cheat sheets, with 50 original multiple-choice practice questions (10 per subtest) and complete teaching rationales. Includes a 12-page exam blueprint and cheat sheets PDF, 15 pages of practice questions and a recording sheet, a 12-page answer key with rationales, and a 38-slide PowerPoint study and drill deck. 77 pages & slides. Independent study resource; not affiliated with TEA or Pearson / NES.',
     price: '$9.99',
     category: 'classroom',
+    featured: true,
+  },
+  {
+    id: '19042014',
+    href: `${TPT}/TExES-Principal-268-School-Counselor-252-2-Exam-Bundle-PrintPPTX-19042014`,
+    image: '/images/covers/tpt-19042014-cover-fecb4ba7.jpg',
+    title: 'TExES Principal 268 & School Counselor 252 2-Exam Bundle | Print+PPTX',
+    description:
+      'Bundle for two Texas educator certification exams: TExES Principal as Instructional Leader (268), aligned to 19 TAC §241.15, and TExES School Counselor EC-12 (252), aligned to 19 TAC §239.15. Both complete packs cover 10 domains and 21 competencies and include 210 pages & slides (150 printable PDF pages + 60 PowerPoint slides), 96 original selected-response questions, 7 constructed-response case studies, and 80 flashcards. Bought separately the two packs are $19.98. Independent study resource; not affiliated with TEA or Pearson.',
+    price: '$14.99',
+    originalPrice: '$19.98',
+    category: 'classroom',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '19042105',
+    href: `${TPT}/TExES-Physical-Education-EC-12-258-Exam-Prep-CR-Pack-PrintPPTX-19042105`,
+    image: '/images/covers/tpt-19042105-cover-3a8db69b.jpg',
+    title: 'TExES Physical Education EC-12 (258) Exam Prep & CR Pack | Print+PPTX',
+    description:
+      'Original Teach4 Texas exam prep and constructed-response pack for the TExES Physical Education EC-12 (258) exam, based on the Pearson TX NESINC Exam 258 framework. Covers all 5 domains and 13 competencies (001–013), with 48 selected-response practice questions, 3 constructed-response case studies, and 40 flashcards. Includes 98 pages & slides (68 printable PDF pages + 30 PowerPoint slides). Independent study resource; not affiliated with TEA or Pearson.',
+    price: '$9.99',
+    category: 'classroom',
+    coverAspect: '1:1',
     featured: true,
   },
   {

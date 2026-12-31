@@ -14,6 +14,8 @@ export type TptListing = {
   category: TptCategory;
   /** Real product preview screenshot (site path), when we have one. Never a mockup. */
   image?: string;
+  /** Cover image aspect ratio: '4:5' (800x1000, default) or '1:1' (800x800, square TPT covers). */
+  coverAspect?: '4:5' | '1:1';
   featured?: boolean;
   /** Live Pinterest pin URL for this listing; Pin It links here instead of the create-pin button. */
   pin?: string;
@@ -337,6 +339,43 @@ export const TPT_LISTINGS: TptListing[] = [
       "No-prep Women's History Month reading comprehension escape room for Grades 3–5: student historians explore the Hall of Texas & American Trailblazers across 4 original, historically verified biographical stations on Barbara Jordan, Ellen Ochoa, Bessie Coleman, and Clara Barton. Students cite text evidence on 16 STAAR-style multiple-choice questions to crack 4 Station Lock Codes and unlock the Final Master Vault Code. Includes a 7-page teacher guide and answer key, 14 pages of student printables in color and ink-saver black and white, and a 36-slide PowerPoint deck. 57 pages & slides.",
     price: '$4.99',
     category: 'vault',
+    featured: true,
+  },
+  {
+    id: '19057508',
+    href: `${TPT}/Texas-Winter-Math-Escape-Room-3-Pack-100th-Day-Groundhog-Valentines-19057508`,
+    image: '/images/covers/tpt-19057508-cover-66d15629.jpg',
+    title: 'Texas Winter Math Escape Room 3-Pack | 100th Day, Groundhog & Valentine\'s',
+    description:
+      'Three painted Texas winter and mid-year math escape rooms for grades 2–5: 100th Day of School, Groundhog Day, and Valentine\'s Day. Across 12 missions, students solve 48 original multiple-choice questions on place value, operations, fractions, money, time, area, perimeter, and data. Aligned to Texas Math TEKS (19 TAC §111.4–§111.7). Includes 170 pages & slides (79 printable PDF pages + 91 PowerPoint slides). Bought separately the three escape rooms are $14.97.',
+    price: '$10.99',
+    originalPrice: '$14.97',
+    category: 'vault',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '19057606',
+    href: `${TPT}/100th-Day-of-School-Texas-Reading-Escape-Room-2nd-3rd-Grade-RLA-TEKS-19057606`,
+    image: '/images/covers/tpt-19057606-cover-b0938283.jpg',
+    title: '100th Day of School Texas Reading Escape Room | 2nd & 3rd Grade RLA TEKS',
+    description:
+      '100th Day of School Texas reading escape room for grades 2–3. In The Great 100th Day Classroom Story Vault & Reading Celebration, students unlock four stations covering main idea and supporting details, context clues and prefixes and suffixes, story elements with character and theme, and text features with editing and grammar mechanics. They solve 16 original multiple-choice questions and complete a final synthesis challenge. Aligned to Texas RLA TEKS (19 TAC §110.4–§110.5). 62 pages & slides (32 printable PDF pages + 30 PowerPoint slides).',
+    price: '$4.99',
+    category: 'vault',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '19057747',
+    href: `${TPT}/Pi-Day-Texas-Math-Escape-Room-6th-7th-Grade-TEKS-Circles-Pi-Review-19057747`,
+    image: '/images/covers/tpt-19057747-cover-83b0888c.jpg',
+    title: 'Pi Day Texas Math Escape Room | 6th & 7th Grade TEKS Circles & Pi Review',
+    description:
+      'Pi Day Texas math escape room for grades 6–7. In The March 14 Texas Pi Day Circle Observatory Mission, students unlock four stations covering the ratio of circumference to diameter, the circumference of circles, the area of circles, and composite figures with semicircles and quarter circles. They solve 16 original multiple-choice questions and complete a final synthesis challenge. Aligned to Texas Math TEKS (19 TAC §111.26–§111.27). 62 pages & slides (32 printable PDF pages + 30 PowerPoint slides).',
+    price: '$4.99',
+    category: 'vault',
+    coverAspect: '1:1',
     featured: true,
   },
   {
@@ -827,6 +866,31 @@ export const TPT_LISTINGS: TptListing[] = [
       'Quick-reference study and practice kit for Texas teacher candidates preparing for all five subtests of the TExES Core Subjects EC-6 (391) exam. Organizes every official subtest blueprint (901–905) into 2-page cheat sheets, with 50 original multiple-choice practice questions (10 per subtest) and complete teaching rationales. Includes a 12-page exam blueprint and cheat sheets PDF, 15 pages of practice questions and a recording sheet, a 12-page answer key with rationales, and a 38-slide PowerPoint study and drill deck. 77 pages & slides. Independent study resource; not affiliated with TEA or Pearson / NES.',
     price: '$9.99',
     category: 'classroom',
+    featured: true,
+  },
+  {
+    id: '19057410',
+    href: `${TPT}/TExES-Fine-Arts-EC-12-3-Exam-Bundle-Art-178-Music-177-Theatre-180-19057410`,
+    image: '/images/covers/tpt-19057410-cover-1c1a8ce1.jpg',
+    title: 'TExES Fine Arts EC-12 3-Exam Bundle | Art (178), Music (177) & Theatre (180)',
+    description:
+      'Three complete TExES EC-12 exam prep packs for Art (178), Music (177), and Theatre (180), following the Pearson TX NESINC exam frameworks and the Texas Fine Arts TEKS. Includes 263 pages & slides (173 printable PDF pages + 90 PowerPoint slides). Bought separately the three exam prep packs are $29.97. Independent study resource; not affiliated with TEA, SBEC, or Pearson.',
+    price: '$19.99',
+    originalPrice: '$29.97',
+    category: 'classroom',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '19057541',
+    href: `${TPT}/TExES-School-Librarian-EC-12-150-Exam-Prep-Pack-Study-Guide-Test-PPTX-19057541`,
+    image: '/images/covers/tpt-19057541-cover-62558bed.jpg',
+    title: 'TExES School Librarian EC-12 (150) Exam Prep Pack | Study Guide, Test & PPTX',
+    description:
+      'Original Teach4 Texas exam prep pack for the TExES School Librarian EC-12 (150) exam, covering all 3 official Pearson TX NESINC domains and all 6 competencies. Anchored to Texas School Library Program Standards (13 TAC §4.1–§4.2) and HB 900. Includes a study guide and practice test. 88 pages & slides (58 printable PDF pages + 30 PowerPoint slides). Independent study resource; not affiliated with TEA, SBEC, or Pearson.',
+    price: '$9.99',
+    category: 'classroom',
+    coverAspect: '1:1',
     featured: true,
   },
   {

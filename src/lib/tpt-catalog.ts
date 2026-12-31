@@ -14,6 +14,8 @@ export type TptListing = {
   category: TptCategory;
   /** Real product preview screenshot (site path), when we have one. Never a mockup. */
   image?: string;
+  /** Cover image aspect ratio: '4:5' (800x1000, default) or '1:1' (800x800, square TPT covers). */
+  coverAspect?: '4:5' | '1:1';
   featured?: boolean;
   /** Live Pinterest pin URL for this listing; Pin It links here instead of the create-pin button. */
   pin?: string;
@@ -337,6 +339,43 @@ export const TPT_LISTINGS: TptListing[] = [
       "No-prep Women's History Month reading comprehension escape room for Grades 3–5: student historians explore the Hall of Texas & American Trailblazers across 4 original, historically verified biographical stations on Barbara Jordan, Ellen Ochoa, Bessie Coleman, and Clara Barton. Students cite text evidence on 16 STAAR-style multiple-choice questions to crack 4 Station Lock Codes and unlock the Final Master Vault Code. Includes a 7-page teacher guide and answer key, 14 pages of student printables in color and ink-saver black and white, and a 36-slide PowerPoint deck. 57 pages & slides.",
     price: '$4.99',
     category: 'vault',
+    featured: true,
+  },
+  {
+    id: '19058036',
+    href: `${TPT}/100th-Day-of-School-Texas-Math-Reading-Escape-Room-2-Pack-Grades-23-19058036`,
+    image: '/images/covers/tpt-19058036-cover-68ea0710.jpg',
+    title: '100th Day of School Texas Math & Reading Escape Room 2-Pack | Grades 2–3',
+    description:
+      'Two painted Texas 100th Day of School escape rooms for grades 2–3: one for math and one for reading. Across 8 missions, students solve 32 original multiple-choice questions. Aligned to Texas Math TEKS (19 TAC §111.4–§111.5) and Texas RLA TEKS (19 TAC §110.4–§110.5). Includes 124 pages & slides (64 printable PDF pages + 60 PowerPoint slides). Bought separately the two escape rooms are $9.98.',
+    price: '$7.49',
+    originalPrice: '$9.98',
+    category: 'vault',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '19058174',
+    href: `${TPT}/St-Patricks-Day-Texas-Math-Escape-Room-3rd5th-Grade-STAAR-TEKS-19058174`,
+    image: '/images/covers/tpt-19058174-cover-faa46b27.jpg',
+    title: 'St. Patrick\'s Day Texas Math Escape Room | 3rd–5th Grade STAAR TEKS',
+    description:
+      'St. Patrick\'s Day Texas math escape room for grades 3–5. In The March 17 Texas Emerald Clover Vault Mission, students unlock four stations covering multi-step multiplication and division, equivalent fractions, comparing and adding fractions, area and perimeter of rectangles and composite figures, and data analysis. Aligned to Texas Math TEKS (19 TAC §111.5–§111.7). 62 pages & slides (32 printable PDF pages + 30 PowerPoint slides).',
+    price: '$4.99',
+    category: 'vault',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '19058225',
+    href: `${TPT}/Read-Across-Texas-Reading-Escape-Room-2nd4th-Grade-March-RLA-TEKS-19058225`,
+    image: '/images/covers/tpt-19058225-cover-5b71b004.jpg',
+    title: 'Read Across Texas Reading Escape Room | 2nd–4th Grade March RLA TEKS',
+    description:
+      'Read Across Texas reading escape room for grades 2–4. In The March Read Across Texas Bookmobile & Story Festival Mission, students unlock four stations covering author\'s purpose and central idea, context clues with roots and affixes, plot with character traits and inferencing, and text features with editing mechanics. They solve 16 original multiple-choice questions and complete a final synthesis challenge. Aligned to Texas RLA TEKS (19 TAC §110.4–§110.6). 62 pages & slides (32 printable PDF pages + 30 PowerPoint slides).',
+    price: '$4.99',
+    category: 'vault',
+    coverAspect: '1:1',
     featured: true,
   },
   {
@@ -827,6 +866,31 @@ export const TPT_LISTINGS: TptListing[] = [
       'Quick-reference study and practice kit for Texas teacher candidates preparing for all five subtests of the TExES Core Subjects EC-6 (391) exam. Organizes every official subtest blueprint (901–905) into 2-page cheat sheets, with 50 original multiple-choice practice questions (10 per subtest) and complete teaching rationales. Includes a 12-page exam blueprint and cheat sheets PDF, 15 pages of practice questions and a recording sheet, a 12-page answer key with rationales, and a 38-slide PowerPoint study and drill deck. 77 pages & slides. Independent study resource; not affiliated with TEA or Pearson / NES.',
     price: '$9.99',
     category: 'classroom',
+    featured: true,
+  },
+  {
+    id: '19058101',
+    href: `${TPT}/TExES-Student-Services-Leadership-4-Exam-Bundle-268-252-253-150-19058101`,
+    image: '/images/covers/tpt-19058101-cover-775b763e.jpg',
+    title: 'TExES Student Services & Leadership 4-Exam Bundle | 268, 252, 253 & 150',
+    description:
+      'Four complete TExES exam prep packs for Principal as Instructional Leader (268), School Counselor EC-12 (252), Educational Diagnostician EC-12 (253), and School Librarian EC-12 (150). Includes 395 pages & slides (275 printable PDF pages + 120 PowerPoint slides). Bought separately the four exam prep packs are $39.96. Independent study resource; not affiliated with TEA, SBEC, or Pearson.',
+    price: '$24.99',
+    originalPrice: '$39.96',
+    category: 'classroom',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '19058300',
+    href: `${TPT}/TExES-Gifted-Talented-Supplemental-162-Exam-Prep-Pack-Study-PPTX-19058300`,
+    image: '/images/covers/tpt-19058300-cover-476bf12d.jpg',
+    title: 'TExES Gifted & Talented Supplemental (162) Exam Prep Pack | Study & PPTX',
+    description:
+      'Original Teach4 Texas exam prep pack for the TExES Gifted & Talented Supplemental (162) exam, covering both official Pearson TX NESINC domains and all 5 competencies. Anchored to Texas Education Code §29.121–§29.123, 19 TAC Chapter 89 Subchapter A, and the Texas State Plan for the Education of Gifted/Talented Students. Includes a study guide and practice materials. 90 pages & slides (60 printable PDF pages + 30 PowerPoint slides). Independent study resource; not affiliated with TEA, SBEC, or Pearson.',
+    price: '$9.99',
+    category: 'classroom',
+    coverAspect: '1:1',
     featured: true,
   },
   {

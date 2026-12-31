@@ -14,6 +14,8 @@ export type TptListing = {
   category: TptCategory;
   /** Real product preview screenshot (site path), when we have one. Never a mockup. */
   image?: string;
+  /** Cover image aspect ratio: '4:5' (800x1000, default) or '1:1' (800x800, square TPT covers). */
+  coverAspect?: '4:5' | '1:1';
   featured?: boolean;
   /** Live Pinterest pin URL for this listing; Pin It links here instead of the create-pin button. */
   pin?: string;
@@ -337,6 +339,43 @@ export const TPT_LISTINGS: TptListing[] = [
       "No-prep Women's History Month reading comprehension escape room for Grades 3–5: student historians explore the Hall of Texas & American Trailblazers across 4 original, historically verified biographical stations on Barbara Jordan, Ellen Ochoa, Bessie Coleman, and Clara Barton. Students cite text evidence on 16 STAAR-style multiple-choice questions to crack 4 Station Lock Codes and unlock the Final Master Vault Code. Includes a 7-page teacher guide and answer key, 14 pages of student printables in color and ink-saver black and white, and a 36-slide PowerPoint deck. 57 pages & slides.",
     price: '$4.99',
     category: 'vault',
+    featured: true,
+  },
+  {
+    id: '19057104',
+    href: `${TPT}/HS-Texas-Applied-Science-Escape-Room-3-Pack-Anatomy-Forensics-Env-Systems-19057104`,
+    image: '/images/covers/tpt-19057104-cover-3b4cb01d.jpg',
+    title: 'HS Texas Applied Science Escape Room 3-Pack | Anatomy, Forensics & Env Systems',
+    description:
+      'Three complete high school science escape rooms for grades 9–12: Anatomy & Physiology, Forensic Science, and Environmental Systems. Aligned to Texas TEKS (19 TAC §130.224, §130.339, and §112.50). Includes 186 pages & slides (96 printable PDF pages + 90 PowerPoint slides). Bought separately the three escape rooms are $14.97.',
+    price: '$10.99',
+    originalPrice: '$14.97',
+    category: 'vault',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '19057153',
+    href: `${TPT}/100th-Day-of-School-Texas-Math-Escape-Room-2nd-3rd-Grade-TEKS-Review-19057153`,
+    image: '/images/covers/tpt-19057153-cover-1c98daaa.jpg',
+    title: '100th Day of School Texas Math Escape Room | 2nd & 3rd Grade TEKS Review',
+    description:
+      '100th Day of School Texas math escape room for grades 2–3. In The Great 100th Day Time Capsule & Celebration Vault, students unlock four stations covering place value and the 100-chart, addition and subtraction to 100 and 1,000, skip-counting, equal groups and arrays, and coins with a bar graph. They solve 16 original multiple-choice questions and complete a final synthesis challenge. Aligned to Texas Math TEKS (19 TAC §111.4–§111.5). 62 pages & slides (32 printable PDF pages + 30 PowerPoint slides).',
+    price: '$4.99',
+    category: 'vault',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '19057252',
+    href: `${TPT}/Valentines-Day-Texas-STAAR-Math-Escape-Room-3rd-5th-Grade-TEKS-Fractions-19057252`,
+    image: '/images/covers/tpt-19057252-cover-c2bd14f9.jpg',
+    title: 'Valentine\'s Day Texas STAAR Math Escape Room | 3rd-5th Grade TEKS Fractions',
+    description:
+      'Valentine\'s Day Texas STAAR Math escape room for grades 3–5. In The Lone Star Valentine Friendship Bakery & Card Express, students visit four stations covering fractions and equivalents, multiplication and multi-step division, perimeter and area, and survey data. They solve 16 original STAAR-style multiple-choice questions and complete a final synthesis challenge. Aligned to Texas Math TEKS (19 TAC §111.5–§111.7). 62 pages & slides (32 printable PDF pages + 30 PowerPoint slides).',
+    price: '$4.99',
+    category: 'vault',
+    coverAspect: '1:1',
     featured: true,
   },
   {
@@ -827,6 +866,31 @@ export const TPT_LISTINGS: TptListing[] = [
       'Quick-reference study and practice kit for Texas teacher candidates preparing for all five subtests of the TExES Core Subjects EC-6 (391) exam. Organizes every official subtest blueprint (901–905) into 2-page cheat sheets, with 50 original multiple-choice practice questions (10 per subtest) and complete teaching rationales. Includes a 12-page exam blueprint and cheat sheets PDF, 15 pages of practice questions and a recording sheet, a 12-page answer key with rationales, and a 38-slide PowerPoint study and drill deck. 77 pages & slides. Independent study resource; not affiliated with TEA or Pearson / NES.',
     price: '$9.99',
     category: 'classroom',
+    featured: true,
+  },
+  {
+    id: '19057060',
+    href: `${TPT}/TExES-Health-PE-EC-12-2-Exam-Bundle-Health-257-PE-258-Exam-Prep-Packs-19057060`,
+    image: '/images/covers/tpt-19057060-cover-36490810.jpg',
+    title: 'TExES Health & PE EC-12 2-Exam Bundle | Health (257) & PE (258) Exam Prep Packs',
+    description:
+      'Two complete TExES EC-12 exam prep packs for Health (257) and Physical Education (258), following the Pearson TX NESINC exam frameworks and aligned to Texas Health Education and Physical Education TEKS (19 TAC Chapters 115–116). Includes 186 pages & slides (126 printable PDF pages + 60 PowerPoint slides). Bought separately the two exam prep packs are $19.98. Independent study resource; not affiliated with TEA, SBEC, or Pearson.',
+    price: '$14.99',
+    originalPrice: '$19.98',
+    category: 'classroom',
+    coverAspect: '1:1',
+    featured: true,
+  },
+  {
+    id: '19057193',
+    href: `${TPT}/TExES-Theatre-EC-12-180-Exam-Prep-Pack-Study-Guide-Practice-Test-PPTX-19057193`,
+    image: '/images/covers/tpt-19057193-cover-4b23a52b.jpg',
+    title: 'TExES Theatre EC-12 (180) Exam Prep Pack | Study Guide, Practice Test & PPTX',
+    description:
+      'Original Teach4 Texas exam prep pack for the TExES Theatre EC-12 (180) exam, based on the Pearson TX NESINC Exam 180 framework and anchored to Texas Fine Arts Theatre TEKS (19 TAC Chapter 117) and Texas UIL One-Act Play rules. Covers 5 domains and 16 competencies. Includes a study guide and domain study notes. 87 pages & slides (57 printable PDF pages + 30 PowerPoint slides). Independent study resource; not affiliated with TEA, SBEC, or Pearson.',
+    price: '$9.99',
+    category: 'classroom',
+    coverAspect: '1:1',
     featured: true,
   },
   {

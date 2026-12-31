@@ -51,7 +51,7 @@ const ids = [...catalog.matchAll(/id:\s*'(\d+)'/g)].map((m) => m[1]);
 const uniqueHrefs = new Set(hrefs);
 const uniqueIds = new Set(ids);
 
-if (hrefs.length !== 97) failures.push(`Expected exactly 97 live TPT hrefs, found ${hrefs.length}`);
+if (hrefs.length !== 102) failures.push(`Expected exactly 102 live TPT hrefs, found ${hrefs.length}`);
 if (uniqueHrefs.size !== hrefs.length) failures.push('Duplicate TPT hrefs in catalog');
 if (uniqueIds.size !== ids.length) failures.push('Duplicate TPT ids in catalog');
 if (hrefs.some((h) => !h.includes('/Product/'))) failures.push('Catalog href is not a product URL');
@@ -107,6 +107,11 @@ const requiredIds = [
   '18949276', // STAAR Revising & Editing Practice Passages & Task Cards | Grades 3-5
   '18948777', // Women's History Month Reading Escape Room | Grades 3–5 STAAR RLA Print + Digital
   '18948422', // TExES Core Subjects EC-6 (391) Study & Practice Kit | 5 Subtests Print + PPTX
+  '19057060', // TExES Health & PE EC-12 2-Exam Bundle | Health (257) & PE (258) Exam Prep Packs
+  '19057104', // HS Texas Applied Science Escape Room 3-Pack | Anatomy, Forensics & Env Systems
+  '19057153', // 100th Day of School Texas Math Escape Room | 2nd & 3rd Grade TEKS Review
+  '19057193', // TExES Theatre EC-12 (180) Exam Prep Pack | Study Guide, Practice Test & PPTX
+  '19057252', // Valentine's Day Texas STAAR Math Escape Room | 3rd-5th Grade TEKS Fractions
   '17493690', // RACE posters
   '15602263', // TIA Portfolio Guide & Evidence Kit (LIVE; replaces unpublished 17493754)
   '17696158', // Texas Grade 3 Morning Work 4 Weeks TEKS Warmups Print + Easel
